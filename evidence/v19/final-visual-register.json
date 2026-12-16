@@ -1,0 +1,51 @@
+{
+  "artifact": 16986922396,
+  "rows": [
+    {
+      "viewport": 560,
+      "png": [
+        560,
+        3787
+      ],
+      "path": "test-results/fan-v19-V19-protected-homepage-560/v19.png",
+      "sha256": "e2f55104aade479302b61238c51b0333d70335f87d94b05ebb1b8b8ec3c38ed1",
+      "stageWidth": 520,
+      "stageHeight": 537.421875,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 780,
+      "png": [
+        780,
+        3687
+      ],
+      "path": "test-results/fan-v19-V19-protected-homepage-780/v19.png",
+      "sha256": "57990a746ca7fb498d116798d9a87778064a345306a0a7cf221c92a0cfca53f6",
+      "stageWidth": 740,
+      "stageHeight": 449.0625,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 1250,
+      "png": [
+        1250,
+        3055
+      ],
+      "path": "test-results/fan-v19-V19-protected-homepage-1250/v19.png",
+      "sha256": "4aa3f8f04b875099fd8a141e9e50859590b76fabcec5f74b2ec9bed664b372c9",
+      "stageWidth": 1122,
+      "stageHeight": 554.1875,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    }
+  ],
+  "review": "Three final full-page captures decoded and contact sheet visually reviewed; local policy control, synthetic homepage and caveats visible. No obvious blocking overview defect; not original visual parity."
+}

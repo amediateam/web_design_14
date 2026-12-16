@@ -1,0 +1,32 @@
+{
+  "run": 49773484413,
+  "job": 153337938681,
+  "testedCommit": "d96fbd32bb3b8c6feeed3813307b6287c122c9d9",
+  "conclusion": "success",
+  "artifact": 16986922396,
+  "bytes": 12921733,
+  "sha256": "4740e21b12bb1dfdd07058954a223b633420124e59c3b5a474f6a317ca6585cb",
+  "reportSha256": "8f51d15f41521cfcef5df3087df6f78b0896f824d5a980821040c8a8f1669b0e",
+  "crc": "PASS",
+  "browserPassed": 171,
+  "unitPassed": 103,
+  "failed": 0,
+  "skipped": 0,
+  "flaky": 0,
+  "modules": 107,
+  "geometry": {
+    "historical": 95,
+    "new": 3,
+    "total": 98,
+    "historicalRecordsExactlyEqual": 95,
+    "extraNavigationPixelAttachments": 5,
+    "extraHistoricalExact": 5
+  },
+  "png": {
+    "decoded": 98,
+    "protectedV18": 95,
+    "byteIdentical": 95,
+    "new": 3
+  },
+  "review": "Three final full-page captures decoded and contact sheet visually reviewed; local policy control, synthetic homepage and caveats visible. No obvious blocking overview defect; not original visual parity."
+}

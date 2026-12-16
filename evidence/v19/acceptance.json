@@ -7,18 +7,29 @@
     "png": 95,
     "geometry": 95
   },
-  "overall": "PARTIAL_PENDING_CI_HOLDOUT",
+  "overall": "V19_LOCAL_ACCEPTED_SETTLEMENT_SIGNATURE_PASS_MATCHED_HEIGHT_SUPPORTED_EXACT_CAPTURE_TRIGGER_HOLD",
   "local": {
     "route": "/research/home-v19",
     "newBrowser": 5,
     "newUnit": 6,
-    "status": "PENDING_REFINED_CI"
+    "status": "PASS_5_NEW_BROWSER_6_NEW_UNIT_3_VISUAL_CAPTURES",
+    "policy": {
+      "route": "/research/home-v19",
+      "default": "settlement",
+      "alternatives": [
+        "initialization",
+        "revealStart"
+      ],
+      "trigger": 0.25,
+      "target": "local synthetic stage",
+      "classification": "independent selectable policy; endpoint signature supports default but exact original capture not established"
+    }
   },
   "original": {
-    "capture": "SETTLEMENT_SIGNATURE_2_OF_2_INITIALIZATION_0_OF_2_START_1_OF_2_EXACT_TIME_HOLD",
-    "trigger": "MATCHED_HEIGHT_OVERLAP_2_OF_2_MATCHED_WIDTH_0_OF_2_CROSS_RUN",
+    "capture": "SETTLEMENT_ENDPOINT_SIGNATURE_2_OF_2_INITIALIZATION_0_OF_2_START_1_OF_2;EXACT_CAPTURE_HOLD",
+    "trigger": "MATCHED_HEIGHT_OVERLAP_2_OF_2_SAME_WIDTH_0_OF_2_CROSS_RUN;EXACT_TRIGGER_HOLD",
     "target": "HOLD_NONUNIQUE",
-    "continuousResize": "6_TRACES_796_FRAMES_SETTLED_Z_RETENTION_532_OF_532_ROUNDTRIP_2_OF_2",
+    "continuousResize": "6_TRACES_796_FRAMES;532_OF_532_SETTLED_Z_RETAINED;ROUNDTRIP_2_OF_2_EXACT",
     "controller": "HOLD",
     "clock": "HOLD",
     "media": "HOLD_ORB_NO_RETEST",
@@ -29,7 +40,8 @@
   "runs": {
     "initial": 49772050752,
     "duplicateInitial": 49772133626,
-    "observation": 49772133755
+    "observation": 49772133755,
+    "final": 49773484413
   },
   "infrastructure": {
     "run": 49772133755,
@@ -56,5 +68,37 @@
       "pngEqual": 98,
       "geometryEqual": 98
     }
+  },
+  "final": {
+    "run": 49773484413,
+    "job": 153337938681,
+    "testedCommit": "d96fbd32bb3b8c6feeed3813307b6287c122c9d9",
+    "conclusion": "success",
+    "artifact": 16986922396,
+    "bytes": 12921733,
+    "sha256": "4740e21b12bb1dfdd07058954a223b633420124e59c3b5a474f6a317ca6585cb",
+    "reportSha256": "8f51d15f41521cfcef5df3087df6f78b0896f824d5a980821040c8a8f1669b0e",
+    "crc": "PASS",
+    "browserPassed": 171,
+    "unitPassed": 103,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "modules": 107,
+    "geometry": {
+      "historical": 95,
+      "new": 3,
+      "total": 98,
+      "historicalRecordsExactlyEqual": 95,
+      "extraNavigationPixelAttachments": 5,
+      "extraHistoricalExact": 5
+    },
+    "png": {
+      "decoded": 98,
+      "protectedV18": 95,
+      "byteIdentical": 95,
+      "new": 3
+    },
+    "review": "Three final full-page captures decoded and contact sheet visually reviewed; local policy control, synthetic homepage and caveats visible. No obvious blocking overview defect; not original visual parity."
   }
 }

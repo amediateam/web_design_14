@@ -1,0 +1,62 @@
+{
+  "artifact": 16984061092,
+  "rows": [
+    {
+      "width": 500,
+      "touch": false,
+      "settledZ": 6,
+      "focusZ": 6,
+      "blurZ": 6,
+      "leaveZ": 6,
+      "blurDelta": 0.9351000000000056,
+      "widthHypothesisPass": true,
+      "touchHypothesisPass": false
+    },
+    {
+      "width": 620,
+      "touch": true,
+      "settledZ": 6,
+      "focusZ": 6,
+      "blurZ": 6,
+      "touchHeldZ": 6,
+      "touchCancelZ": 6,
+      "blurDelta": 0.9565999999999946,
+      "widthHypothesisPass": true,
+      "touchHypothesisPass": true
+    },
+    {
+      "width": 700,
+      "touch": false,
+      "settledZ": 3,
+      "focusZ": 6,
+      "blurZ": 3,
+      "leaveZ": 3,
+      "hoverZ": 6,
+      "blurDelta": 0,
+      "widthHypothesisPass": true,
+      "touchHypothesisPass": true
+    },
+    {
+      "width": 700,
+      "touch": true,
+      "settledZ": 3,
+      "focusZ": 6,
+      "blurZ": 3,
+      "touchHeldZ": 3,
+      "touchCancelZ": 3,
+      "blurDelta": 0,
+      "widthHypothesisPass": true,
+      "touchHypothesisPass": false
+    }
+  ],
+  "widthHypothesis": 4,
+  "touchHypothesis": 2,
+  "total": 4,
+  "neutralPass": 2,
+  "neutralTotal": 4,
+  "matched700": "both z3; focus z6; blur restores exact baseline; touch held/cancel unchanged",
+  "matched500Historical": "V16 touch and V17 mouse persistent z6",
+  "mobilePersistent": "500 mouse and620 touch z6 after blur; not neutral",
+  "boundaryCandidate": "(620,700] under single monotonic width hypothesis; 680 candidate not yet validated",
+  "classification": "WIDTH_ASSOCIATION_SUPPORTED; device-only model rejected, general event controller HOLD"
+}

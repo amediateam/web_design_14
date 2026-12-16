@@ -1,0 +1,171 @@
+{
+  "run": 49766639318,
+  "artifact": 16984061092,
+  "bytes": 99225,
+  "sha256": "bdead672f0ea44f2bf385aa8a7c8ee61691915b7e3b6e7c6b6619a20934c2cc6",
+  "jsonSha256": "6308402ae6a1bf4c4ae4fd6856690f77b3fe36a9309fc6d37386b0f8d3fcd955",
+  "frozenSha256": "344ac200ac5fc9f389643a3a07aba05557c3a2099ce49ef99caf72ddae75515a",
+  "frozenCommit": "052ed18341b7e66c5258ca1ecaeca360ab223a40",
+  "crc": "PASS",
+  "requests": {
+    "allowed": 616,
+    "blocked": 12,
+    "mediaExcluded": 0,
+    "stopped": null
+  },
+  "rows": [
+    {
+      "width": 500,
+      "touch": false,
+      "frames": 66,
+      "stepCount": 3,
+      "lower": [
+        0.2304836165523722,
+        0.3669045652943258,
+        0.3669045652943258,
+        0.17421214018526546
+      ],
+      "upper": [
+        0.23964805512982582,
+        0.3744544060398726,
+        0.3744544060398726,
+        0.17626707765416044
+      ],
+      "livePrechange": 0.23964829550404504,
+      "liveChanged": 0.24831982127825813,
+      "latency": 22.1,
+      "settledZ": 6,
+      "blurZ": 6,
+      "focusZ": 6,
+      "leaveZ": 6,
+      "blurDelta": 0.9351000000000056,
+      "requests": 178,
+      "threshold25Pass": false,
+      "widthHypothesisPass": true,
+      "touchHypothesisPass": false,
+      "http": 200
+    },
+    {
+      "width": 620,
+      "touch": true,
+      "frames": 66,
+      "stepCount": 3,
+      "lower": [
+        0.23105478258289477,
+        0.36688472161651403,
+        0.36688472161651403,
+        0.17495702234837884
+      ],
+      "upper": [
+        0.24005718813291296,
+        0.3743276639046373,
+        0.3743276639046373,
+        0.17700395794187024
+      ],
+      "livePrechange": 0.24005773759614232,
+      "liveChanged": 0.2487122563170207,
+      "latency": 23.5,
+      "settledZ": 6,
+      "blurZ": 6,
+      "focusZ": 6,
+      "touchHeldZ": 6,
+      "touchCancelZ": 6,
+      "blurDelta": 0.9565999999999946,
+      "requests": 160,
+      "threshold25Pass": false,
+      "widthHypothesisPass": true,
+      "touchHypothesisPass": true,
+      "http": 200
+    },
+    {
+      "width": 700,
+      "touch": false,
+      "frames": 264,
+      "stepCount": 12,
+      "lower": [
+        0.3506375349989593,
+        0.4491352055049284,
+        0.4491352055049284,
+        0.26276122803344704
+      ],
+      "upper": [
+        0.5500292077645653,
+        0.5872047610191556,
+        0.5872047610191556,
+        0.30847382485868746
+      ],
+      "livePrechange": 0.5500294910109594,
+      "liveChanged": 0.561031490402019,
+      "latency": 27.2,
+      "settledZ": 3,
+      "blurZ": 3,
+      "focusZ": 6,
+      "hoverZ": 6,
+      "leaveZ": 3,
+      "blurDelta": 0,
+      "requests": 139,
+      "threshold25Pass": false,
+      "widthHypothesisPass": true,
+      "touchHypothesisPass": true,
+      "http": 200
+    },
+    {
+      "width": 700,
+      "touch": true,
+      "frames": 264,
+      "stepCount": 12,
+      "lower": [
+        0.3506375349989593,
+        0.4491352055049284,
+        0.4491352055049284,
+        0.26276122803344704
+      ],
+      "upper": [
+        0.5500292077645653,
+        0.5872047610191556,
+        0.5872047610191556,
+        0.30847382485868746
+      ],
+      "livePrechange": 0.5500294910109594,
+      "liveChanged": 0.561031490402019,
+      "latency": 26.8,
+      "settledZ": 3,
+      "blurZ": 3,
+      "focusZ": 6,
+      "touchHeldZ": 3,
+      "touchCancelZ": 3,
+      "blurDelta": 0,
+      "requests": 139,
+      "threshold25Pass": false,
+      "widthHypothesisPass": true,
+      "touchHypothesisPass": false,
+      "http": 200
+    }
+  ],
+  "stepFrames": 660,
+  "lifecycleSnapshots": 24,
+  "initialSnapshots": 4,
+  "totalMatrices": 3440,
+  "threshold25Pass": 0,
+  "thresholdTotal": 4,
+  "activation": 4,
+  "projectionTargets": [
+    "center",
+    "parent",
+    "grandparent",
+    "great-grandparent"
+  ],
+  "commonIntervalAllTargets": null,
+  "commonByTier": {
+    "mobileCenter": [
+      0.23105478258289477,
+      0.23964805512982582
+    ],
+    "tabletCenter": [
+      0.3506375349989593,
+      0.5500292077645653
+    ]
+  },
+  "classification": "FROZEN_COMMON_25_PERCENT_REJECTED_0_OF_4; no common static projected threshold across contexts for any of four candidate AABBs; observer target and causal mechanism HOLD",
+  "limitations": "350ms dwell; integer scroll quantization and AABB projection, not exact observer intersection. At700 .25 and .252 target same scrollY6733. No original callback interception."
+}

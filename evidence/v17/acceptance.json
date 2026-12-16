@@ -12,12 +12,12 @@
     "route": "/research/home-v17",
     "newBrowser": 5,
     "newUnit": 4,
-    "status": "PENDING"
+    "status": "PASS_INITIAL_ARTIFACT_REFINED_BOUNDARY_PENDING"
   },
   "original": {
-    "threshold": "HOLD",
-    "target": "HOLD",
-    "mobile": "HOLD",
+    "threshold": "FROZEN_25_REJECTED_0_OF_4",
+    "target": "HOLD_NO_COMMON_PROJECTED_THRESHOLD",
+    "mobile": "WIDTH_HYPOTHESIS_4_OF_4_TOUCH_ONLY_2_OF_4;BOUNDARY_PENDING",
     "controller": "HOLD",
     "clock": "HOLD",
     "media": "HOLD_ORB_NO_RETEST",
@@ -29,5 +29,19 @@
     "initial": 49766551445,
     "local": 49766639058,
     "observation": 49766639318
+  },
+  "initialCI": {
+    "run": 49766551445,
+    "artifact": 16982784673,
+    "sha256": "20d3ab5da0c29d0aaed559e79c5c1ed722de9015cf770b9312ae8ad5f679f3c5",
+    "reportSha256": "aaf00ee9e8f0eaf08ec2852949e73e1a983c13c3869177c37cb46df1c2d2e0f3",
+    "browser": 160,
+    "unit": 91,
+    "png": 92,
+    "geometry": 92,
+    "protected": 89,
+    "byteIdentical": 89,
+    "geometryIdentical": 89,
+    "crc": "PASS"
   }
 }

@@ -1,0 +1,38 @@
+{
+  "baseline": "2a51cb53c9a4568c4f64c139fc8aed95097b93fb",
+  "source": 16984061092,
+  "contexts": [
+    679,
+    680
+  ],
+  "touch": false,
+  "viewportHeight": 900,
+  "expectedZ": [
+    6,
+    3
+  ],
+  "hypothesis": "integer neutral state transition coincides with accepted 680 layout tier; fresh context each, not a resize result",
+  "steps": [
+    1.4,
+    0.65,
+    0.3
+  ],
+  "actionsMs": [
+    150,
+    500,
+    850
+  ],
+  "settleMs": 2500,
+  "confirmMs": 250,
+  "criterion": "both stable matrices within .05 and z6/z3 respectively after no focus or hover; activation required",
+  "limits": {
+    "perContext": 190,
+    "total": 380,
+    "stop": [
+      401,
+      403,
+      429
+    ]
+  },
+  "classification": "targeted new boundary evidence, frozen after V17 primary holdout, before additional measurements; not a repeat trigger audit"
+}

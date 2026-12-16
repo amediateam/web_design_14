@@ -56,7 +56,36 @@
   "currentStage": {
     "version": "9.0",
     "register": "evidence/v9/acceptance.json",
-    "status": "PARTIAL_FINAL_CALIBRATION_CI_PENDING",
-    "v8HistoricalAccepted": true
+    "status": "V9_LOCAL_ACCEPTED_ORIGINAL_RESPONSIVE_TIMELINE_HOLD",
+    "v8HistoricalAccepted": true,
+    "finalEvidence": {
+      "run": 49744657474,
+      "job": 153241262612,
+      "testedCommit": "90a581a2df649021b3b249344ee69d86d803f5f6",
+      "conclusion": "success",
+      "artifact": 16973464628,
+      "bytes": 8047277,
+      "sha256": "42f2ab4eebe098bfd2e492d2f214f059c3a072cf91dba54eb92c1ca3d57ad2ee",
+      "reportSha256": "3c5a80245ac866237495dcf88d5f139cc19327299978505323008810297fd1fd",
+      "crc": "PASS",
+      "browserPassed": 120,
+      "unitPassed": 48,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "modules": 77,
+      "geometry": {
+        "historical": 65,
+        "new": 3,
+        "total": 68
+      },
+      "png": {
+        "decoded": 68,
+        "protectedV8": 65,
+        "byteIdentical": 65,
+        "new": 3
+      },
+      "review": "Contact sheet inspected: controls and model status visible; clipped edge cards in local stage intentional; no obvious blocking overview defect. Not original pixel parity."
+    }
   }
 }

@@ -1,0 +1,51 @@
+{
+  "artifact": 16973464628,
+  "rows": [
+    {
+      "viewport": 430,
+      "png": [
+        430,
+        1515
+      ],
+      "path": "test-results/fan-v9-V9-protected-preview-430/v9.png",
+      "sha256": "42a80f2ec8669a3a142bee406bb6436624c77140aff5d104bf807aefa103b000",
+      "stageWidth": 398,
+      "stageHeight": 480,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 900,
+      "png": [
+        900,
+        1541
+      ],
+      "path": "test-results/fan-v9-V9-protected-preview-900/v9.png",
+      "sha256": "4d589ff3ad2dc012391404fd2de3e73315a9931192b3d4dc78200d58f9bf471f",
+      "stageWidth": 852,
+      "stageHeight": 650,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 1280,
+      "png": [
+        1280,
+        1577
+      ],
+      "path": "test-results/fan-v9-V9-protected-preview-1280/v9.png",
+      "sha256": "216d012b57de5b495c8954a4ef9ac0de45e9c7caa9cb8b219180b5c111a5656f",
+      "stageWidth": 1180,
+      "stageHeight": 650,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    }
+  ],
+  "review": "Contact sheet inspected: controls and model status visible; clipped edge cards in local stage intentional; no obvious blocking overview defect. Not original pixel parity."
+}

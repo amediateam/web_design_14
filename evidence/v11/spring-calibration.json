@@ -1,0 +1,44 @@
+{
+  "artifact": 16974253345,
+  "scope": "same archival calibration, no new holdout examined",
+  "samplesPerTrack": 13,
+  "models": {
+    "outer": {
+      "overdamped": {
+        "delayMs": 209.275,
+        "omega": 29.865095,
+        "zeta": 2.939472,
+        "mae": 0.00371333677
+      },
+      "critical": {
+        "delayMs": 147.575062,
+        "omega": 8.02205224,
+        "mae": 0.010751659
+      },
+      "exponential": {
+        "delayMs": 215.237088,
+        "rate": 5.23616016,
+        "mae": 0.00371309177
+      }
+    },
+    "inner": {
+      "overdamped": {
+        "delayMs": 97.69745,
+        "omega": 11.463964,
+        "zeta": 1.312621,
+        "mae": 0.00443567981
+      },
+      "critical": {
+        "delayMs": 76.850239,
+        "omega": 8.20690336,
+        "mae": 0.0108613378
+      },
+      "exponential": {
+        "delayMs": 129.868532,
+        "rate": 5.02632933,
+        "mae": 0.00486515072
+      }
+    }
+  },
+  "conclusion": "Outer delayed exponential matches overdamped spring nearly equally; stiffness, damping and mass are not uniquely identified. Parameters are numerical candidates with a sample-relative clock, not original values."
+}

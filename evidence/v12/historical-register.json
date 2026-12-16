@@ -1,0 +1,44 @@
+{
+  "artifacts": [
+    16974932543,
+    16975032285,
+    16973808482
+  ],
+  "shaCrc": "PASS",
+  "protectedV10": 71,
+  "byteIdentical": 71,
+  "baselinePng": 74,
+  "priorInactiveFrames": 98,
+  "distinctMatrices": 1,
+  "stageExtra": {
+    "widths": [
+      550,
+      750,
+      875,
+      1050,
+      1320,
+      1550
+    ],
+    "values": [
+      104,
+      136,
+      136,
+      136,
+      136,
+      136
+    ]
+  },
+  "negative": {
+    "v8": "both rejected",
+    "v9": "1/6",
+    "v10": "0/6",
+    "v11": "5/6; 1024 rejected; spring retrospective 0/2",
+    "neutral500": "HOLD",
+    "neutral550": "HOLD",
+    "orb": 4,
+    "photoWallDwell": [
+      4029.8,
+      5017.4
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+export const widths:readonly number[];export function layout(w:number):{width:number;padding:number;tier:number;C:number;cardWidth:number;pitch:number;stageExtra:number;classification:string};export function conditional(c:number,t:number):{cardWidth:number;pitch:number;stageExtra:number};export function activeTrace(f:number[][],epsilon?:number):{active:boolean;max:number};

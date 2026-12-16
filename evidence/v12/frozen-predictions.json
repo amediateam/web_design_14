@@ -1,0 +1,145 @@
+{
+  "baseline": "5bbf5683bc3c4502584e2c8f643b27ef638c2ff5",
+  "widths": [
+    570,
+    625,
+    790,
+    840,
+    1065,
+    1090,
+    1180,
+    1250,
+    1450
+  ],
+  "predictions": [
+    {
+      "width": 570,
+      "padding": 20,
+      "tier": 0,
+      "C": 530,
+      "cardWidth": 320,
+      "pitch": 176,
+      "stageExtra": 104
+    },
+    {
+      "width": 625,
+      "padding": 20,
+      "tier": 1,
+      "C": 585,
+      "cardWidth": 177.27272727272728,
+      "pitch": 117,
+      "stageExtra": 136
+    },
+    {
+      "width": 790,
+      "padding": 20,
+      "tier": 1,
+      "C": 750,
+      "cardWidth": 227.27272727272728,
+      "pitch": 150,
+      "stageExtra": 136
+    },
+    {
+      "width": 840,
+      "padding": 32,
+      "tier": 1,
+      "C": 776,
+      "cardWidth": 235.15151515151516,
+      "pitch": 155.2,
+      "stageExtra": 136
+    },
+    {
+      "width": 1065,
+      "padding": 32,
+      "tier": 1,
+      "C": 1001,
+      "cardWidth": 303.33333333333337,
+      "pitch": 200.2,
+      "stageExtra": 136
+    },
+    {
+      "width": 1090,
+      "padding": 32,
+      "tier": 2,
+      "C": 1026,
+      "cardWidth": 277.2972972972973,
+      "pitch": 205.2,
+      "stageExtra": 136
+    },
+    {
+      "width": 1180,
+      "padding": 32,
+      "tier": 2,
+      "C": 1116,
+      "cardWidth": 301.6216216216216,
+      "pitch": 223.2,
+      "stageExtra": 136
+    },
+    {
+      "width": 1250,
+      "padding": 64,
+      "tier": 2,
+      "C": 1122,
+      "cardWidth": 303.2432432432432,
+      "pitch": 224.4,
+      "stageExtra": 136
+    },
+    {
+      "width": 1450,
+      "padding": 64,
+      "tier": 2,
+      "C": 1272,
+      "cardWidth": 343.78378378378375,
+      "pitch": 254.4,
+      "stageExtra": 136
+    }
+  ],
+  "hypothesis": {
+    "tierThresholds": [
+      600,
+      1080
+    ],
+    "paddingThresholds": [
+      810,
+      1200
+    ],
+    "maxWidth": 1272,
+    "height": "HOLD; stage extra 104/136 candidate"
+  },
+  "criteria": {
+    "width": 0.05,
+    "pitch": 0.05,
+    "stageExtra": 0.05,
+    "activation": 0.05
+  },
+  "discovery": {
+    "tierBrackets": [
+      [
+        550,
+        700
+      ],
+      [
+        1050,
+        1100
+      ]
+    ],
+    "paddingBrackets": [
+      [
+        750,
+        875
+      ],
+      [
+        1050,
+        1320
+      ]
+    ],
+    "rule": "sample holdout first; binary search separate; adjacent integer confirmation only"
+  },
+  "reveal": {
+    "width": 980,
+    "reason": "Previously active V10 context, new fresh-navigation controlled scroll with pre-scroll frame capture; not a new width holdout",
+    "durationMs": 2200,
+    "rule": "Require changing matrices; no score if inactive; no box-shadow clock"
+  },
+  "rule": "Never change predictions after observation."
+}

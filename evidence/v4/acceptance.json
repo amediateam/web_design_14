@@ -13,7 +13,7 @@
     "route": "/research/integration",
     "newBrowser": 10,
     "newUnit": 6,
-    "status": "PENDING_REFINED_CI"
+    "status": "HOLD_VISUAL_RETEST"
   },
   "original": {
     "typography": "FIVE_MEASURED_WIDTHS_NO_UNUSED_HOLDOUT",
@@ -33,8 +33,11 @@
     "initialArtifactSha256": "7e2d4887512d52fbfc0ef9be82fed8bacd77eb0319e93b33fb311040cf4b1d67",
     "initialProtectedPngByteIdentical": 47,
     "refined": 49728085538,
-    "refinedStatus": "PENDING_AT_CHECK",
+    "refinedStatus": "PASS_89_BROWSER_10_UNIT_WITH_SCREENSHOT_READINESS_DEFECT",
     "refinedCommit": "72a2ac3086ff3e5cdbe76c1805ca11584abc84ab",
-    "observation": 49727762968
+    "observation": 49727762968,
+    "refinedArtifact": 16967535211,
+    "refinedArtifactSha256": "0b8d41271c4c58548d8d5f90d343adfae1ec6f1794e53204efb26d5bb97436d1",
+    "refinedProtectedPngByteIdentical": 47
   }
 }

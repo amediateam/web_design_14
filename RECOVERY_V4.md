@@ -8,3 +8,6 @@ Opt-in lazy route /research/integration. Numeric oracle uses three historical ca
 
 ## Motion address register / baseline verification
 28 actual route-scoped DOM paths and duration/count aggregates saved in motion-target-register.json; 213 observations. Initial V4 CI 49727762918 report: 88 expected, zero unexpected/skipped/flaky. Artifact 16966142862 SHA-256 and ZIP CRC verified; all 47 V3 PNG entries byte-identical; three initial V4 PNG entries. Refined CI 49728085538 launched; unit/build steps passed, browser gate pending at time of check.
+
+## Refined CI and visual readiness defect
+49728085538 passed 89 browser / 10 unit tests. Verified artifact 16967535211 (hash/CRC); 47/47 V3 PNG byte-identical, five V4 PNG decoded. Contact sheet showed empty navigation iframe in 1200/1440 captures. The frame may not have painted after changing srcDoc. Do not accept those visual captures. Explicit keyed frame remount and wait for expected computed fixed navigation styles plus two animation frames added before each V4 screenshot. Full CI and visual retest required; prior test assertions preserved.

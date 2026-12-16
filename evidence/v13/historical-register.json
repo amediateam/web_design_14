@@ -15,7 +15,25 @@
     "maximumLogoResidual": 0.009140000000002146,
     "maximumMediaResidual": 0.013666666666637184,
     "labelHeight": 19.2031,
-    "logo": "min(40 mobile / 48 other,.14*cardWidth)"
+    "logo": "min(40 mobile / 48 other,.14*cardWidth)",
+    "individualGaps": {
+      "method": "Project differences of consecutive child AABB centers onto card matrix local vertical axis; divide by norm of matrix second column; subtract half sum of measured child heights.",
+      "samples": 90,
+      "mobile": [
+        24,
+        16
+      ],
+      "tablet": [
+        16,
+        12
+      ],
+      "desktop": [
+        24,
+        16
+      ],
+      "maxError": 0.00034928426538272106,
+      "classification": "archival calibration, after initial freeze; not preregistered independent gap split forecast"
+    }
   },
   "negative": {
     "v8": "both models rejected",

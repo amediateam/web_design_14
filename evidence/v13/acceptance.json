@@ -10,9 +10,9 @@
   "overall": "PARTIAL_PENDING_CI_HOLDOUT",
   "local": {
     "route": "/research/fan-v13",
-    "newBrowser": 4,
+    "newBrowser": 5,
     "newUnit": 5,
-    "status": "PENDING"
+    "status": "PENDING_GAP_REFINEMENT_CI"
   },
   "original": {
     "layout": "HOLD",
@@ -26,5 +26,10 @@
     "visualParity": "HOLD",
     "attribution": "HOLD"
   },
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "runs": {
+    "initial": 49752488960,
+    "local": 49752583551,
+    "observation": 49752583737
+  }
 }

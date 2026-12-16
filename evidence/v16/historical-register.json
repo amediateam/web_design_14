@@ -1,0 +1,45 @@
+{
+  "artifacts": [
+    16981166140,
+    16979637366,
+    16979243142,
+    16977059867
+  ],
+  "hashes": [
+    "cc54fb0f153182ce2ad96d122d71c8a4d8c9ee2173b55ba0bd1a9bf3a04cd077",
+    "63fc9ba0f824308e98551e974f004b5ef43b2222c7c115d144a803a46b212d38",
+    "a2c1c6f0f52858226ef82e97ea6a5463485250059f9221a59950126a2ffb9d20",
+    "c89f5923d0d7174277e18585817d56616b5f08280c99d7142c266eeeab807b64"
+  ],
+  "crc": "PASS",
+  "png": 86,
+  "decoded": 86,
+  "protected": 83,
+  "byteIdentical": 83,
+  "report": {
+    "expected": 149,
+    "unexpected": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "sha256": "3ec6f85a26d49cc1f18a08cce8419a995b000653abd594b71241d26dd9d07d46"
+  },
+  "activeFrames": 748,
+  "matrices": 3740,
+  "neutral920": "PASS",
+  "negative": {
+    "v8": "both rejected",
+    "v9": "1/6",
+    "v10": "0/6",
+    "v11": "5/6",
+    "v12": "7/9",
+    "v13": "55/65",
+    "v14": "critical933/935",
+    "v15": "critical933/935, clock nonunique",
+    "inactiveFrames": [
+      98,
+      143
+    ],
+    "orb": 4,
+    "neutralOther": "HOLD"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": "16.0",
+  "baseline": {
+    "commit": "0660ca3b9164d4695e260c30611c6c540e1cc540",
+    "browser": 149,
+    "unit": 82,
+    "geometry": 86,
+    "png": 86
+  },
+  "overall": "PARTIAL_PENDING_CI_HOLDOUT",
+  "local": {
+    "route": "/research/home-v16",
+    "newBrowser": 6,
+    "newUnit": 5,
+    "status": "PENDING"
+  },
+  "original": {
+    "geometry": "V14_ACCEPTED",
+    "motion": "V15_CONDITIONAL_ACCEPTED",
+    "trigger": "HOLD",
+    "neutral": "V15_920_PASS_OTHER_HOLD",
+    "touch": "HOLD",
+    "reentry": "HOLD",
+    "cancellation": "HOLD",
+    "clock": "HOLD",
+    "scheduler": "HOLD",
+    "media": "HOLD_ORB_NO_RETEST",
+    "attribution": "HOLD",
+    "source": "HOLD",
+    "visualParity": "HOLD"
+  },
+  "deployment": "NOT_RUN"
+}

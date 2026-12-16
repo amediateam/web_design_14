@@ -1,0 +1,79 @@
+{
+  "baseline": "0660ca3b9164d4695e260c30611c6c540e1cc540",
+  "contexts": [
+    {
+      "width": 500,
+      "height": 900,
+      "touch": true,
+      "exitEarly": false
+    },
+    {
+      "width": 850,
+      "height": 900,
+      "touch": false,
+      "exitEarly": true
+    },
+    {
+      "width": 1400,
+      "height": 900,
+      "touch": false,
+      "exitEarly": false
+    }
+  ],
+  "trigger": {
+    "fractions": [
+      0.1,
+      0.25,
+      0.4,
+      0.55,
+      0.7,
+      0.85,
+      1
+    ],
+    "dwellMs": 400,
+    "epsilon": 0.05,
+    "expected": "first active by full visibility; exact threshold unspecified",
+    "observation": "record actual card and parent AABB intersection, first change interval; not causal threshold"
+  },
+  "lifecycle": {
+    "settleMs": 1500,
+    "confirmMs": 250,
+    "expectedNeutralZ": 3,
+    "expectedEngagedZ": 6,
+    "neutralScale": 1,
+    "engagedScale": [
+      0.97,
+      0.97,
+      1.05,
+      0.97,
+      0.97
+    ],
+    "matrixTolerance": 0.05,
+    "scaleTolerance": 0.001,
+    "expected": "focus then blur restores settled baseline; hover and touch separate, no navigation; touch hypothesis exploratory"
+  },
+  "reentry": {
+    "expected": "settled reveal does not restart after exit/reentry; mid-reveal exit cancellation exploratory",
+    "exitMs": 450,
+    "reenterMs": 1600
+  },
+  "requestLimits": {
+    "perContext": 190,
+    "total": 570,
+    "stopOn": [
+      401,
+      403,
+      429
+    ],
+    "media": "excluded; no playback tests"
+  },
+  "localPolicy": {
+    "threshold": 0.5,
+    "oneShot": true,
+    "exitDuringRunning": "continue",
+    "reset": "explicit",
+    "reducedMotion": "settle immediately",
+    "classification": "independent implementation, not inferred trigger"
+  },
+  "rule": "Freeze before network observation; no repeated original requests without evidence; no trigger causality claimed from AABB."
+}

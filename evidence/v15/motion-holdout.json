@@ -1,0 +1,199 @@
+{
+  "run": 49759425316,
+  "artifact": 16979637366,
+  "bytes": 25503,
+  "sha256": "63fc9ba0f824308e98551e974f004b5ef43b2222c7c115d144a803a46b212d38",
+  "jsonSha256": "547d6cd8950b7dc8b7099b7616805b14db3f230085905d4b909313d9068a51fd",
+  "frozenSha256": "0636dd78991b71d91e95293ce8ddb23de8fc343dbd38075f2e27f8a15ded219f",
+  "frozenCommit": "8164464a7192563fa9cb28804c560d30cfa7dd47",
+  "crc": "PASS",
+  "requests": {
+    "allowed": 171,
+    "blocked": 3,
+    "mediaExcluded": 0,
+    "stopped": null,
+    "http": 200
+  },
+  "width": 920,
+  "frames": 187,
+  "matrices": 935,
+  "distinct": 77,
+  "finalIdentical": 81,
+  "hoverFrames": 0,
+  "earlySamples": 36,
+  "tailSamples": 151,
+  "velocitySamples": 930,
+  "accelerationSamples": 925,
+  "scores": {
+    "exp": {
+      "mae": 0.002334596058804188,
+      "max": 0.0394790157439574,
+      "within": 935,
+      "earlyMAE": 0.014883331243972389,
+      "earlyMax": 0.0394790157439574,
+      "tailMAE": 0.004345422515139279,
+      "tailMax": 0.0067919728270992175,
+      "velocityMAE": 0.04319549140490151,
+      "accelerationMAE": 2.721866081073391,
+      "offsetSweep": [
+        0.005788188880521502,
+        0.0035014214911431958,
+        0.002334596058804188,
+        0.0037345199316154744,
+        0.006299626340921131
+      ]
+    },
+    "weibull": {
+      "mae": 0.0015611591587672694,
+      "max": 0.013778504946069692,
+      "within": 935,
+      "earlyMAE": 0.007175266433180659,
+      "earlyMax": 0.013778504946069692,
+      "tailMAE": 0.003051925529079969,
+      "tailMax": 0.0055016601963961825,
+      "velocityMAE": 0.026150401316677424,
+      "accelerationMAE": 1.4321699491288153,
+      "offsetSweep": [
+        0.005688656382073607,
+        0.0031929957446589184,
+        0.0015611591587672694,
+        0.003059380912396264,
+        0.005364308847938202
+      ]
+    },
+    "critical": {
+      "mae": 0.0041024120685933235,
+      "max": 0.050817822608277496,
+      "within": 933,
+      "earlyMAE": 0.01808227676148826,
+      "earlyMax": 0.050817822608277496,
+      "tailMAE": 0.009212380059672067,
+      "tailMax": 0.01926324667796178,
+      "velocityMAE": 0.05901851955931307,
+      "accelerationMAE": 2.214201898930024,
+      "offsetSweep": [
+        0.00708905929888099,
+        0.00468793442886797,
+        0.0041024120685933235,
+        0.004804798367224582,
+        0.00618279965036197
+      ]
+    },
+    "over": {
+      "mae": 0.0013816156888485933,
+      "max": 0.01361121495378148,
+      "within": 935,
+      "earlyMAE": 0.004328141672847495,
+      "earlyMax": 0.01361121495378148,
+      "tailMAE": 0.003114249057223998,
+      "tailMax": 0.005365842101821878,
+      "velocityMAE": 0.022224329428095366,
+      "accelerationMAE": 1.669238368286617,
+      "offsetSweep": [
+        0.0058794424772331206,
+        0.00343804532954443,
+        0.0013816156888485933,
+        0.0031211955998191715,
+        0.005653764467933713
+      ]
+    }
+  },
+  "earlyRanking": [
+    "over",
+    "weibull",
+    "exp",
+    "critical"
+  ],
+  "earlyRankingPass": true,
+  "earlyPrimaryPass": true,
+  "tailWinner": "weibull",
+  "velocityWinner": "over",
+  "accelerationWinner": "weibull",
+  "offsetSweepMs": [
+    -16,
+    -8,
+    0,
+    8,
+    16
+  ],
+  "offsetBestAllModels": 0,
+  "classification": "FROZEN_EARLY_RANKING_PASS; multiple functions remain compatible; exact clock HOLD",
+  "clock": "second action relative, no fit",
+  "frameIntervalMs": [
+    16.6,
+    16.7,
+    16.8
+  ],
+  "firstChange": [
+    {
+      "indices": [
+        2
+      ],
+      "ms": [
+        0,
+        18.3
+      ]
+    },
+    {
+      "indices": [
+        1,
+        3
+      ],
+      "ms": [
+        83.6,
+        100.1
+      ]
+    },
+    {
+      "indices": [
+        0,
+        4
+      ],
+      "ms": [
+        150,
+        166.9
+      ]
+    }
+  ],
+  "settled": [
+    {
+      "indices": [
+        2
+      ],
+      "ms": 1050
+    },
+    {
+      "indices": [
+        1,
+        3
+      ],
+      "ms": 1150.4
+    },
+    {
+      "indices": [
+        0,
+        4
+      ],
+      "ms": 1233.3
+    }
+  ],
+  "activation": {
+    "actions": [
+      {
+        "elapsed": 152.8,
+        "y": 7235.916015625
+      },
+      {
+        "elapsed": 502.8,
+        "y": 7910.916015625
+      },
+      {
+        "elapsed": 852.9,
+        "y": 8225.916015625
+      }
+    ],
+    "centerGeometricIntersectionBefore": 0,
+    "centerGeometricIntersectionAtFirstChange": 0.876968544001561,
+    "classification": "OBSERVED_FRAME_BRACKET_NOT_CAUSAL_THRESHOLD"
+  }
+}

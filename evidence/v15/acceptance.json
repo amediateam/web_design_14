@@ -10,22 +10,27 @@
   "overall": "PARTIAL_PENDING_CI_HOLDOUT",
   "local": {
     "route": "/research/fan-v15",
-    "newBrowser": 5,
-    "newUnit": 4,
-    "status": "PENDING"
+    "newBrowser": 6,
+    "newUnit": 5,
+    "status": "PENDING_REFINED_CI"
   },
   "original": {
     "layout": "V14_ACCEPTED",
     "height": "V14_ACCEPTED",
-    "motion": "HOLD",
-    "clock": "HOLD",
+    "motion": "EARLY_RANKING_PASS_OVER_935_OF_935",
+    "clock": "HOLD_ZERO_OFFSET_BEST_ON_PREDECLARED_SWEEP_ONLY",
     "quantization": "HOLD",
-    "neutral": "HOLD",
-    "activation": "HOLD",
+    "neutral": "PASS_920_HOME_ONE_CONTEXT_OTHER_CONTEXTS_HOLD",
+    "activation": "OBSERVED_GEOMETRIC_INTERSECTION_BRACKET_NOT_CAUSAL_THRESHOLD",
     "media": "HOLD_ORB_NO_RETEST",
     "attribution": "HOLD",
     "source": "HOLD",
     "visualParity": "HOLD"
   },
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "runs": {
+    "initial": 49759351322,
+    "local": 49759425266,
+    "observation": 49759425316
+  }
 }

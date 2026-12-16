@@ -1,0 +1,38 @@
+{
+  "artifact": 16979637366,
+  "width": 920,
+  "scope": "home after reveal",
+  "snapshots": 4,
+  "matrices": 20,
+  "states": [
+    "settled",
+    "focus",
+    "blur",
+    "blur-confirm"
+  ],
+  "centerZ": [
+    3,
+    6,
+    3,
+    3
+  ],
+  "centerFocus": [
+    false,
+    true,
+    false,
+    false
+  ],
+  "hoverAll": false,
+  "blurVsSettledMaxMatrixError": 0,
+  "blurConfirmVsSettledMaxMatrixError": 0,
+  "focusScales": [
+    0.970000238373682,
+    0.9699996911901569,
+    1.05,
+    0.9699999376417506,
+    0.9699998036314235
+  ],
+  "neutralScaleApprox": 1,
+  "classification": "FROZEN_NEUTRAL_CRITERION_PASS_ONE_CONTEXT; historic mobile and other contexts HOLD",
+  "limitations": "No proof of original event controller; observed settled scales, local synthetic preview uses conditional scale. No shadow-clock attribution."
+}

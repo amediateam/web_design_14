@@ -40,5 +40,23 @@
       }
     }
   },
-  "conclusion": "Outer delayed exponential matches overdamped spring nearly equally; stiffness, damping and mass are not uniquely identified. Parameters are numerical candidates with a sample-relative clock, not original values."
+  "conclusion": "Outer delayed exponential matches overdamped spring nearly equally; stiffness, damping and mass are not uniquely identified. Parameters are numerical candidates with a sample-relative clock, not original values.",
+  "retrospective": {
+    "artifact": 16973468090,
+    "width": 900,
+    "clock": "relative first post-scroll sample",
+    "samplesPerTrack": 5,
+    "outer": {
+      "mae": 0.014594729831205088,
+      "maxError": 0.07037650891097769
+    },
+    "inner": {
+      "mae": 0.010683796502797592,
+      "maxError": 0.05227229712724951
+    },
+    "threshold": 0.05,
+    "tracksPass": 0,
+    "tracksTotal": 2,
+    "classification": "RETROSPECTIVE_REJECTION_NOT_NEW_HOLDOUT"
+  }
 }

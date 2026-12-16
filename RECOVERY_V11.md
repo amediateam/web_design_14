@@ -3,3 +3,6 @@ Baseline 6a33a56ecdcfd554f585eba9c31ea60800dd7298. Three provided archives verif
 
 ## Alternative calibration and registered runs
 Same 13 archival samples per outer/inner track: delayed exponential MAE .00371309/.00486515, critical damping .01075166/.01086134, bounded overdamped .00371334/.00443568. Outer exponential nearly indistinguishable from overdamped fit, so no unique stiffness/damping identification. Frozen predictions commit a9a58a7c27cfe6e51d97f236082ce25ccf7c6433 precedes public observation. CI 49747926487/49747988740 and holdout 49747988851 registered. All new acceptance pending actual artifacts.
+
+## Retrospective cross-context spring check
+Apply frozen V10 parameters without refitting to archival V9 900px reveal (5 samples each track). Outer MAE .01459473/max .07037651; inner MAE .01068380/max .05227230. Both exceed .05 maximum-error criterion. This is retrospective negative evidence, not the new independent holdout. Sample-relative clocks may differ; no universal motion claim.

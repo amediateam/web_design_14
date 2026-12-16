@@ -12,7 +12,7 @@
     "route": "/research/fan-v9",
     "newBrowser": 4,
     "newUnit": 5,
-    "status": "PENDING"
+    "status": "HOLD_ACCESSIBLE_NAME_RETEST"
   },
   "original": {
     "geometry": "FROZEN_SIZE_1_OF_6_NEUTRAL_STATE_UNAVAILABLE",
@@ -28,5 +28,21 @@
     "initial": 49744005295,
     "local": 49744066601,
     "observation": 49744066779
-  }
+  },
+  "failedCI": [
+    {
+      "run": 49744005295,
+      "artifact": 16973358797,
+      "browserPassed": 118,
+      "browserFailed": 1,
+      "unitPassed": 47
+    },
+    {
+      "run": 49744066601,
+      "artifact": 16972534574,
+      "browserPassed": 118,
+      "browserFailed": 1,
+      "unitPassed": 47
+    }
+  ]
 }

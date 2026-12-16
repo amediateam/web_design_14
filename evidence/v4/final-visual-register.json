@@ -1,0 +1,178 @@
+{
+  "artifact": 16967586563,
+  "rows": [
+    {
+      "width": 390,
+      "png": [
+        390,
+        3731
+      ],
+      "path": "test-results/integration-v4-V4-calibration-390/v4.png",
+      "sha256": "97644d85fc6bd34cf3f62e2069ae316ad3b1670774c18886d00a70468607c824",
+      "geometry": {
+        "wall": 383.41,
+        "measured": 383.40625,
+        "absoluteError": 0.003750000000025011,
+        "homeFontSize": 44,
+        "casesFontSize": 36
+      },
+      "navigationPatch": {
+        "x": 62,
+        "y": 906,
+        "width": 24,
+        "height": 16,
+        "expectedRgb": [
+          215,
+          242,
+          139
+        ],
+        "channelTolerance": 2,
+        "requiredCoverage": 0.95,
+        "ciMatching": 384,
+        "offlineMatching": 384,
+        "total": 384,
+        "attempt": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "width": 810,
+      "png": [
+        810,
+        3446
+      ],
+      "path": "test-results/integration-v4-V4-measured-holdout-profile-810/v4.png",
+      "sha256": "be32d6762869ce6ff4d5161db0cfda58260b31d96e169f4495bc27696fdf80c6",
+      "geometry": {
+        "wall": 547.7,
+        "measured": 547.6875,
+        "absoluteError": 0.012500000000045475,
+        "homeFontSize": 72,
+        "casesFontSize": 52
+      },
+      "navigationPatch": {
+        "x": 74,
+        "y": 920,
+        "width": 24,
+        "height": 16,
+        "expectedRgb": [
+          215,
+          242,
+          139
+        ],
+        "channelTolerance": 2,
+        "requiredCoverage": 0.95,
+        "ciMatching": 384,
+        "offlineMatching": 384,
+        "total": 384,
+        "attempt": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "width": 1024,
+      "png": [
+        1024,
+        3469
+      ],
+      "path": "test-results/integration-v4-V4-calibration-1024/v4.png",
+      "sha256": "56e68c46276efe71b4e39c8afdb0e723f97094d6c8fa2bf84c994747390e3282",
+      "geometry": {
+        "wall": 538.05,
+        "measured": 538.046875,
+        "absoluteError": 0.0031249999999545253,
+        "homeFontSize": 72,
+        "casesFontSize": 52
+      },
+      "navigationPatch": {
+        "x": 78,
+        "y": 876,
+        "width": 24,
+        "height": 16,
+        "expectedRgb": [
+          215,
+          242,
+          139
+        ],
+        "channelTolerance": 2,
+        "requiredCoverage": 0.95,
+        "ciMatching": 384,
+        "offlineMatching": 384,
+        "total": 384,
+        "attempt": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "width": 1200,
+      "png": [
+        1200,
+        3882
+      ],
+      "path": "test-results/integration-v4-V4-measured-holdout-profile-1200/v4.png",
+      "sha256": "71f81c663c7142c34cceccd6e19174198b32fc78a52cd0dcdf79a46ba789264e",
+      "geometry": {
+        "wall": 631.91,
+        "measured": 631.90625,
+        "absoluteError": 0.0037499999999681677,
+        "homeFontSize": 97,
+        "casesFontSize": 72
+      },
+      "navigationPatch": {
+        "x": 114,
+        "y": 1111,
+        "width": 24,
+        "height": 16,
+        "expectedRgb": [
+          215,
+          242,
+          139
+        ],
+        "channelTolerance": 2,
+        "requiredCoverage": 0.95,
+        "ciMatching": 384,
+        "offlineMatching": 384,
+        "total": 384,
+        "attempt": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "png": [
+        1440,
+        3932
+      ],
+      "path": "test-results/integration-v4-V4-calibration-1440/v4.png",
+      "sha256": "91003a4be0acf6cdf287c0e25cec1ede4e34ad2010034c697596ce3b43b53b08",
+      "geometry": {
+        "wall": 759.91,
+        "measured": 759.90625,
+        "absoluteError": 0.0037499999999681677,
+        "homeFontSize": 97,
+        "casesFontSize": 72
+      },
+      "navigationPatch": {
+        "x": 234,
+        "y": 1033,
+        "width": 24,
+        "height": 16,
+        "expectedRgb": [
+          215,
+          242,
+          139
+        ],
+        "channelTolerance": 2,
+        "requiredCoverage": 0.95,
+        "ciMatching": 384,
+        "offlineMatching": 384,
+        "total": 384,
+        "attempt": 1
+      },
+      "status": "PASS"
+    }
+  ],
+  "independentVerification": "PNG decoded offline with Pillow, same interior patch as browser; contact sheet reviewed",
+  "maxWallAbsoluteError": 0.012500000000045475,
+  "originalVisualParity": "HOLD"
+}

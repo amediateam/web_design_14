@@ -1,6 +1,6 @@
 {
   "version": "4.0",
-  "overall": "PARTIAL_PENDING_CI",
+  "overall": "V4_LOCAL_ACCEPTED_ORIGINAL_PARITY_HOLD",
   "baseline": {
     "commit": "7538a9ddbef2382bd93bfc27b37722922503d61e",
     "browser": 79,
@@ -13,7 +13,7 @@
     "route": "/research/integration",
     "newBrowser": 10,
     "newUnit": 6,
-    "status": "HOLD_PIXEL_VERIFIED_RETEST"
+    "status": "PASS_10_BROWSER_6_UNIT_AND_5_PIXEL_VERIFIED_CAPTURES"
   },
   "original": {
     "typography": "FIVE_MEASURED_WIDTHS_NO_UNUSED_HOLDOUT",
@@ -47,7 +47,49 @@
     "pixelVerifiedRetest": {
       "run": 49729048618,
       "commit": "a7f1d08dce4badc5f238504c079599e49344fc74",
-      "status": "PENDING_AT_CHECK"
+      "status": "PASS",
+      "artifact": 16967586563
     }
+  },
+  "final": {
+    "run": 49729048618,
+    "job": 153190488804,
+    "testedCommit": "a7f1d08dce4badc5f238504c079599e49344fc74",
+    "conclusion": "success",
+    "artifact": 16967586563,
+    "archiveBytes": 5874802,
+    "sha256": "8d2e6349921705b102439bd8f321222b909e52e87aba450193e23a54ea80b14c",
+    "reportSha256": "47734649b0851206532688586d2d4dba5435bd1e16908c1c23632609c5daedd2",
+    "crc": "PASS",
+    "browserPassed": 89,
+    "unitPassed": 10,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "modules": 62,
+    "geometry": {
+      "historicalRoute": 42,
+      "v3Lab": 5,
+      "v4Lab": 5,
+      "total": 52
+    },
+    "png": {
+      "total": 52,
+      "verified": 52,
+      "protectedV3": 47,
+      "protectedByteIdentical": 47,
+      "newV4": 5
+    },
+    "visual": {
+      "navigationPatches": 5,
+      "perPatchPixels": 384,
+      "totalPixels": 1920,
+      "matchedPixels": 1920,
+      "firstAttemptPass": 5,
+      "offlineIndependentMatch": 5,
+      "contactSheet": "REVIEWED_ALL_FIVE_NAV_VISIBLE_NO_OBVIOUS_BLOCKING_DEFECT",
+      "scope": "local navigation raster readiness and overview, not original visual parity"
+    },
+    "originalReaudit": false
   }
 }

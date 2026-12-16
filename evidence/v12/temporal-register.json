@@ -12,5 +12,142 @@
   "distinctMatrixSets": 1,
   "activation": "NOT_OBSERVED",
   "requestCapReached": true,
-  "classification": "inactive trace, no spring score; targeted home-first observation justified by cap confound"
+  "classification": "inactive trace, no spring score; targeted home-first observation justified by cap confound",
+  "homeFirst": {
+    "run": 49750989923,
+    "artifact": 16976371829,
+    "sha256": "e4e18318bd1b6e1c8534ec5d4cbdd7d1c5cb3fef28a413281151b0d89d6c5b38",
+    "jsonSha256": "3c0470eb498b7396807f9be0d244c0def925e0d5b1e0af8dc8391f4ec728c4ae",
+    "crc": "PASS",
+    "http": 200,
+    "requests": {
+      "allowed": 156,
+      "blocked": 3,
+      "mediaExcluded": 0,
+      "stopped": null
+    },
+    "width": 980,
+    "frames": 187,
+    "cardMatrices": 935,
+    "distinctMatrixSets": 77,
+    "hoverFrames": 0,
+    "visibleVerticalFrames": 156,
+    "actions": [
+      {
+        "elapsed": 152.8,
+        "y": 7178.37109375
+      },
+      {
+        "elapsed": 503,
+        "y": 7853.37109375
+      },
+      {
+        "elapsed": 853.1,
+        "y": 8168.37109375
+      }
+    ],
+    "frameInterval": {
+      "min": 16.5,
+      "median": 16.7,
+      "max": 16.8
+    },
+    "activation": "OBSERVED",
+    "clock": "relative to second scroll action at elapsed503ms; not internal animation clock",
+    "firstChangeBrackets": [
+      {
+        "indices": [
+          2
+        ],
+        "ms": [
+          0,
+          18.5
+        ]
+      },
+      {
+        "indices": [
+          1,
+          3
+        ],
+        "ms": [
+          77,
+          88.5
+        ]
+      },
+      {
+        "indices": [
+          0,
+          4
+        ],
+        "ms": [
+          149.9,
+          166.7
+        ]
+      }
+    ],
+    "firstSustainedWithinTolerance": [
+      {
+        "indices": [
+          2
+        ],
+        "ms": 1050
+      },
+      {
+        "indices": [
+          1,
+          3
+        ],
+        "ms": 1149.9
+      },
+      {
+        "indices": [
+          0,
+          4
+        ],
+        "ms": 1233.2
+      }
+    ],
+    "tolerance": 0.05,
+    "initialX": [
+      366.4,
+      183.2,
+      0,
+      -183.2,
+      -366.4
+    ],
+    "finalX": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "finalY": [
+      -22.62,
+      56.55,
+      -41.47,
+      49.01,
+      -26.39
+    ],
+    "finalIdenticalMatrixFrames": 81,
+    "archivalSpringDiagnostic": {
+      "condition": "V11 parameters unchanged, same 980px context in a new trial; second scroll action clock chosen after observation; not preregistered independent model score",
+      "outer": {
+        "samples": 157,
+        "mae": 0.010937410929275622,
+        "maxError": 0.15660733570903818,
+        "withinTolerance": 144
+      },
+      "inner": {
+        "samples": 157,
+        "mae": 0.011282380211088745,
+        "maxError": 0.10629425055849151,
+        "withinTolerance": 142
+      },
+      "threshold": 0.05,
+      "tracksPass": 0,
+      "tracksTotal": 2
+    },
+    "classification": "ACTIVE_REVEAL_OBSERVED_EXACT_TRIGGER_AND_SCHEDULER_HOLD",
+    "quantization": "HOLD_RAF_CADENCE_ONLY"
+  }
 }

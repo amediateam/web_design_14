@@ -18,18 +18,33 @@
     "layout": "FROZEN_7_OF_9_REVISED_CALIBRATION",
     "height": "CONDITIONAL_CHILD_SUM_CALIBRATION",
     "breakpoints": "OBSERVED_ADJACENT_INTEGER_680_1064_810_1200",
-    "reveal": "HOLD_143_UNCHANGED_FRAMES_REQUEST_CAP",
-    "timing": "HOLD",
+    "reveal": "ACTIVE_HOME_FIRST_187_FRAMES_77_STATES",
+    "timing": "HOLD_OBSERVED_CENTER_OUT_BRACKETS_NOT_EXACT_CLOCK",
     "media": "HOLD_ORB_NO_RETEST",
     "attribution": "HOLD",
     "source": "HOLD",
     "visualParity": "HOLD",
-    "neutral": "HOLD_ALL_9_Z6"
+    "neutral": "HOLD_ALL_9_Z6",
+    "spring": "HOLD_ARCHIVAL_DIAGNOSTIC_0_OF_2"
   },
   "deployment": "NOT_RUN",
   "runs": {
     "initial": 49750372330,
     "local": 49750450735,
-    "observation": 49750450837
+    "observation": 49750450837,
+    "refined": 49750989828,
+    "homeFirst": 49750989923
+  },
+  "initialCI": {
+    "run": 49750450735,
+    "artifact": 16976626229,
+    "sha256": "73898231ef81b6bc33e35272dad3fe9cd50917af70c6e00104f00b54e3703444",
+    "browser": 133,
+    "unit": 64,
+    "geometry": 77,
+    "protectedGeometryEqual": 74,
+    "png": 77,
+    "protectedPngByteIdentical": 74,
+    "crc": "PASS"
   }
 }

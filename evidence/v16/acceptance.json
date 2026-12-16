@@ -29,5 +29,18 @@
     "source": "HOLD",
     "visualParity": "HOLD"
   },
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "runs": {
+    "initial": 49761910165,
+    "duplicateInitial": 49762019611,
+    "observation": 49762019626
+  },
+  "defects": [
+    {
+      "run": 49761910165,
+      "reason": "TS2339 C missing from V15 pose declaration",
+      "fix": "Read C directly from typed V13 refinedProfile; no V15 modifications.",
+      "status": "RETEST_REQUIRED"
+    }
+  ]
 }

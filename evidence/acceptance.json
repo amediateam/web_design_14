@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "overall": "PARTIAL",
+  "overall": "V2_LOCAL_ACCEPTED_ORIGINAL_RECOVERY_HOLD",
   "routeEvidence": {
     "status": "HTTP_METADATA_PASS",
     "count": 14,
@@ -35,12 +35,22 @@
       810,
       1200
     ],
-    "local": "PENDING_CI",
+    "local": "PASS_42_OF_42_PLUS_4_BOUNDARIES",
     "originalGeometry": "HOLD"
   },
   "visualParity": "HOLD",
   "apiContracts": "HOLD",
-  "build": "PASS_V1",
-  "browser": "HOLD_V2_CI_PENDING",
-  "deployment": "NOT_RUN"
+  "build": "PASS_49717106271",
+  "browser": "PASS_67_OF_67",
+  "deployment": "NOT_RUN",
+  "unit": "PASS_4_OF_4",
+  "localVisualReview": "PASS_CONTACT_SHEET_NO_OBVIOUS_BLOCKER",
+  "finalEvidence": {
+    "run": 49717106271,
+    "artifact": 16962357876,
+    "testedCommit": "8b87f2cbb3b3987604a73c1f2be17b9e8399b073",
+    "geometry": 42,
+    "png": 42,
+    "originalReaudit": false
+  }
 }

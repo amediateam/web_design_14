@@ -1,0 +1,636 @@
+{
+  "sourceArtifact": 16962357876,
+  "rows": [
+    {
+      "route": "/",
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 390,
+        "height": 3128,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/case-studies",
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 390,
+        "height": 1874,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/company",
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 390,
+        "height": 1723,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/cookie-policy",
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 390,
+        "height": 1008,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/creators",
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 390,
+        "height": 2100,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/join/brands",
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "main": true,
+      "navigation": false,
+      "errors": [],
+      "png": {
+        "width": 390,
+        "height": 952,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/join",
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "main": true,
+      "navigation": false,
+      "errors": [],
+      "png": {
+        "width": 390,
+        "height": 952,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/partners/pinterest",
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 390,
+        "height": 1769,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/partners/snapchat",
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 390,
+        "height": 1769,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/partners/tiktok",
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 390,
+        "height": 1769,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/partners/youtube",
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 390,
+        "height": 1769,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/privacy",
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 390,
+        "height": 1008,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/resources",
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 390,
+        "height": 1748,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/terms",
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 390,
+        "height": 1008,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 768,
+        "height": 3030,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/case-studies",
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 768,
+        "height": 1693,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/company",
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 768,
+        "height": 1638,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/cookie-policy",
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 768,
+        "height": 981,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/creators",
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 768,
+        "height": 2050,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/join/brands",
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "main": true,
+      "navigation": false,
+      "errors": [],
+      "png": {
+        "width": 768,
+        "height": 925,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/join",
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "main": true,
+      "navigation": false,
+      "errors": [],
+      "png": {
+        "width": 768,
+        "height": 925,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/partners/pinterest",
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 768,
+        "height": 1684,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/partners/snapchat",
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 768,
+        "height": 1684,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/partners/tiktok",
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 768,
+        "height": 1684,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/partners/youtube",
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 768,
+        "height": 1684,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/privacy",
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 768,
+        "height": 981,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/resources",
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 768,
+        "height": 1693,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/terms",
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 768,
+        "height": 981,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 1440,
+        "height": 2467,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/case-studies",
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 1440,
+        "height": 1364,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/company",
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 1440,
+        "height": 1326,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/cookie-policy",
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 1440,
+        "height": 1002,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/creators",
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 1440,
+        "height": 1826,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/join/brands",
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "main": true,
+      "navigation": false,
+      "errors": [],
+      "png": {
+        "width": 1440,
+        "height": 974,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/join",
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "main": true,
+      "navigation": false,
+      "errors": [],
+      "png": {
+        "width": 1440,
+        "height": 974,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/partners/pinterest",
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 1440,
+        "height": 1372,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/partners/snapchat",
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 1440,
+        "height": 1372,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/partners/tiktok",
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 1440,
+        "height": 1372,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/partners/youtube",
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 1440,
+        "height": 1372,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/privacy",
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 1440,
+        "height": 1002,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/resources",
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 1440,
+        "height": 1336,
+        "decoded": true
+      }
+    },
+    {
+      "route": "/terms",
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "main": true,
+      "navigation": true,
+      "errors": [],
+      "png": {
+        "width": 1440,
+        "height": 1002,
+        "decoded": true
+      }
+    }
+  ],
+  "review": "All 42 PNGs decoded; contact sheet reviewed, no obvious blocker at overview scale; no original comparison."
+}

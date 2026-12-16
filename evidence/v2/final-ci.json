@@ -1,0 +1,45 @@
+{
+  "testedCommit": "8b87f2cbb3b3987604a73c1f2be17b9e8399b073",
+  "runs": [
+    {
+      "id": 49717064377,
+      "job": 153151275071,
+      "conclusion": "failure",
+      "reason": "Node ESM JSON import",
+      "unitPassed": 4,
+      "build": "PASS"
+    },
+    {
+      "id": 49717106271,
+      "job": 153151420490,
+      "conclusion": "success",
+      "unitPassed": 4,
+      "unitFailed": 0,
+      "browserPassed": 67,
+      "browserFailed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "modulesTransformed": 51,
+      "suites": {
+        "layout-boundaries.spec.ts": 6,
+        "responsive.spec.ts": 43,
+        "smoke.spec.ts": 18
+      },
+      "artifact": {
+        "id": 16962357876,
+        "bytes": 3816405,
+        "sha256": "0cf400c159f296533ddafb528594b1725c960f9f804b62fea06ec60d132b688e",
+        "digestVerified": true,
+        "crc": "PASS",
+        "reportSha256": "b4e3674a65adc3a607a185a7d711be4eff3872952a958519cb68bbf8fc59a997"
+      }
+    }
+  ],
+  "metadataCorrection": {
+    "path": "/terms",
+    "previous": "9c21aa13bdc783a1bd8bc5ceda7374dd95e889bc835984662fbf55c53d903",
+    "corrected": "9c21aa13bdc783a1bd8bcabc5ceda7374dd95e889bc835984662fbf55c53d903",
+    "sourceArtifact": 16960604695
+  },
+  "scope": "local independent implementation only"
+}

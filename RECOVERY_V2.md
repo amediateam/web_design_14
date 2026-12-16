@@ -12,3 +12,6 @@ Run 49716814803 SUCCESS, artifact 16960604695 ZIP digest independently verified.
 
 ## CI follow-up
 Run 49716814679: four unit tests, build and Chromium installation PASS. Browser test discovery FAIL: Node 22 ESM JSON import requires an import attribute. Replaced direct JSON imports in the two Playwright specs with explicit readFileSync/JSON.parse (identical fixture; assertions preserved). No browser cases executed in that run. Artifact 16962790234 (metadata). New full CI required.
+
+## Final acceptance — 2026-12-16
+49717064377 failed on the known JSON import defect; 49717106271 on 8b87f2cbb3b3987604a73c1f2be17b9e8399b073 passed all steps, 4/4 unit and 67/67 browser tests (0 skipped/flaky/failed). Artifact 16962357876 SHA-256 and ZIP CRC verified; report parsed; 42 unique route/width geometry records, zero horizontal overflow or page errors, 42 decoded PNGs reviewed in contact sheet. Local V2 accepted within independent implementation scope. Historical artifact 16960604695 rechecked offline; corrected transcription error in /terms SHA-256. No original requests repeated. Original source, exact module graph, visual/motion/API parity remain HOLD. Evidence-only closing commit; tested code unchanged. No deployment.

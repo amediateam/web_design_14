@@ -1,0 +1,182 @@
+{
+  "artifact": 16969094238,
+  "run": 49733722935,
+  "sha256": "ec985098c2f94a7cab639b422e06995a4435b4a73519dab595002f9b7b7d6ef0",
+  "jsonSha256": "defc20fc4a6216d01941cde1f5362882b0f597681344e16a0a74899bcfa10437",
+  "frozenSha256": "635e85d832e764374f2ad73fc6ece057e87e823f9050c2bad8c4774afc8108c3",
+  "crc": "PASS",
+  "http": [
+    200,
+    200
+  ],
+  "requests": {
+    "allowed": 250,
+    "blocked": 29,
+    "policyMediaBlocked": 4,
+    "budgetImagesBlocked": 19,
+    "stopped": null
+  },
+  "geometry": {
+    "profiles": 8,
+    "matrixRecords": 40,
+    "home": [
+      {
+        "width": 390,
+        "step": 130.9,
+        "y": 40.68,
+        "card": [
+          238,
+          339
+        ],
+        "fixedMaxXError": 52.6,
+        "proportionalMaxXError": 117.54588
+      },
+      {
+        "width": 768,
+        "step": 145.6,
+        "y": 37.08,
+        "card": [
+          221,
+          309
+        ],
+        "fixedMaxXError": 23.2,
+        "proportionalMaxXError": 7.13035
+      },
+      {
+        "width": 1024,
+        "step": 192,
+        "y": 47.16,
+        "card": [
+          291,
+          393
+        ],
+        "fixedMaxXError": 69.6,
+        "proportionalMaxXError": 5.24047
+      },
+      {
+        "width": 1440,
+        "step": 254.56,
+        "y": 56.04,
+        "card": [
+          344,
+          467
+        ],
+        "fixedMaxXError": 194.72,
+        "proportionalMaxXError": 23.51059
+      }
+    ],
+    "fixedPass": 0,
+    "proportionalPass": 0,
+    "total": 4,
+    "homeStackedAabbPairOverlaps": 40,
+    "caseAabbPairOverlaps": 19,
+    "overlapDefinition": "axis-aligned bounding boxes, not visible painted area",
+    "casesSettledAngles": [
+      6,
+      -8,
+      -3.5,
+      6.5,
+      3
+    ],
+    "casesYRatios": [
+      -0.06,
+      0.15,
+      -0.11,
+      0.13,
+      -0.07
+    ]
+  },
+  "interaction": {
+    "trials": 2,
+    "snapshots": 14,
+    "matrixRecords": 70,
+    "target": 2,
+    "durationMs": 600,
+    "easing": [
+      0.2,
+      0.7,
+      0.2,
+      1
+    ],
+    "homeConfoundedByScrollReveal": true,
+    "casesHover600": {
+      "actualMs": 630.6,
+      "angles": [
+        8.97656,
+        -10.97657,
+        -0.02735,
+        9.47654,
+        5.97654
+      ],
+      "x": [
+        -49.0681,
+        -69.2726,
+        0,
+        69.2726,
+        49.0681
+      ],
+      "y": [
+        -11.8821,
+        70.6479,
+        -15.935,
+        62.7879,
+        -15.8121
+      ]
+    },
+    "casesBaseline": {
+      "angles": [
+        6,
+        -8,
+        -3.5,
+        6.5,
+        3
+      ],
+      "x": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        -23.58,
+        58.95,
+        -43.23,
+        51.09,
+        -27.51
+      ]
+    },
+    "focus": "programmatic focus; all five targets change; keyboard tab behavior not tested",
+    "null": "REJECTED_CASES_CONTEXT",
+    "endpoint": "HOLD_NOT_FULLY_SETTLED"
+  },
+  "media": {
+    "samples": 4,
+    "videoObservations": 16,
+    "host": "r2.vidzflow.com",
+    "readyState": 0,
+    "networkState": 3,
+    "errorCode": 4,
+    "currentTime": 0,
+    "preload": "none",
+    "autoplay": false,
+    "muted": true,
+    "loop": true,
+    "failedByLabPolicy": 4,
+    "originFailureNotProven": true
+  },
+  "attribution": {
+    "exactMatches": 0,
+    "partialMatches": 0,
+    "logoStructuralCounts": [
+      6,
+      30
+    ],
+    "logoSampleCap": 30,
+    "ctaCounts": [
+      2,
+      1
+    ],
+    "status": "HOLD"
+  }
+}

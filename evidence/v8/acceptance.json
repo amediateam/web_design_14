@@ -10,14 +10,14 @@
   "overall": "PARTIAL_PENDING_CI_AND_HOLDOUT",
   "local": {
     "route": "/research/fan-v8",
-    "newBrowser": 6,
-    "newUnit": 6,
-    "status": "PENDING"
+    "newBrowser": 8,
+    "newUnit": 9,
+    "status": "PENDING_REFINED_CI"
   },
   "original": {
-    "fanGeometry": "HOLD",
-    "interaction": "HOLD",
-    "mediaLifecycle": "HOLD",
+    "fanGeometry": "BOTH_FROZEN_MODELS_REJECTED_SAMPLED_STATE_GEOMETRY",
+    "interaction": "OBSERVED_600MS_CONTEXTUAL_HOVER_FOCUS",
+    "mediaLifecycle": "HOLD_POLICY_BLOCKED_VIDZFLOW",
     "attribution": "HOLD",
     "source": "HOLD",
     "visualParity": "HOLD"

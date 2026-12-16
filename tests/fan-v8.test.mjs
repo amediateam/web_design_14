@@ -5,3 +5,8 @@ test('V8 matrix decomposition',()=>{const p=decompose([.999391,.0348995,-.034899
 test('V8 lifecycle does not infer playing from loop flag',()=>{assert.equal(lifecycle({readyState:0,paused:true,currentTime:0}),'UNLOADED');assert.equal(lifecycle({readyState:4,paused:true,currentTime:0}),'READY_PAUSED');assert.equal(lifecycle({readyState:4,paused:false,currentTime:0}),'PLAYBACK_CANDIDATE');});
 test('V8 lifecycle errors and validation',()=>{assert.equal(lifecycle({readyState:0,paused:true,currentTime:0,error:true}),'ERROR');assert.throws(()=>lifecycle({readyState:5,paused:true,currentTime:0}));assert.throws(()=>decompose([1,2]));});
 test('V8 selection wraps',()=>{assert.equal(nextIndex(0,-1),4);assert.equal(nextIndex(4,1),0);});
+
+import {observedFan,stateCard,transition} from '../src/research/v8/fan.mjs';
+test('V8 observed layer preserves rejected candidate',()=>{assert.equal(observedFan(390).step,130.9);assert.notEqual(fanProfile(390).step,130.9);assert.equal(observedFan(850).classification,'INTERPOLATED_LOCAL_HYPOTHESIS');});
+test('V8 stack compensates matrix offset',()=>{const p=observedFan(1024);for(let i=0;i<5;i++){const c=stateCard(p,i,'stacked');assert.equal(c.baseX+c.x,0);}});
+test('V8 sampled spread and engagement',()=>{const p=observedFan(1024);assert.equal(stateCard(p,2).angle,-3.5);assert.equal(stateCard(p,0,'spread',true).x,-49.0681);assert.equal(transition.ms,600);});

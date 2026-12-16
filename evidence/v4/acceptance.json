@@ -43,6 +43,11 @@
     "visualRetestCommit": "4866356fa522e6e2ac7791912783e4df224a3f70",
     "visualRetestStatus": "FAIL_84_OF_89_OFFSCREEN_IFRAME_RAF_TIMEOUT",
     "visualRetestArtifact": 16966348385,
-    "visualRetestArtifactSha256": "12869fa8e8e07d6610b69577f33854ab5ab93dacd339a6abe85b8550ab1a9661"
+    "visualRetestArtifactSha256": "12869fa8e8e07d6610b69577f33854ab5ab93dacd339a6abe85b8550ab1a9661",
+    "pixelVerifiedRetest": {
+      "run": 49729048618,
+      "commit": "a7f1d08dce4badc5f238504c079599e49344fc74",
+      "status": "PENDING_AT_CHECK"
+    }
   }
 }

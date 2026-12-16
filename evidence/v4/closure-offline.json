@@ -1,0 +1,86 @@
+{
+  "scope": "offline archival revalidation; no public original requests",
+  "runtime": {
+    "artifact": 16966328656,
+    "archiveSha256": "d1c67b6369923eadc53df0b74fd21ab58ee5c6166f54d6709dc3f535763d5b7a",
+    "jsonSha256": "2d142bda8f9cbd6f63b75f7d7f155826e3b8da1d470cf67662d60be24c3b5104",
+    "crc": "PASS",
+    "samples": 20,
+    "wallSamples": 12,
+    "mediaRecords": 480,
+    "animations": 213,
+    "routeScopedTargets": 28,
+    "insideWall": 0,
+    "fixedNavSamples": 20,
+    "columns": 27,
+    "pitchChecks": 104,
+    "gapChecks": 52,
+    "profiles": [
+      {
+        "width": 390,
+        "card": 187,
+        "pitch": 203,
+        "pitchMatches": 26,
+        "pairedVideoGap": 16,
+        "gapMatches": 13
+      },
+      {
+        "width": 810,
+        "card": 254,
+        "pitch": 278,
+        "pitchMatches": 26,
+        "pairedVideoGap": 24,
+        "gapMatches": 13
+      },
+      {
+        "width": 1200,
+        "card": 282,
+        "pitch": 306,
+        "pitchMatches": 26,
+        "pairedVideoGap": 24,
+        "gapMatches": 13
+      },
+      {
+        "width": 1440,
+        "card": 342,
+        "pitch": 366,
+        "pitchMatches": 26,
+        "pairedVideoGap": 24.01,
+        "gapMatches": 13
+      }
+    ],
+    "resourceCompleteness": "HOLD"
+  },
+  "archives": [
+    {
+      "artifact": 16966142862,
+      "sha256": "7e2d4887512d52fbfc0ef9be82fed8bacd77eb0319e93b33fb311040cf4b1d67",
+      "reportSha256": "e526f3010fdf61067ee80e52b2d50a1be472c2e5ba1ad81212c2364401c127cc",
+      "browserPassed": 88,
+      "protectedPngIdentical": 47,
+      "newV4Png": 3
+    },
+    {
+      "artifact": 16967535211,
+      "sha256": "0b8d41271c4c58548d8d5f90d343adfae1ec6f1794e53204efb26d5bb97436d1",
+      "reportSha256": "750f285dd1dcfac9ce7fd74973c06c963d0e2e9c3bbb2146c150f34c9d82ab3a",
+      "browserPassed": 89,
+      "protectedPngIdentical": 47,
+      "newV4Png": 5,
+      "geometry": 52,
+      "visualAcceptance": "HOLD"
+    },
+    {
+      "artifact": 16966348385,
+      "sha256": "12869fa8e8e07d6610b69577f33854ab5ab93dacd339a6abe85b8550ab1a9661",
+      "reportSha256": "b9342702d01dac677ae7c1a4bf31c9c2527c077d6cc20c45f3072d0686cf41a0",
+      "browserPassed": 84,
+      "browserFailed": 5,
+      "protectedPngIdentical": 47,
+      "newV4Png": 0,
+      "visualAcceptance": "FAIL"
+    }
+  ],
+  "baselineArtifact": 16966745920,
+  "baselinePng": 47
+}

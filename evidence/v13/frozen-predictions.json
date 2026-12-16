@@ -1,0 +1,270 @@
+{
+  "baseline": "d89a99a1c49e126d0c8e0848bada7417c9bb4a00",
+  "widths": [
+    360,
+    460,
+    660,
+    690,
+    800,
+    835,
+    955,
+    1055,
+    1075,
+    1190,
+    1210,
+    1380,
+    1700
+  ],
+  "predictions": [
+    {
+      "width": 360,
+      "padding": 20,
+      "tier": 0,
+      "C": 320,
+      "cardWidth": 217.60000000000002,
+      "pitch": 119.68000000000002,
+      "p": 32,
+      "logo": 30.464000000000006,
+      "media": 162.13333333333335,
+      "label": 19.2,
+      "gaps": 40,
+      "cardHeight": 315.79733333333337,
+      "stageHeight": 419.79733333333337
+    },
+    {
+      "width": 460,
+      "padding": 20,
+      "tier": 0,
+      "C": 420,
+      "cardWidth": 285.6,
+      "pitch": 157.08,
+      "p": 32,
+      "logo": 39.98400000000001,
+      "media": 233.91111111111115,
+      "label": 19.2,
+      "gaps": 40,
+      "cardHeight": 397.0951111111112,
+      "stageHeight": 501.0951111111112
+    },
+    {
+      "width": 660,
+      "padding": 20,
+      "tier": 0,
+      "C": 620,
+      "cardWidth": 320,
+      "pitch": 176,
+      "p": 32,
+      "logo": 40,
+      "media": 270.22222222222223,
+      "label": 19.2,
+      "gaps": 40,
+      "cardHeight": 433.4222222222222,
+      "stageHeight": 537.4222222222222
+    },
+    {
+      "width": 690,
+      "padding": 20,
+      "tier": 1,
+      "C": 650,
+      "cardWidth": 196.96969696969697,
+      "pitch": 130,
+      "p": 20,
+      "logo": 27.575757575757578,
+      "media": 165.69023569023568,
+      "label": 19.2,
+      "gaps": 28,
+      "cardHeight": 280.46599326599323,
+      "stageHeight": 416.46599326599323
+    },
+    {
+      "width": 800,
+      "padding": 20,
+      "tier": 1,
+      "C": 760,
+      "cardWidth": 230.3030303030303,
+      "pitch": 152,
+      "p": 20,
+      "logo": 32.24242424242425,
+      "media": 200.8754208754209,
+      "label": 19.2,
+      "gaps": 28,
+      "cardHeight": 320.31784511784514,
+      "stageHeight": 456.31784511784514
+    },
+    {
+      "width": 835,
+      "padding": 32,
+      "tier": 1,
+      "C": 771,
+      "cardWidth": 233.63636363636365,
+      "pitch": 154.2,
+      "p": 20,
+      "logo": 32.70909090909092,
+      "media": 204.3939393939394,
+      "label": 19.2,
+      "gaps": 28,
+      "cardHeight": 324.3030303030303,
+      "stageHeight": 460.3030303030303
+    },
+    {
+      "width": 955,
+      "padding": 32,
+      "tier": 1,
+      "C": 891,
+      "cardWidth": 270,
+      "pitch": 178.2,
+      "p": 20,
+      "logo": 37.800000000000004,
+      "media": 242.77777777777777,
+      "label": 19.2,
+      "gaps": 28,
+      "cardHeight": 367.77777777777777,
+      "stageHeight": 503.77777777777777
+    },
+    {
+      "width": 1055,
+      "padding": 32,
+      "tier": 1,
+      "C": 991,
+      "cardWidth": 300.3030303030303,
+      "pitch": 198.2,
+      "p": 20,
+      "logo": 42.04242424242425,
+      "media": 274.76430976430976,
+      "label": 19.2,
+      "gaps": 28,
+      "cardHeight": 404.006734006734,
+      "stageHeight": 540.006734006734
+    },
+    {
+      "width": 1075,
+      "padding": 32,
+      "tier": 2,
+      "C": 1011,
+      "cardWidth": 273.2432432432432,
+      "pitch": 202.2,
+      "p": 32,
+      "logo": 38.25405405405406,
+      "media": 220.86786786786786,
+      "label": 19.2,
+      "gaps": 40,
+      "cardHeight": 382.3219219219219,
+      "stageHeight": 518.3219219219219
+    },
+    {
+      "width": 1190,
+      "padding": 32,
+      "tier": 2,
+      "C": 1126,
+      "cardWidth": 304.3243243243243,
+      "pitch": 225.2,
+      "p": 32,
+      "logo": 42.605405405405406,
+      "media": 253.6756756756757,
+      "label": 19.2,
+      "gaps": 40,
+      "cardHeight": 419.4810810810811,
+      "stageHeight": 555.4810810810811
+    },
+    {
+      "width": 1210,
+      "padding": 64,
+      "tier": 2,
+      "C": 1082,
+      "cardWidth": 292.4324324324324,
+      "pitch": 216.4,
+      "p": 32,
+      "logo": 40.94054054054054,
+      "media": 241.1231231231231,
+      "label": 19.2,
+      "gaps": 40,
+      "cardHeight": 405.26366366366364,
+      "stageHeight": 541.2636636636637
+    },
+    {
+      "width": 1380,
+      "padding": 64,
+      "tier": 2,
+      "C": 1252,
+      "cardWidth": 338.3783783783784,
+      "pitch": 250.4,
+      "p": 32,
+      "logo": 47.37297297297298,
+      "media": 289.6216216216216,
+      "label": 19.2,
+      "gaps": 40,
+      "cardHeight": 460.19459459459455,
+      "stageHeight": 596.1945945945945
+    },
+    {
+      "width": 1700,
+      "padding": 64,
+      "tier": 2,
+      "C": 1272,
+      "cardWidth": 343.78378378378375,
+      "pitch": 254.4,
+      "p": 32,
+      "logo": 48,
+      "media": 295.32732732732734,
+      "label": 19.2,
+      "gaps": 40,
+      "cardHeight": 466.5273273273273,
+      "stageHeight": 602.5273273273274
+    }
+  ],
+  "criteria": {
+    "geometry": 0.05,
+    "height": 0.05,
+    "children": 0.05
+  },
+  "heightModel": {
+    "logo": "min(tier===0?40:48,.14*cardWidth)",
+    "media": "(cardWidth-2*p)*19/18",
+    "label": 19.2,
+    "p": [
+      32,
+      20,
+      32
+    ],
+    "gaps": [
+      40,
+      28,
+      40
+    ]
+  },
+  "motion": {
+    "width": 1120,
+    "scrollSteps": [
+      1.4,
+      0.65,
+      0.3
+    ],
+    "nominalActionsMs": [
+      150,
+      500,
+      850
+    ],
+    "clock": "relative second scroll action, predeclared, not internal clock",
+    "activationRequired": true,
+    "firstChangeBrackets": [
+      [
+        0,
+        35
+      ],
+      [
+        60,
+        115
+      ],
+      [
+        130,
+        195
+      ]
+    ],
+    "groupOrder": "center-inner-outer",
+    "settledByMs": 1500,
+    "tolerance": 0.05,
+    "source": 16976371829,
+    "classification": "cross-width repeat candidate with widened frame brackets, not spring identification"
+  },
+  "rule": "Immutable after measurement; preserve inactive trials; no inference from shadow clock."
+}

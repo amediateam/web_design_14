@@ -54,39 +54,9 @@
     "originalReaudit": false
   },
   "currentStage": {
-    "version": "12.0",
-    "register": "evidence/v12/acceptance.json",
-    "status": "V12_LOCAL_ACCEPTED_ORIGINAL_REVISED_LAYOUT_HEIGHT_TIMING_HOLD",
-    "v11HistoricalAccepted": true,
-    "finalEvidence": {
-      "run": 49750989828,
-      "job": 153262091708,
-      "testedCommit": "a83191165a25e390c536b087c47d1e52995e2c6e",
-      "conclusion": "success",
-      "artifact": 16976103253,
-      "bytes": 9020655,
-      "sha256": "0a06407c22342c27ffe20c80aa2e38eff51107fa36baa36a6203c03e6c4fb92d",
-      "reportSha256": "4f3d5ac2142f78e62dc8b93a0a5844b8991efeb79946deebb5299ee47b998455",
-      "crc": "PASS",
-      "browserPassed": 134,
-      "unitPassed": 66,
-      "failed": 0,
-      "skipped": 0,
-      "flaky": 0,
-      "modules": 86,
-      "geometry": {
-        "historical": 74,
-        "new": 3,
-        "total": 77,
-        "historicalRecordsExactlyEqual": 74
-      },
-      "png": {
-        "decoded": 77,
-        "protectedV11": 74,
-        "byteIdentical": 74,
-        "new": 3
-      },
-      "review": "All three refined full-page PNG decoded and contact sheet inspected. Model disclosure and controls visible; clipped outer cards confined to synthetic stage. No obvious blocking overview defect. Not original visual parity."
-    }
+    "version": "13.0",
+    "register": "evidence/v13/acceptance.json",
+    "status": "PARTIAL_PENDING_CI_HOLDOUT",
+    "v12HistoricalAccepted": true
   }
 }

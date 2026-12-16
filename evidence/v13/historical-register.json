@@ -1,0 +1,33 @@
+{
+  "archives": [
+    16976103253,
+    16976486204,
+    16976371829,
+    16975032285
+  ],
+  "crc": "PASS",
+  "protectedV11": 74,
+  "byteIdentical": 74,
+  "baselinePng": 77,
+  "calibration": {
+    "cards": 45,
+    "maximumHeightResidual": 0.014906666666604451,
+    "maximumLogoResidual": 0.009140000000002146,
+    "maximumMediaResidual": 0.013666666666637184,
+    "labelHeight": 19.2031,
+    "logo": "min(40 mobile / 48 other,.14*cardWidth)"
+  },
+  "negative": {
+    "v8": "both models rejected",
+    "v9": "1/6",
+    "v10": "0/6",
+    "v11": "5/6; spring 0/2",
+    "v12": "7/9; spring diagnostic 0/2",
+    "neutral": "HOLD",
+    "inactiveFrames": [
+      98,
+      143
+    ],
+    "orb": 4
+  }
+}

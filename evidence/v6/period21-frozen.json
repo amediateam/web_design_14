@@ -1,0 +1,158 @@
+{
+  "classification": "HISTORICAL_FIT_FROZEN_BEFORE_OPENING_V6_HOLDOUT",
+  "sources": [
+    16966328656,
+    16967892960
+  ],
+  "period": 21,
+  "columns": [
+    {
+      "index": 0,
+      "tag": "img",
+      "offsetRatio": 0.044,
+      "mediaCount": 1
+    },
+    {
+      "index": 1,
+      "tag": "video",
+      "offsetRatio": 0,
+      "mediaCount": 2
+    },
+    {
+      "index": 2,
+      "tag": "img",
+      "offsetRatio": 0.044,
+      "mediaCount": 1
+    },
+    {
+      "index": 3,
+      "tag": "video",
+      "offsetRatio": 0.088,
+      "mediaCount": 2
+    },
+    {
+      "index": 4,
+      "tag": "img",
+      "offsetRatio": 0.044,
+      "mediaCount": 1
+    },
+    {
+      "index": 5,
+      "tag": "video",
+      "offsetRatio": 0,
+      "mediaCount": 2
+    },
+    {
+      "index": 6,
+      "tag": "img",
+      "offsetRatio": 0.044,
+      "mediaCount": 1
+    },
+    {
+      "index": 7,
+      "tag": "video",
+      "offsetRatio": 0,
+      "mediaCount": 2
+    },
+    {
+      "index": 8,
+      "tag": "img",
+      "offsetRatio": 0.044,
+      "mediaCount": 1
+    },
+    {
+      "index": 9,
+      "tag": "video",
+      "offsetRatio": 0.088,
+      "mediaCount": 2
+    },
+    {
+      "index": 10,
+      "tag": "img",
+      "offsetRatio": 0.044,
+      "mediaCount": 1
+    },
+    {
+      "index": 11,
+      "tag": "video",
+      "offsetRatio": 0,
+      "mediaCount": 2
+    },
+    {
+      "index": 12,
+      "tag": "img",
+      "offsetRatio": 0.044,
+      "mediaCount": 1
+    },
+    {
+      "index": 13,
+      "tag": "video",
+      "offsetRatio": 0,
+      "mediaCount": 2
+    },
+    {
+      "index": 14,
+      "tag": "img",
+      "offsetRatio": 0.044,
+      "mediaCount": 1
+    },
+    {
+      "index": 15,
+      "tag": "video",
+      "offsetRatio": 0.088,
+      "mediaCount": 2
+    },
+    {
+      "index": 16,
+      "tag": "img",
+      "offsetRatio": 0.044,
+      "mediaCount": 1
+    },
+    {
+      "index": 17,
+      "tag": "video",
+      "offsetRatio": 0,
+      "mediaCount": 2
+    },
+    {
+      "index": 18,
+      "tag": "img",
+      "offsetRatio": 0.044,
+      "mediaCount": 1
+    },
+    {
+      "index": 19,
+      "tag": "video",
+      "offsetRatio": 0,
+      "mediaCount": 2
+    },
+    {
+      "index": 20,
+      "tag": "img",
+      "offsetRatio": 0.044,
+      "mediaCount": 1
+    }
+  ],
+  "historical": {
+    "v4": {
+      "columnGroups": 324,
+      "tagPass": 324,
+      "yPass": 324,
+      "maxError": 0.01
+    },
+    "v5": {
+      "columnGroups": 432,
+      "tagPass": 432,
+      "yPass": 432,
+      "maxError": 0.02
+    }
+  },
+  "rejected": {
+    "period4": {
+      "v5TagMismatchedMedia": 248,
+      "v5OffsetMismatchedColumns": 224
+    }
+  },
+  "tolerance": 0.05,
+  "holdoutRule": "apply without adjustment to each new width; first sampled DOM column is phase zero"
+}

@@ -1,0 +1,18 @@
+{
+  "sourceArtifact": 16966328656,
+  "records": 213,
+  "bases": [
+    0,
+    250,
+    460
+  ],
+  "step": 70,
+  "matchMultiplicity": {
+    "zero": 2,
+    "one": 160,
+    "two": 51
+  },
+  "classification": "arithmetic candidate, not causal scheduler",
+  "unmatchedDelay": 60,
+  "attribution": "HOLD"
+}

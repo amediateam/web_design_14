@@ -1,0 +1,51 @@
+{
+  "artifact": 16981166140,
+  "rows": [
+    {
+      "viewport": 440,
+      "png": [
+        440,
+        1624
+      ],
+      "path": "test-results/fan-v15-V15-protected-integration-440/v15.png",
+      "sha256": "fddc97cc5b6934866a4b4e13a802a08a561628d345ce1e9a4867f47bf0108f3c",
+      "stageWidth": 408,
+      "stageHeight": 483.46875,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 920,
+      "png": [
+        920,
+        1469
+      ],
+      "path": "test-results/fan-v15-V15-protected-integration-920/v15.png",
+      "sha256": "16b0a2672e6ed15dfbf501d02598176d458225eed7c4b5490d16aa5ce9fa79a8",
+      "stageWidth": 872,
+      "stageHeight": 491.09375,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 1320,
+      "png": [
+        1320,
+        1589
+      ],
+      "path": "test-results/fan-v15-V15-protected-integration-1320/v15.png",
+      "sha256": "cdd1da405975bbd6ceba857a77b0cf543b024f9b6a1063263839ac0bc77acf30",
+      "stageWidth": 1180,
+      "stageHeight": 576.796875,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    }
+  ],
+  "review": "Three final full-page PNG decoded and contact sheet visually reviewed; controls and independent-model caveat visible, clipping confined to synthetic stage. No obvious blocking local overview defect. Not original visual parity."
+}

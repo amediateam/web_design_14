@@ -1,0 +1,30 @@
+{
+  "run": 49759791177,
+  "job": 153291577668,
+  "testedCommit": "e8017a6870fb8f8f4f00cca7bfa512249ff81c6e",
+  "conclusion": "success",
+  "artifact": 16981166140,
+  "bytes": 10129311,
+  "sha256": "cc54fb0f153182ce2ad96d122d71c8a4d8c9ee2173b55ba0bd1a9bf3a04cd077",
+  "reportSha256": "3ec6f85a26d49cc1f18a08cce8419a995b000653abd594b71241d26dd9d07d46",
+  "crc": "PASS",
+  "browserPassed": 149,
+  "unitPassed": 82,
+  "failed": 0,
+  "skipped": 0,
+  "flaky": 0,
+  "modules": 95,
+  "geometry": {
+    "historical": 83,
+    "new": 3,
+    "total": 86,
+    "historicalRecordsExactlyEqual": 83
+  },
+  "png": {
+    "decoded": 86,
+    "protectedV14": 83,
+    "byteIdentical": 83,
+    "new": 3
+  },
+  "review": "Three final full-page PNG decoded and contact sheet visually reviewed; controls and independent-model caveat visible, clipping confined to synthetic stage. No obvious blocking local overview defect. Not original visual parity."
+}

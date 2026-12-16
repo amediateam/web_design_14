@@ -7,25 +7,28 @@
     "geometry": 83,
     "png": 83
   },
-  "overall": "PARTIAL_PENDING_CI_HOLDOUT",
+  "overall": "V15_LOCAL_ACCEPTED_MOTION_DISCRIMINATION_AND_ONE_NEUTRAL_CONTEXT_PASS_EXACT_CLOCK_HOLD",
   "local": {
     "route": "/research/fan-v15",
     "newBrowser": 6,
     "newUnit": 5,
-    "status": "PENDING_REFINED_CI"
+    "status": "PASS_6_NEW_BROWSER_5_NEW_UNIT_3_VISUAL_CAPTURES"
   },
   "original": {
     "layout": "V14_ACCEPTED",
     "height": "V14_ACCEPTED",
-    "motion": "EARLY_RANKING_PASS_OVER_935_OF_935",
-    "clock": "HOLD_ZERO_OFFSET_BEST_ON_PREDECLARED_SWEEP_ONLY",
+    "motion": "FROZEN_EARLY_RANKING_PASS_OVER_WEIBULL_EXP_935_OF_935_CRITICAL_933_OF_935",
+    "clock": "HOLD_ABSOLUTE_ORIGIN_ZERO_OFFSET_BEST_ON_FROZEN_SWEEP",
     "quantization": "HOLD",
-    "neutral": "PASS_920_HOME_ONE_CONTEXT_OTHER_CONTEXTS_HOLD",
-    "activation": "OBSERVED_GEOMETRIC_INTERSECTION_BRACKET_NOT_CAUSAL_THRESHOLD",
+    "neutral": "PASS_ONE_920_HOME_CONTEXT_HISTORICAL_OTHER_CONTEXTS_HOLD",
+    "activation": "HOLD_CAUSAL_THRESHOLD_OBSERVED_GEOMETRIC_BRACKET",
     "media": "HOLD_ORB_NO_RETEST",
     "attribution": "HOLD",
     "source": "HOLD",
-    "visualParity": "HOLD"
+    "visualParity": "HOLD",
+    "stagger": "SUPPORTED_AROUND_80MS_MODEL_DEPENDENT",
+    "spring": "HOLD_NONUNIQUE",
+    "scheduler": "HOLD"
   },
   "deployment": "NOT_RUN",
   "runs": {
@@ -48,9 +51,34 @@
     "protectedPngByteIdentical": 83,
     "protectedGeometryEqual": 83
   },
-  "finalPending": {
+  "final": {
     "run": 49759791177,
-    "commit": "e8017a6870fb8f8f4f00cca7bfa512249ff81c6e",
-    "status": "IN_PROGRESS_AT_CHECK"
+    "job": 153291577668,
+    "testedCommit": "e8017a6870fb8f8f4f00cca7bfa512249ff81c6e",
+    "conclusion": "success",
+    "artifact": 16981166140,
+    "bytes": 10129311,
+    "sha256": "cc54fb0f153182ce2ad96d122d71c8a4d8c9ee2173b55ba0bd1a9bf3a04cd077",
+    "reportSha256": "3ec6f85a26d49cc1f18a08cce8419a995b000653abd594b71241d26dd9d07d46",
+    "crc": "PASS",
+    "browserPassed": 149,
+    "unitPassed": 82,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "modules": 95,
+    "geometry": {
+      "historical": 83,
+      "new": 3,
+      "total": 86,
+      "historicalRecordsExactlyEqual": 83
+    },
+    "png": {
+      "decoded": 86,
+      "protectedV14": 83,
+      "byteIdentical": 83,
+      "new": 3
+    },
+    "review": "Three final full-page PNG decoded and contact sheet visually reviewed; controls and independent-model caveat visible, clipping confined to synthetic stage. No obvious blocking local overview defect. Not original visual parity."
   }
 }

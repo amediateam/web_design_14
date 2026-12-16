@@ -71,5 +71,47 @@
     "v8Dwell": 5017.4,
     "orb": 4,
     "playback": "HOLD"
+  },
+  "clock": {
+    "source": 16973468090,
+    "width": 1280,
+    "cardIndex": 0,
+    "hover": [
+      {
+        "elapsedFromFirstSample": 0,
+        "x": 0,
+        "normalized": 0
+      },
+      {
+        "elapsedFromFirstSample": 153.9,
+        "x": -33.4806,
+        "normalized": 0.6325484557819145
+      },
+      {
+        "elapsedFromFirstSample": 608.3,
+        "x": -52.5161,
+        "normalized": 0.9921858616240032
+      },
+      {
+        "elapsedFromFirstSample": 1210.7,
+        "x": -52.9297,
+        "normalized": 1
+      }
+    ],
+    "leave": [
+      {
+        "elapsedFromFirstSample": 0,
+        "x": -52.9297
+      },
+      {
+        "elapsedFromFirstSample": 602.9,
+        "x": -0.413636
+      },
+      {
+        "elapsedFromFirstSample": 1206.2,
+        "x": 0
+      }
+    ],
+    "classification": "sample-relative clock, not transition startTime"
   }
 }

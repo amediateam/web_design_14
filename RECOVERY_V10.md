@@ -1,2 +1,5 @@
 # HASHTAGPAID V10.0
 Baseline 14b48c8acf99fdc9fad209a492993ea265b68f16. Three supplied archives verified SHA-256/CRC; V9 Playwright report 120 expected, zero unexpected/skipped/flaky; 65 V8 PNG byte identical in V9. Protect all 68 V9 PNG. Historical center pitch from rect center minus matrix x; neutral pitch agrees at 900/1280. Preserve all negative evidence. Freeze six new widths and piecewise geometry candidate using V9 anchors; endpoint conditional ratios and 600ms easing plus symmetric 70ms reveal delay candidate. No claim that reveal delay or clock is original. Independent /research/fan-v10 synthetic lab; 4 browser + 5 unit tests. No ORB retest or public deployment. Holdout and CI pending.
+
+## Historical clock and registered runs
+V9 1280 card 0 hover x reaches 63.2548456% at 153.9ms and 99.2185862% at 608.3ms relative to first hover sample; leaves residual -0.413636px at 602.9ms. Clock origin not identical to CSS/WAAPI start. Frozen predictions commit 7865d87862f0dce5e66a797a0ec95e61aeed5be7 precedes new observation. Runs 49745422886, 49745483054, 49745483348 registered. Pending actual reports and archive. No ORB retest.

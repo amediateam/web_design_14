@@ -23,5 +23,10 @@
     "source": "HOLD",
     "visualParity": "HOLD"
   },
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "runs": {
+    "initial": 49745422886,
+    "local": 49745483054,
+    "observation": 49745483348
+  }
 }

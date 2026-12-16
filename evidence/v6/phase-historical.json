@@ -1,0 +1,52 @@
+{
+  "source": 16967892960,
+  "profiles": [
+    {
+      "width": 375,
+      "firstXResidual": 0.24
+    },
+    {
+      "width": 600,
+      "firstXResidual": -0.04
+    },
+    {
+      "width": 809,
+      "firstXResidual": -0.09
+    },
+    {
+      "width": 900,
+      "firstXResidual": 0.54
+    },
+    {
+      "width": 1000,
+      "firstXResidual": 0.13
+    },
+    {
+      "width": 1199,
+      "firstXResidual": 0.135
+    },
+    {
+      "width": 1280,
+      "firstXResidual": 0.08
+    },
+    {
+      "width": 1600,
+      "firstXResidual": 0.12
+    }
+  ],
+  "columnRepeat": [
+    "image",
+    "video-pair-top",
+    "image",
+    "video-pair-bottom"
+  ],
+  "verticalOffsets": [
+    "4.4vw",
+    "0",
+    "4.4vw",
+    "8.8vw"
+  ],
+  "firstX": "(width-card)/2 - 10*pitch - gap/2",
+  "classification": "historical candidate; residual computed from rounded sampled coordinates; phase can depend on time",
+  "motion": "HOLD"
+}

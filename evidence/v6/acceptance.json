@@ -1,0 +1,32 @@
+{
+  "version": "6.0",
+  "baseline": {
+    "commit": "e48838cea5d4f0f8954c7c005504a15851f33c3c",
+    "browser": 97,
+    "unit": 20,
+    "png": 56,
+    "geometry": 56
+  },
+  "overall": "PARTIAL_PENDING_CI",
+  "negativeEvidence": {
+    "width": 809,
+    "v5": "REJECTED",
+    "preserved": true
+  },
+  "local": {
+    "route": "/research/phase",
+    "newBrowser": 4,
+    "newUnit": 5,
+    "status": "PENDING"
+  },
+  "original": {
+    "breakpoints": "HOLD",
+    "phase": "HOLD",
+    "motion": "HOLD",
+    "attribution": "HOLD",
+    "font": "HOLD",
+    "source": "HOLD",
+    "visualParity": "HOLD"
+  },
+  "deployment": "NOT_RUN"
+}

@@ -1,0 +1,133 @@
+{
+  "candidate": "768/960 hypothesis",
+  "widths": [
+    640,
+    720,
+    767,
+    768,
+    800,
+    920,
+    959,
+    960,
+    980,
+    1100,
+    1366
+  ],
+  "predictions": [
+    {
+      "width": 640,
+      "columns": 2,
+      "gap": 16,
+      "card": 312,
+      "video": 277.875,
+      "image": 571.75,
+      "wall": 628.0699999999999,
+      "firstX": -3124
+    },
+    {
+      "width": 720,
+      "columns": 2,
+      "gap": 16,
+      "card": 352,
+      "video": 313.5,
+      "image": 643,
+      "wall": 706.36,
+      "firstX": -3504
+    },
+    {
+      "width": 767,
+      "columns": 2,
+      "gap": 16,
+      "card": 375.5,
+      "video": 334.4296875,
+      "image": 684.859375,
+      "wall": 752.355375,
+      "firstX": -3727.25
+    },
+    {
+      "width": 768,
+      "columns": 3,
+      "gap": 24,
+      "card": 240,
+      "video": 213.75,
+      "image": 451.5,
+      "wall": 519.0840000000001,
+      "firstX": -2388
+    },
+    {
+      "width": 800,
+      "columns": 3,
+      "gap": 24,
+      "card": 250.66666666666666,
+      "video": 223.25,
+      "image": 470.5,
+      "wall": 540.9,
+      "firstX": -2483.9999999999995
+    },
+    {
+      "width": 920,
+      "columns": 3,
+      "gap": 24,
+      "card": 290.6666666666667,
+      "video": 258.875,
+      "image": 541.75,
+      "wall": 622.71,
+      "firstX": -2844.0000000000005
+    },
+    {
+      "width": 959,
+      "columns": 3,
+      "gap": 24,
+      "card": 303.6666666666667,
+      "video": 270.453125,
+      "image": 564.90625,
+      "wall": 649.29825,
+      "firstX": -2961.0000000000005
+    },
+    {
+      "width": 960,
+      "columns": 4,
+      "gap": 24,
+      "card": 222,
+      "video": 197.71875,
+      "image": 419.4375,
+      "wall": 503.9175,
+      "firstX": -2103
+    },
+    {
+      "width": 980,
+      "columns": 4,
+      "gap": 24,
+      "card": 227,
+      "video": 202.171875,
+      "image": 428.34375,
+      "wall": 514.58375,
+      "firstX": -2145.5
+    },
+    {
+      "width": 1100,
+      "columns": 4,
+      "gap": 24,
+      "card": 257,
+      "video": 228.890625,
+      "image": 481.78125,
+      "wall": 578.58125,
+      "firstX": -2400.5
+    },
+    {
+      "width": 1366,
+      "columns": 4,
+      "gap": 24,
+      "card": 323.5,
+      "video": 288.1171875,
+      "image": 600.234375,
+      "wall": 720.442375,
+      "firstX": -2965.75
+    }
+  ],
+  "tolerance": {
+    "geometry": 0.05,
+    "phase": 1
+  },
+  "rule": "Do not alter after measurement. Discovery is separate from independent preselected widths. Exact transitions require adjacent integer width evidence; fractional thresholds not inferred."
+}

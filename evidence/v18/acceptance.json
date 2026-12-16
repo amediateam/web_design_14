@@ -10,20 +10,37 @@
   "overall": "PARTIAL_PENDING_CI_HOLDOUT",
   "local": {
     "route": "/research/home-v18",
-    "newBrowser": 5,
-    "newUnit": 5,
-    "status": "PENDING"
+    "newBrowser": 6,
+    "newUnit": 6,
+    "status": "PENDING_LATCH_REFINEMENT_CI"
   },
   "original": {
-    "trigger": "HOLD",
-    "target": "HOLD",
-    "resize": "HOLD",
-    "mobile": "V17_ADJACENT_STATE_OBSERVED",
-    "controller": "HOLD",
+    "trigger": "ALL_FROZEN_MODELS_REJECTED_FULL_HOLDOUT_104_0_OF_3_RELATIVE_0_OF_3_TIER_1_OF_3_25_0_OF_3",
+    "target": "HOLD_NO_COMMON_CENTER_OR_FOUR_ANCESTOR_ABSOLUTE_OR_RATIO",
+    "resize": "CURRENT_WIDTH_SWITCH_0_OF_2_CROSSINGS_REJECTED;OBSERVED_STATE_RETAINED_4_OF_4",
+    "mobile": "FRESH_WIDTH_STATE_3_OF_3_NEW;V17_679_680_PRESERVED",
+    "controller": "HOLD_CAPTURE_TIMING_AND_ORIGINAL_CONTROLLER",
     "clock": "HOLD",
     "media": "HOLD_ORB_NO_RETEST",
     "source": "HOLD",
     "visualParity": "HOLD"
   },
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "runs": {
+    "initial": 49769182392,
+    "duplicateInitial": 49769262383,
+    "observation": 49769262638
+  },
+  "initialCI": {
+    "run": 49769182392,
+    "artifact": 16983229422,
+    "sha256": "c0f733841c5be07672f8959b608ff63bc3f232108181b1ede14f54de57d4e00d",
+    "reportSha256": "31fc552f49776e8341cdd99b051a23e612f32c761df6873989a70ee5fd3f321c",
+    "browser": 165,
+    "png": 95,
+    "geometry": 95,
+    "protectedPng": 92,
+    "protectedGeometry": 92,
+    "crc": "PASS"
+  }
 }

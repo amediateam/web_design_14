@@ -1,0 +1,263 @@
+{
+  "run": 49769262638,
+  "job": 153323529962,
+  "artifact": 16984129209,
+  "bytes": 89725,
+  "sha256": "29fc3b28b679f34c2b3884b1102a1db0bd737032458118b3d8b015731fc88ffa",
+  "jsonSha256": "542094c953bc7c2d2018e86ba42a4f9eb459191397fc5d37b3f71e24fd03a8c0",
+  "frozenSha256": "a8a2a083261880c261d2ee8ba7c6a4b4e9e616c4c56ccf30f2313ff4848838a4",
+  "frozenCommit": "05811e9ae0d0f527fea5123e0366392f3b0fbded",
+  "crc": "PASS",
+  "requests": {
+    "allowed": 466,
+    "blocked": 9,
+    "mediaExcluded": 0,
+    "stopped": null,
+    "http": [
+      200,
+      200,
+      200
+    ]
+  },
+  "rows": [
+    {
+      "width": 560,
+      "height": 750,
+      "frames": 44,
+      "steps": 2,
+      "requests": 171,
+      "card": [
+        60.44482421875,
+        80.44482421875
+      ],
+      "ratios": [
+        0.1360372052541872,
+        0.1810492330042781
+      ],
+      "ancestors": [
+        [
+          154.953125,
+          174.953125
+        ],
+        [
+          154.953125,
+          174.953125
+        ],
+        [
+          299.671875,
+          319.671875
+        ],
+        [
+          7630,
+          7650
+        ]
+      ],
+      "ancestorRatios": [
+        [
+          0.28832679168483794,
+          0.32554150312545427
+        ],
+        [
+          0.28832679168483794,
+          0.32554150312545427
+        ],
+        [
+          0.15335225682645023,
+          0.16358693479390718
+        ],
+        [
+          0.7940614506516631,
+          0.7961428699194263
+        ]
+      ],
+      "actualPrechange": 0.1810497824675075,
+      "firstChangedLive": 0.1895414069082705,
+      "latencyMs": 30.9,
+      "candidates": [
+        104,
+        86.66666666666667,
+        104.41653564453125,
+        111.0814208984375
+      ],
+      "pass": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "centerZ": 6,
+      "settledConfirmDelta": 0
+    },
+    {
+      "width": 780,
+      "height": 1050,
+      "frames": 330,
+      "steps": 15,
+      "requests": 139,
+      "card": [
+        130.10107421875,
+        145.10107421875
+      ],
+      "ratios": [
+        0.4056818943098839,
+        0.4524549778619585
+      ],
+      "ancestors": [
+        [
+          219.84375,
+          234.84375
+        ],
+        [
+          219.84375,
+          234.84375
+        ],
+        [
+          328.203125,
+          343.203125
+        ],
+        [
+          7496,
+          7511
+        ]
+      ],
+      "ancestorRatios": [
+        [
+          0.48956158663883087,
+          0.5229645093945721
+        ],
+        [
+          0.48956158663883087,
+          0.5229645093945721
+        ],
+        [
+          0.26018505902317574,
+          0.2720764018778412
+        ],
+        [
+          0.8563355342190425,
+          0.8580491191994702
+        ]
+      ],
+      "actualPrechange": 0.45245529048835553,
+      "firstChangedLive": 0.4624337254928907,
+      "latencyMs": 28.5,
+      "candidates": [
+        104,
+        121.33333333333333,
+        144.31376953125002,
+        80.17431640625
+      ],
+      "pass": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "centerZ": 3,
+      "settledConfirmDelta": 0
+    },
+    {
+      "width": 1250,
+      "height": 900,
+      "frames": 110,
+      "steps": 5,
+      "requests": 156,
+      "card": [
+        95.61328125,
+        99.61328125
+      ],
+      "ratios": [
+        0.22313484539089848,
+        0.23246973453908984
+      ],
+      "ancestors": [
+        [
+          196.609375,
+          200.609375
+        ],
+        [
+          196.609375,
+          200.609375
+        ],
+        [
+          506.046875,
+          510.046875
+        ],
+        [
+          9646,
+          9650
+        ]
+      ],
+      "ancestorRatios": [
+        [
+          0.35478050018326895,
+          0.36199847745791863
+        ],
+        [
+          0.35478050018326895,
+          0.36199847745791863
+        ],
+        [
+          0.2869381860708242,
+          0.2892062620159297
+        ],
+        [
+          0.8349865962621019,
+          0.8353328482194703
+        ]
+      ],
+      "actualPrechange": 0.23246997631664,
+      "firstChangedLive": 0.2411262734290376,
+      "latencyMs": 22.5,
+      "candidates": [
+        104,
+        104,
+        192.825,
+        107.125
+      ],
+      "pass": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "centerZ": 3,
+      "settledConfirmDelta": 0
+    }
+  ],
+  "counts": {
+    "contexts": 3,
+    "steps": 22,
+    "frameRows": 484,
+    "snapshots": 25,
+    "matrices": 2545
+  },
+  "scores": {
+    "fixed104": "0/3",
+    "viewportRelative": "0/3",
+    "tierFraction": "1/3",
+    "universal25": "0/3",
+    "activation": "3/3"
+  },
+  "targetDiagnostic": {
+    "historicalV17Absolute": {
+      "parent": [
+        197.171875,
+        198.390625
+      ],
+      "grandparent": [
+        197.171875,
+        198.390625
+      ],
+      "greatGrandparent": [
+        341.890625,
+        343.109375
+      ]
+    },
+    "newCommonAbsolute": "none for center or all four ancestor targets",
+    "newCommonRatio": "none for center or all four ancestor targets",
+    "classification": "diagnostic, not preregistered ancestor absolute candidate"
+  },
+  "classification": "ALL_FROZEN_TRIGGER_MODELS_FAIL_FULL_HOLDOUT; exact responsive trigger and observer target HOLD",
+  "limitations": "Widths and heights vary together; cannot isolate a causal viewport-height effect. AABB projections and frame brackets not observer callbacks; 350ms dwell. No original repeat."
+}

@@ -1,0 +1,129 @@
+{
+  "artifact": 16984129209,
+  "criterion": "frozen current-width z/scale hypothesis, stable within .05",
+  "fresh": {
+    "widths": [
+      560,
+      780,
+      1250
+    ],
+    "z": [
+      6,
+      3,
+      3
+    ],
+    "pass": 3,
+    "total": 3
+  },
+  "paths": [
+    {
+      "initial": 560,
+      "height": 750,
+      "steps": [
+        {
+          "width": 700,
+          "expectedZ": 3,
+          "observedZ": 6,
+          "scales": [
+            0.97,
+            0.97,
+            1.05,
+            0.97,
+            0.97
+          ],
+          "deltaBefore": 28.8,
+          "deltaImmediate": 28.8,
+          "confirmDelta": 0,
+          "centerSize": [
+            200,
+            284.078
+          ],
+          "scrollY": 6898,
+          "intersection": 0.4597454661828849,
+          "pass": false
+        },
+        {
+          "width": 560,
+          "expectedZ": 6,
+          "observedZ": 6,
+          "scales": [
+            0.97,
+            0.97,
+            1.05,
+            0.97,
+            0.97
+          ],
+          "deltaBefore": 28.8,
+          "deltaImmediate": 28.8,
+          "confirmDelta": 0,
+          "centerSize": [
+            320,
+            433.422
+          ],
+          "scrollY": 6900,
+          "intersection": 0.34082852997528784,
+          "pass": true
+        }
+      ],
+      "roundtripDelta": 0
+    },
+    {
+      "initial": 780,
+      "height": 1050,
+      "steps": [
+        {
+          "width": 640,
+          "expectedZ": 6,
+          "observedZ": 3,
+          "scales": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "deltaBefore": 18,
+          "deltaImmediate": 18,
+          "confirmDelta": 0,
+          "centerSize": [
+            320,
+            433.422
+          ],
+          "scrollY": 6528,
+          "intersection": 0.4584906686803431,
+          "pass": false
+        },
+        {
+          "width": 780,
+          "expectedZ": 3,
+          "observedZ": 3,
+          "scales": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "deltaBefore": 18,
+          "deltaImmediate": 18,
+          "confirmDelta": 0,
+          "centerSize": [
+            224.234,
+            313.062
+          ],
+          "scrollY": 6461,
+          "intersection": 0.6739673472580391,
+          "pass": true
+        }
+      ],
+      "roundtripDelta": 0
+    }
+  ],
+  "crossingScore": "0/2",
+  "allResizeScore": "2/4",
+  "stable": "4/4",
+  "roundtrip": "2/2 exact",
+  "observedStateRetention": "4/4",
+  "classification": "FRESH_WIDTH_STATE_PASS; DYNAMIC_CURRENT_WIDTH_STATE_REJECTED; settled state retained in two observed round trips",
+  "limitations": "No continuous resize frame series; cannot establish whether initialization or reveal-start captures tier, no original event-controller proof. No focus/hover during sampled states."
+}

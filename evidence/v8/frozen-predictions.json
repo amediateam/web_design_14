@@ -1,0 +1,104 @@
+{
+  "baseline": "ccb18d30153d8cec52c97b9ffe937015065a6e17",
+  "anchor": {
+    "width": 850,
+    "source": 16969216924,
+    "context": "home after returning from wall scroll; exact target lifecycle unknown",
+    "step": 157.2,
+    "y": 39.6,
+    "angles": [
+      2,
+      -2,
+      2,
+      -2,
+      2
+    ]
+  },
+  "holdoutWidths": [
+    390,
+    768,
+    1024,
+    1440
+  ],
+  "predictions": [
+    {
+      "width": 390,
+      "fixed": {
+        "step": 157.2,
+        "y": 39.6
+      },
+      "proportional": {
+        "step": 72.12705882352941,
+        "y": 18.16941176470588
+      },
+      "angles": [
+        2,
+        -2,
+        2,
+        -2,
+        2
+      ]
+    },
+    {
+      "width": 768,
+      "fixed": {
+        "step": 157.2,
+        "y": 39.6
+      },
+      "proportional": {
+        "step": 142.03482352941177,
+        "y": 35.77976470588236
+      },
+      "angles": [
+        2,
+        -2,
+        2,
+        -2,
+        2
+      ]
+    },
+    {
+      "width": 1024,
+      "fixed": {
+        "step": 157.2,
+        "y": 39.6
+      },
+      "proportional": {
+        "step": 189.37976470588234,
+        "y": 47.70635294117647
+      },
+      "angles": [
+        2,
+        -2,
+        2,
+        -2,
+        2
+      ]
+    },
+    {
+      "width": 1440,
+      "fixed": {
+        "step": 157.2,
+        "y": 39.6
+      },
+      "proportional": {
+        "step": 266.315294117647,
+        "y": 67.08705882352942
+      },
+      "angles": [
+        2,
+        -2,
+        2,
+        -2,
+        2
+      ]
+    }
+  ],
+  "tolerances": {
+    "translation": 1,
+    "rotation": 0.2
+  },
+  "interactionNull": "target computed transform unchanged within 1px and .2deg on hover/focus; compare actual timestamps",
+  "mediaNull": "readyState remains 0 and currentTime 0 in bounded passive sampling",
+  "rule": "Do not revise frozen predictions after data. Home and case-studies contexts separate; unknown attribution HOLD."
+}

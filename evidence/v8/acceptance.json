@@ -1,0 +1,26 @@
+{
+  "version": "8.0",
+  "baseline": {
+    "commit": "ccb18d30153d8cec52c97b9ffe937015065a6e17",
+    "browser": 107,
+    "unit": 33,
+    "geometry": 62,
+    "png": 62
+  },
+  "overall": "PARTIAL_PENDING_CI_AND_HOLDOUT",
+  "local": {
+    "route": "/research/fan-v8",
+    "newBrowser": 6,
+    "newUnit": 6,
+    "status": "PENDING"
+  },
+  "original": {
+    "fanGeometry": "HOLD",
+    "interaction": "HOLD",
+    "mediaLifecycle": "HOLD",
+    "attribution": "HOLD",
+    "source": "HOLD",
+    "visualParity": "HOLD"
+  },
+  "deployment": "NOT_RUN"
+}

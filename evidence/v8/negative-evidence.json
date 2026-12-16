@@ -1,0 +1,12 @@
+{
+  "sourceArtifact": 16969216924,
+  "sourceRegister": "evidence/v7/temporal-register.json",
+  "dwellMs": 4029.8000000000466,
+  "relativeDisplacement": 0,
+  "scrollDelta": 200,
+  "scrollRelativeDisplacement": 0,
+  "videoObservations": 36,
+  "readyState": 0,
+  "currentTime": 0,
+  "classification": "bounded negative evidence; no universal static or playback claim"
+}

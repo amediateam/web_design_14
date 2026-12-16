@@ -1,0 +1,178 @@
+{
+  "run": 49750450837,
+  "artifact": 16976486204,
+  "sha256": "9760aa3f83daae5e23833a729536090b811b29a542fa38f1c503b27c2f887bfa",
+  "jsonSha256": "615b71d149f20fbc261b691a948a1a328b57c284b79478ba498fa5ba73a07015",
+  "frozenSha256": "ee42807998f6107961240d6e4c9301e41c02be3d1590a3e2d12435d86b455672",
+  "crc": "PASS",
+  "requests": {
+    "allowed": 220,
+    "blocked": 147,
+    "mediaExcluded": 0,
+    "stopped": null
+  },
+  "http": [
+    200,
+    200
+  ],
+  "rows": [
+    {
+      "width": 570,
+      "tier": 0,
+      "padding": 20,
+      "C": 530,
+      "cardWidth": 320,
+      "cardHeight": 433.422,
+      "pitch": 176,
+      "stableBaseGeometry": true,
+      "centerZ": 6,
+      "frozenFullPass": true
+    },
+    {
+      "width": 625,
+      "tier": 0,
+      "padding": 20,
+      "C": 585,
+      "cardWidth": 320,
+      "cardHeight": 433.422,
+      "pitch": 176,
+      "stableBaseGeometry": true,
+      "centerZ": 6,
+      "frozenFullPass": false
+    },
+    {
+      "width": 790,
+      "tier": 1,
+      "padding": 20,
+      "C": 750,
+      "cardWidth": 227.266,
+      "cardHeight": 316.672,
+      "pitch": 150.01562678222655,
+      "stableBaseGeometry": true,
+      "centerZ": 6,
+      "frozenFullPass": true
+    },
+    {
+      "width": 840,
+      "tier": 1,
+      "padding": 32,
+      "C": 776,
+      "cardWidth": 235.141,
+      "cardHeight": 326.094,
+      "pitch": 155.20309807739255,
+      "stableBaseGeometry": true,
+      "centerZ": 6,
+      "frozenFullPass": true
+    },
+    {
+      "width": 1065,
+      "tier": 2,
+      "padding": 32,
+      "C": 1001,
+      "cardWidth": 270.531,
+      "cardHeight": 379.078,
+      "pitch": 200.21874577941895,
+      "stableBaseGeometry": true,
+      "centerZ": 6,
+      "frozenFullPass": false
+    },
+    {
+      "width": 1090,
+      "tier": 2,
+      "padding": 32,
+      "C": 1026,
+      "cardWidth": 277.297,
+      "cardHeight": 387.172,
+      "pitch": 205.2031456390381,
+      "stableBaseGeometry": true,
+      "centerZ": 6,
+      "frozenFullPass": true
+    },
+    {
+      "width": 1180,
+      "tier": 2,
+      "padding": 32,
+      "C": 1116,
+      "cardWidth": 301.609,
+      "cardHeight": 416.234,
+      "pitch": 223.20312994079586,
+      "stableBaseGeometry": true,
+      "centerZ": 6,
+      "frozenFullPass": true
+    },
+    {
+      "width": 1250,
+      "tier": 2,
+      "padding": 64,
+      "C": 1122,
+      "cardWidth": 303.234,
+      "cardHeight": 418.172,
+      "pitch": 224.4219017272949,
+      "stableBaseGeometry": true,
+      "centerZ": 6,
+      "frozenFullPass": true
+    },
+    {
+      "width": 1450,
+      "tier": 2,
+      "padding": 64,
+      "C": 1272,
+      "cardWidth": 343.781,
+      "cardHeight": 466.516,
+      "pitch": 254.40626322021487,
+      "stableBaseGeometry": true,
+      "centerZ": 6,
+      "frozenFullPass": true
+    }
+  ],
+  "score": {
+    "fullFrozen": 7,
+    "total": 9,
+    "container": 9,
+    "padding": 9,
+    "stageExtraFrozen": 8,
+    "conditionalStageExtraObservedTier": 9,
+    "profileCardMatrices": 90,
+    "neutralEstablished": 0
+  },
+  "discovery": [
+    {
+      "kind": "tier",
+      "lo": 679,
+      "hi": 680,
+      "confirmed": true
+    },
+    {
+      "kind": "tier",
+      "lo": 1063,
+      "hi": 1064,
+      "confirmed": true
+    },
+    {
+      "kind": "padding",
+      "lo": 809,
+      "hi": 810,
+      "confirmed": true
+    },
+    {
+      "kind": "padding",
+      "lo": 1199,
+      "hi": 1200,
+      "confirmed": true
+    }
+  ],
+  "classification": "adjacent integer viewport transitions; stable base geometry, not neutral endpoint validation",
+  "refined": {
+    "maxCardWidthError": 0.012621621621633494,
+    "maxPitchError": 0.02190172729490314,
+    "classification": "post-observation calibrated, independent holdout of revised model HOLD"
+  },
+  "height": {
+    "cards": 45,
+    "mediaAspectRatio": "18 / 19",
+    "maxMediaRatioHeightError": 0.013666666666637184,
+    "conditionalChildSumMaxError": 0.0009,
+    "formula": "card height = vertical padding + observed logo/media/label heights + residual 28 (tablet) or 40 (mobile/desktop)",
+    "classification": "conditional composition of measured child heights; unconditional height and logo formula HOLD"
+  }
+}

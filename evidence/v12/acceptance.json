@@ -10,20 +10,21 @@
   "overall": "PARTIAL_PENDING_CI_HOLDOUT",
   "local": {
     "route": "/research/fan-v12",
-    "newBrowser": 4,
-    "newUnit": 5,
-    "status": "PENDING"
+    "newBrowser": 5,
+    "newUnit": 7,
+    "status": "PENDING_REFINED_CI"
   },
   "original": {
-    "layout": "HOLD",
-    "height": "HOLD",
-    "breakpoints": "HOLD",
-    "reveal": "HOLD",
+    "layout": "FROZEN_7_OF_9_REVISED_CALIBRATION",
+    "height": "CONDITIONAL_CHILD_SUM_CALIBRATION",
+    "breakpoints": "OBSERVED_ADJACENT_INTEGER_680_1064_810_1200",
+    "reveal": "HOLD_143_UNCHANGED_FRAMES_REQUEST_CAP",
     "timing": "HOLD",
     "media": "HOLD_ORB_NO_RETEST",
     "attribution": "HOLD",
     "source": "HOLD",
-    "visualParity": "HOLD"
+    "visualParity": "HOLD",
+    "neutral": "HOLD_ALL_9_Z6"
   },
   "deployment": "NOT_RUN",
   "runs": {

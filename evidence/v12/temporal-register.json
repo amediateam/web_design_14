@@ -1,0 +1,16 @@
+{
+  "artifact": 16976486204,
+  "width": 980,
+  "frames": 143,
+  "cardMatrices": 715,
+  "scrollAt": 150.9,
+  "scrollY": [
+    0,
+    8357
+  ],
+  "durationMs": 2350.6,
+  "distinctMatrixSets": 1,
+  "activation": "NOT_OBSERVED",
+  "requestCapReached": true,
+  "classification": "inactive trace, no spring score; targeted home-first observation justified by cap confound"
+}

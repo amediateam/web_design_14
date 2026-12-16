@@ -1,0 +1,51 @@
+{
+  "artifact": 16985133198,
+  "rows": [
+    {
+      "viewport": 560,
+      "png": [
+        560,
+        3733
+      ],
+      "path": "test-results/fan-v18-V18-protected-homepage-560/v18.png",
+      "sha256": "9e1b33eed9deae5c52503e9680c3426b617a2ca7127c135df902fdfb17795cc0",
+      "stageWidth": 520,
+      "stageHeight": 537.421875,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 780,
+      "png": [
+        780,
+        3669
+      ],
+      "path": "test-results/fan-v18-V18-protected-homepage-780/v18.png",
+      "sha256": "610f5eeef41a022ca5a90098e595fd4f907adc4400d1eaa790ae2ee326e53159",
+      "stageWidth": 740,
+      "stageHeight": 449.0625,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 1250,
+      "png": [
+        1250,
+        3055
+      ],
+      "path": "test-results/fan-v18-V18-protected-homepage-1250/v18.png",
+      "sha256": "62b8efb6ecc36b44f186c12f39116886c9c4ce5daa1235258fb90f9fa71bde41",
+      "stageWidth": 1122,
+      "stageHeight": 554.1875,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    }
+  ],
+  "review": "Three final full-page screenshots decoded and contact sheet visually reviewed. Synthetic homepage and controls/caveats visible; clipping confined to fan stage. No obvious blocking overview defect. Not original visual parity."
+}

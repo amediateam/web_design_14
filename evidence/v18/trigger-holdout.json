@@ -66,8 +66,8 @@
           0.16358693479390718
         ],
         [
-          0.7940614506516631,
-          0.7961428699194263
+          0.07805322254112022,
+          0.07805322254112022
         ]
       ],
       "actualPrechange": 0.1810497824675075,
@@ -86,7 +86,25 @@
         false
       ],
       "centerZ": 6,
-      "settledConfirmDelta": 0
+      "settledConfirmDelta": 0,
+      "ancestorPenetrationDividedByHeight": [
+        [
+          0.28832679168483794,
+          0.32554150312545427
+        ],
+        [
+          0.28832679168483794,
+          0.32554150312545427
+        ],
+        [
+          0.15335225682645023,
+          0.16358693479390718
+        ],
+        [
+          0.7940614506516631,
+          0.7961428699194263
+        ]
+      ]
     },
     {
       "width": 780,
@@ -134,8 +152,8 @@
           0.2720764018778412
         ],
         [
-          0.8563355342190425,
-          0.8580491191994702
+          0.11995094862993526,
+          0.11995094862993526
         ]
       ],
       "actualPrechange": 0.45245529048835553,
@@ -154,7 +172,25 @@
         false
       ],
       "centerZ": 3,
-      "settledConfirmDelta": 0
+      "settledConfirmDelta": 0,
+      "ancestorPenetrationDividedByHeight": [
+        [
+          0.48956158663883087,
+          0.5229645093945721
+        ],
+        [
+          0.48956158663883087,
+          0.5229645093945721
+        ],
+        [
+          0.26018505902317574,
+          0.2720764018778412
+        ],
+        [
+          0.8563355342190425,
+          0.8580491191994702
+        ]
+      ]
     },
     {
       "width": 1250,
@@ -202,8 +238,8 @@
           0.2892062620159297
         ],
         [
-          0.8349865962621019,
-          0.8353328482194703
+          0.07790669050755668,
+          0.07790669050755668
         ]
       ],
       "actualPrechange": 0.23246997631664,
@@ -222,7 +258,25 @@
         false
       ],
       "centerZ": 3,
-      "settledConfirmDelta": 0
+      "settledConfirmDelta": 0,
+      "ancestorPenetrationDividedByHeight": [
+        [
+          0.35478050018326895,
+          0.36199847745791863
+        ],
+        [
+          0.35478050018326895,
+          0.36199847745791863
+        ],
+        [
+          0.2869381860708242,
+          0.2892062620159297
+        ],
+        [
+          0.8349865962621019,
+          0.8353328482194703
+        ]
+      ]
     }
   ],
   "counts": {
@@ -256,7 +310,8 @@
     },
     "newCommonAbsolute": "none for center or all four ancestor targets",
     "newCommonRatio": "none for center or all four ancestor targets",
-    "classification": "diagnostic, not preregistered ancestor absolute candidate"
+    "classification": "diagnostic, not preregistered ancestor absolute candidate",
+    "fourthAncestor": "Projected rectangle covers viewport vertically before and after activation; clipped intersection ratio unchanged in each context. Penetration divided by height is not intersection ratio. No common static threshold conclusion unchanged."
   },
   "classification": "ALL_FROZEN_TRIGGER_MODELS_FAIL_FULL_HOLDOUT; exact responsive trigger and observer target HOLD",
   "limitations": "Widths and heights vary together; cannot isolate a causal viewport-height effect. AABB projections and frame brackets not observer callbacks; 350ms dwell. No original repeat."

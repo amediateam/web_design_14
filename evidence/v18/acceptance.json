@@ -7,29 +7,41 @@
     "png": 92,
     "geometry": 92
   },
-  "overall": "PARTIAL_PENDING_CI_HOLDOUT",
+  "overall": "V18_LOCAL_ACCEPTED_FRESH_STATE_AND_RESIZE_RETENTION_OBSERVED_TRIGGER_MODELS_REJECTED",
   "local": {
     "route": "/research/home-v18",
     "newBrowser": 6,
     "newUnit": 6,
-    "status": "PENDING_LATCH_REFINEMENT_CI"
+    "status": "PASS_6_NEW_BROWSER_6_NEW_UNIT_3_VISUAL_CAPTURES",
+    "policy": {
+      "route": "/research/home-v18",
+      "threshold": 0.25,
+      "target": "local untransformed stage",
+      "persistent": "captured at local reveal start from width<680",
+      "resize": "retain captured default and reveal phase; clear hover/touch on tier crossing, retain focus",
+      "reset": "disable auto and clear capture; next reveal captures current tier",
+      "classification": "independent implementation; observed settled retention, not proof of original capture timing"
+    }
   },
   "original": {
-    "trigger": "ALL_FROZEN_MODELS_REJECTED_FULL_HOLDOUT_104_0_OF_3_RELATIVE_0_OF_3_TIER_1_OF_3_25_0_OF_3",
-    "target": "HOLD_NO_COMMON_CENTER_OR_FOUR_ANCESTOR_ABSOLUTE_OR_RATIO",
-    "resize": "CURRENT_WIDTH_SWITCH_0_OF_2_CROSSINGS_REJECTED;OBSERVED_STATE_RETAINED_4_OF_4",
-    "mobile": "FRESH_WIDTH_STATE_3_OF_3_NEW;V17_679_680_PRESERVED",
-    "controller": "HOLD_CAPTURE_TIMING_AND_ORIGINAL_CONTROLLER",
+    "trigger": "REJECTED_FIXED104_0_OF_3_VIEWPORT_RELATIVE_0_OF_3_TIER_RATIO_1_OF_3_UNIVERSAL25_0_OF_3",
+    "target": "HOLD_NO_COMMON_STATIC_AABB_DEPTH_OR_INTERSECTION_RATIO",
+    "resize": "OBSERVED_RETENTION_4_OF_4_SETTLED_STABLE;ROUNDTRIP_2_OF_2_EXACT;CURRENT_WIDTH_SWITCH_0_OF_2_CROSSINGS_REJECTED",
+    "mobile": "FRESH_WIDTH_STATE_3_OF_3_PLUS_V17_BOUNDARY;CAPTURE_TIMING_HOLD",
+    "controller": "HOLD_CAPTURE_TIMING_ORIGINAL_EVENT_CONTROLLER",
     "clock": "HOLD",
     "media": "HOLD_ORB_NO_RETEST",
     "source": "HOLD",
-    "visualParity": "HOLD"
+    "visualParity": "HOLD",
+    "fractionalBoundary": "HOLD",
+    "continuousResizeMotion": "HOLD_NO_CONTINUOUS_TRACE"
   },
   "deployment": "NOT_RUN",
   "runs": {
     "initial": 49769182392,
     "duplicateInitial": 49769262383,
-    "observation": 49769262638
+    "observation": 49769262638,
+    "final": 49770188644
   },
   "initialCI": {
     "run": 49769182392,
@@ -42,5 +54,35 @@
     "protectedPng": 92,
     "protectedGeometry": 92,
     "crc": "PASS"
+  },
+  "final": {
+    "run": 49770188644,
+    "job": 153326680720,
+    "testedCommit": "1279627c4aed1b1cb6b63712e7f5a6b1ffb7d682",
+    "conclusion": "success",
+    "artifact": 16985133198,
+    "bytes": 12202144,
+    "sha256": "617c4d6c464714baf69fb819b39049e73ca823ec5cb2dd8ab786a09127139a79",
+    "reportSha256": "2850b7932ba5668d101a8569a8c77d5c5d0fce3c425827adb04b5c0898b2460c",
+    "crc": "PASS",
+    "browserPassed": 166,
+    "unitPassed": 97,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "modules": 104,
+    "geometry": {
+      "historical": 92,
+      "new": 3,
+      "total": 95,
+      "historicalRecordsExactlyEqual": 92
+    },
+    "png": {
+      "decoded": 95,
+      "protectedV17": 92,
+      "byteIdentical": 92,
+      "new": 3
+    },
+    "review": "Three final full-page screenshots decoded and contact sheet visually reviewed. Synthetic homepage and controls/caveats visible; clipping confined to fan stage. No obvious blocking overview defect. Not original visual parity."
   }
 }

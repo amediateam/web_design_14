@@ -13,7 +13,7 @@
     "route": "/research/integration",
     "newBrowser": 10,
     "newUnit": 6,
-    "status": "HOLD_VISUAL_RETEST"
+    "status": "HOLD_PIXEL_VERIFIED_RETEST"
   },
   "original": {
     "typography": "FIVE_MEASURED_WIDTHS_NO_UNUSED_HOLDOUT",
@@ -41,6 +41,8 @@
     "refinedProtectedPngByteIdentical": 47,
     "visualRetest": 49728426148,
     "visualRetestCommit": "4866356fa522e6e2ac7791912783e4df224a3f70",
-    "visualRetestStatus": "IN_PROGRESS_AT_CHECK"
+    "visualRetestStatus": "FAIL_84_OF_89_OFFSCREEN_IFRAME_RAF_TIMEOUT",
+    "visualRetestArtifact": 16966348385,
+    "visualRetestArtifactSha256": "12869fa8e8e07d6610b69577f33854ab5ab93dacd339a6abe85b8550ab1a9661"
   }
 }

@@ -56,7 +56,7 @@
   "currentStage": {
     "version": "4.0",
     "register": "evidence/v4/acceptance.json",
-    "status": "PARTIAL_PENDING_CI",
+    "status": "PARTIAL_PIXEL_VERIFIED_RETEST",
     "v3HistoricalAccepted": true
   }
 }

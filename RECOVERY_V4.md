@@ -5,3 +5,6 @@ Opt-in lazy route /research/integration. Numeric oracle uses three historical ca
 
 ## New observation and rejected interpolation
 49727762968 success, artifact 16966328656 verified SHA-256/CRC. 20 public DOM samples, 480 capped media records, 213 animation observations, 28 route-scoped DOM path candidates, 20 fixed ancestor samples. 250 request cap reached, 51 blocked; no completeness claim. No WAAPI target inside sampled PhotoWall. At 810/1200 the original linear typography candidate failed (see observation-summary.json); these widths are now observed calibration, not holdout. Fixed navigation iframe, normalized synthetic wall rectangles and measured CTA easing/end scale independently implemented. Prior CI 49727698133 and 49727762918 success; refined code requires new CI. Original named CaseCardFan/LogoSwap/RollButton attribution HOLD. No deployment.
+
+## Motion address register / baseline verification
+28 actual route-scoped DOM paths and duration/count aggregates saved in motion-target-register.json; 213 observations. Initial V4 CI 49727762918 report: 88 expected, zero unexpected/skipped/flaky. Artifact 16966142862 SHA-256 and ZIP CRC verified; all 47 V3 PNG entries byte-identical; three initial V4 PNG entries. Refined CI 49728085538 launched; unit/build steps passed, browser gate pending at time of check.

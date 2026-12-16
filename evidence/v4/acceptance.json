@@ -24,5 +24,17 @@
     "visualParity": "HOLD",
     "namedComponentBehavior": "HOLD"
   },
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "ci": {
+    "initial": 49727698133,
+    "initialWithObservation": 49727762918,
+    "initialStatus": "PASS_88_BROWSER_8_UNIT",
+    "initialArtifact": 16966142862,
+    "initialArtifactSha256": "7e2d4887512d52fbfc0ef9be82fed8bacd77eb0319e93b33fb311040cf4b1d67",
+    "initialProtectedPngByteIdentical": 47,
+    "refined": 49728085538,
+    "refinedStatus": "PENDING_AT_CHECK",
+    "refinedCommit": "72a2ac3086ff3e5cdbe76c1805ca11584abc84ab",
+    "observation": 49727762968
+  }
 }

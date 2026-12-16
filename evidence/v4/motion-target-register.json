@@ -83,5 +83,272 @@
     "scaleAt250": 1.04791,
     "endpoint": "HOLD",
     "easing": "HOLD"
+  },
+  "v4": {
+    "artifact": 16966328656,
+    "scope": "home DOM paths in sampled snapshots; contextual addresses, not unique tracks",
+    "records": 213,
+    "candidates": [
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:2/div:0/div:0/div:0/img:0",
+        "count": 3,
+        "durations": [
+          1800
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:4/div:0/div:0/div:0/div:1/div:0/img:0",
+        "count": 3,
+        "durations": [
+          1800
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:4/div:1/div:0/div:0/div:0/div:0/img:0",
+        "count": 3,
+        "durations": [
+          1800
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:4/div:2/div:0/div:0/div:1/div:0/img:0",
+        "count": 3,
+        "durations": [
+          1800
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0",
+        "count": 11,
+        "durations": [
+          1262.5001902704118,
+          1284.2230122794697,
+          1299.480088467591,
+          1411.8982806598067,
+          1508.592350367306,
+          1512.653527380599,
+          1600
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:2",
+        "count": 11,
+        "durations": [
+          1262.5001902704118,
+          1284.2230122794697,
+          1299.480088467591,
+          1411.8982806598067,
+          1508.592350367306,
+          1512.653527380599,
+          1600
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:2/div:1/div:0/h2:0/span:0",
+        "count": 11,
+        "durations": [
+          1262.5001902704118,
+          1284.2230122794697,
+          1299.480088467591,
+          1411.8982806598067,
+          1508.592350367306,
+          1512.653527380599,
+          1600
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:2/div:1/div:0/h2:0/span:2",
+        "count": 8,
+        "durations": [
+          1284.2230122794697,
+          1299.480088467591,
+          1411.8982806598067,
+          1508.592350367306,
+          1600
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:3",
+        "count": 11,
+        "durations": [
+          1262.5001902704118,
+          1284.2230122794697,
+          1299.480088467591,
+          1411.8982806598067,
+          1508.592350367306,
+          1512.653527380599,
+          1600
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:4",
+        "count": 11,
+        "durations": [
+          1262.5001902704118,
+          1284.2230122794697,
+          1299.480088467591,
+          1411.8982806598067,
+          1508.592350367306,
+          1512.653527380599,
+          1600
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:0/div:1/div:1/div:0/div:0/div:0",
+        "count": 6,
+        "durations": [
+          600
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:0/div:1/div:1/div:0/div:0/div:1",
+        "count": 9,
+        "durations": [
+          900
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:0/div:1/div:1/div:0/div:1/div:0",
+        "count": 6,
+        "durations": [
+          600
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:0/div:1/div:1/div:0/div:1/div:1",
+        "count": 9,
+        "durations": [
+          900
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:0/div:1/div:1/div:0/div:2/div:0",
+        "count": 6,
+        "durations": [
+          600
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:0/div:1/div:1/div:0/div:2/div:1",
+        "count": 9,
+        "durations": [
+          900
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:0/div:1/div:1/div:0/div:3/div:0",
+        "count": 6,
+        "durations": [
+          600
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:0/div:1/div:1/div:0/div:3/div:1",
+        "count": 12,
+        "durations": [
+          900
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:0/div:1/div:1/div:0/div:4/div:0",
+        "count": 6,
+        "durations": [
+          600
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:0/div:1/div:1/div:0/div:4/div:1",
+        "count": 12,
+        "durations": [
+          900
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:0/div:1/div:1/div:0/div:5/div:0",
+        "count": 9,
+        "durations": [
+          600
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:0/div:1/div:1/div:0/div:5/div:1",
+        "count": 12,
+        "durations": [
+          900
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:0/div:1/div:1/div:0/div:6/div:0",
+        "count": 9,
+        "durations": [
+          600
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:0/div:1/div:1/div:0/div:6/div:1",
+        "count": 15,
+        "durations": [
+          900
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:2/div:1/div:0",
+        "count": 4,
+        "durations": [
+          600
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:4/div:0/div:0/div:0/div:0/div:0/div:0",
+        "count": 2,
+        "durations": [
+          500
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:4/div:0/div:0/div:0/div:0/div:0/div:1",
+        "count": 4,
+        "durations": [
+          600
+        ]
+      },
+      {
+        "path": "/",
+        "domPath": "body:1/div:1/div:1/div:2/div:0/div:4/div:0/div:0/div:0/div:0/div:1",
+        "count": 2,
+        "durations": [
+          500
+        ]
+      }
+    ],
+    "insideWall": 0,
+    "attribution": "HOLD"
   }
 }

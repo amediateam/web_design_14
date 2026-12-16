@@ -12,20 +12,21 @@
     "route": "/research/fan-v14",
     "newBrowser": 4,
     "newUnit": 5,
-    "status": "PENDING"
+    "status": "PENDING_FINAL_RETEST"
   },
   "original": {
-    "height": "HOLD",
-    "layout": "V13_ACCEPTED",
-    "progress": "HOLD",
-    "spring": "HOLD",
-    "clock": "HOLD",
-    "quantization": "HOLD",
-    "neutral": "HOLD",
+    "height": "INDEPENDENT_50_OF_50_FULL_HEIGHT_25_OF_25_MOBILE",
+    "layout": "INDEPENDENT_10_OF_10_REFINED_HEIGHT_AND_LAYOUT",
+    "progress": "FROZEN_CONDITIONAL_OVER_935_OF_935_WEIBULL_EXP_ALSO_PASS",
+    "spring": "HOLD_NONUNIQUE_PHYSICAL_MODEL",
+    "clock": "HOLD_ACTION_RELATIVE_ONLY",
+    "quantization": "HOLD_COMPETING_GRIDS_PASS",
+    "neutral": "HOLD_CENTER_Z6_ALL_PROFILES",
     "media": "HOLD_ORB_NO_RETEST",
     "attribution": "HOLD",
     "source": "HOLD",
-    "visualParity": "HOLD"
+    "visualParity": "HOLD",
+    "fractionalBreakpoints": "HOLD"
   },
   "negative": {
     "v8": "fixed/proportional rejected",
@@ -44,7 +45,8 @@
   "runs": {
     "initial": 49756135024,
     "local": 49756175081,
-    "observation": 49756175199
+    "observation": 49756175199,
+    "finalRetest": 49756344383
   },
   "initialDefect": {
     "run": 49756135024,

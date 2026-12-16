@@ -17,5 +17,81 @@
       "fixed",
       "proportional"
     ]
+  },
+  "quantitative": {
+    "originMaxResidualPx": 0.242,
+    "homeCenterRangeMaxPx": 0.0250244140625,
+    "all40TransitionMs": 600,
+    "all40Easing": [
+      0.2,
+      0.7,
+      0.2,
+      1
+    ],
+    "profiles": [
+      {
+        "path": "/",
+        "width": 390,
+        "originMaxResidual": 0.008,
+        "centerRange": 0.0250244140625
+      },
+      {
+        "path": "/",
+        "width": 768,
+        "originMaxResidual": 0.203,
+        "centerRange": 0.0250244140625
+      },
+      {
+        "path": "/",
+        "width": 1024,
+        "originMaxResidual": 0.109,
+        "centerRange": 0
+      },
+      {
+        "path": "/",
+        "width": 1440,
+        "originMaxResidual": 0.125,
+        "centerRange": 0.010009765625
+      },
+      {
+        "path": "/case-studies",
+        "width": 390,
+        "originMaxResidual": 0.008,
+        "centerRange": 507.6776580810547
+      },
+      {
+        "path": "/case-studies",
+        "width": 768,
+        "originMaxResidual": 0.203,
+        "centerRange": 582.375
+      },
+      {
+        "path": "/case-studies",
+        "width": 1024,
+        "originMaxResidual": 0.109,
+        "centerRange": 768.0000076293945
+      },
+      {
+        "path": "/case-studies",
+        "width": 1440,
+        "originMaxResidual": 0.242,
+        "centerRange": 1017.6249847412109
+      }
+    ],
+    "homeHoverCenterZ": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "casesHoverCenterZ": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "homeFocusZ": 6,
+    "casesFocusZ": 6,
+    "classification": "historical observed states, not causal proof"
   }
 }

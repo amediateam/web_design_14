@@ -7,21 +7,32 @@
     "geometry": 86,
     "png": 86
   },
-  "overall": "PARTIAL_PENDING_CI_HOLDOUT",
+  "overall": "V16_LOCAL_ACCEPTED_TRIGGER_BRACKETS_NEUTRAL_2_OF_3_REENTRY_PASS_EXACT_TRIGGER_HOLD",
   "local": {
     "route": "/research/home-v16",
     "newBrowser": 6,
     "newUnit": 5,
-    "status": "PENDING_CORRECTED_CI"
+    "status": "PASS_6_NEW_BROWSER_5_NEW_UNIT_3_VISUAL_CAPTURES",
+    "policy": {
+      "route": "/research/home-v16",
+      "threshold": 0.5,
+      "target": "local stage",
+      "once": true,
+      "offscreen": "continue",
+      "reset": "cancel and disable automatic reveal",
+      "reducedMotion": "settle immediately",
+      "touch": "local toggle only",
+      "classification": "independent design, not original threshold or mobile neutral parity"
+    }
   },
   "original": {
     "geometry": "V14_ACCEPTED",
     "motion": "V15_CONDITIONAL_ACCEPTED",
-    "trigger": "3_OF_3_ACTIVATION_OBSERVED_COMMON_AABB_BRACKET_CONDITIONAL_HOLD_CAUSAL",
-    "neutral": "PASS_850_1400_HOME;500_TOUCH_PERSISTENT_Z6_HOLD;920_V15_PASS",
-    "touch": "HOLD_NO_ADDITIONAL_CHANGE_HELD_CANCEL_500",
-    "reentry": "PASS_3_OF_3_SETTLED_REENTRY_291_FRAMES",
-    "cancellation": "OFFSCREEN_MOTION_CONTINUES_29_FRAMES_850_ONE_CONTEXT_POLICY_HOLD",
+    "trigger": "OBSERVED_3_OF_3_COMMON_CONDITIONAL_AABB_0.249347_0.258243_CAUSAL_HOLD",
+    "neutral": "PASS_850_1400_HOME_AND_PRIOR_920;500_TOUCH_Z6_HOLD",
+    "touch": "HOLD_500_HELD_CANCEL_NO_ADDITIONAL_CHANGE",
+    "reentry": "PASS_3_OF_3_291_UNCHANGED_FRAMES",
+    "cancellation": "OBSERVED_CONTINUATION_850_29_OFFSCREEN_FRAMES_GENERAL_POLICY_HOLD",
     "clock": "HOLD",
     "scheduler": "HOLD",
     "media": "HOLD_ORB_NO_RETEST",
@@ -41,7 +52,37 @@
       "run": 49761910165,
       "reason": "TS2339 C missing from V15 pose declaration",
       "fix": "Read C directly from typed V13 refinedProfile; no V15 modifications.",
-      "status": "RETEST_REQUIRED"
+      "status": "RESOLVED_FINAL_CI_PASS"
     }
-  ]
+  ],
+  "final": {
+    "run": 49762208863,
+    "job": 153299657786,
+    "testedCommit": "5a5847eaf3dc5ba591a054524fde94e93a2b0e6a",
+    "conclusion": "success",
+    "artifact": 16981253758,
+    "bytes": 10832644,
+    "sha256": "9ef936f1ae5f2d6097fe63dd0637319ef826a36e16360a80f589ca5e48d72921",
+    "reportSha256": "ec5bb83a4396b90d5710df440f73c4d1d9ae55b9efa0c7299e497787b1c86f1c",
+    "crc": "PASS",
+    "browserPassed": 155,
+    "unitPassed": 87,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "modules": 98,
+    "geometry": {
+      "historical": 86,
+      "new": 3,
+      "total": 89,
+      "historicalRecordsExactlyEqual": 86
+    },
+    "png": {
+      "decoded": 89,
+      "protectedV15": 86,
+      "byteIdentical": 86,
+      "new": 3
+    },
+    "review": "Three full-page captures decoded and contact sheet visually reviewed. Own homepage blocks, local controls and caveats visible; fan clipping confined to stage; no obvious blocking overview defect. Synthetic neutral preview on mobile is a local design, not original mobile lifecycle parity."
+  }
 }

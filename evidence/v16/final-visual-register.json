@@ -1,0 +1,51 @@
+{
+  "artifact": 16981253758,
+  "rows": [
+    {
+      "viewport": 500,
+      "png": [
+        500,
+        3774
+      ],
+      "path": "test-results/fan-v16-V16-protected-homepage-500/v16.png",
+      "sha256": "0bd2cc04d3b8162f15c96011db921a87450e340a9c25285dc3f77675cf396c4e",
+      "stageWidth": 460,
+      "stageHeight": 529.8125,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 850,
+      "png": [
+        850,
+        3322
+      ],
+      "path": "test-results/fan-v16-V16-protected-homepage-850/v16.png",
+      "sha256": "bd8165bfbee06beb33964a7258decc3322e43b6047b7fd1d926b94f08020a46d",
+      "stageWidth": 786,
+      "stageHeight": 465.734375,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 1400,
+      "png": [
+        1400,
+        3222
+      ],
+      "path": "test-results/fan-v16-V16-protected-homepage-1400/v16.png",
+      "sha256": "9358d49cbe1ff94c50670d3f2c1e5beab74fb4809e08b8ad3e7af68c36917e58",
+      "stageWidth": 1272,
+      "stageHeight": 602.515625,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    }
+  ],
+  "review": "Three full-page captures decoded and contact sheet visually reviewed. Own homepage blocks, local controls and caveats visible; fan clipping confined to stage; no obvious blocking overview defect. Synthetic neutral preview on mobile is a local design, not original mobile lifecycle parity."
+}

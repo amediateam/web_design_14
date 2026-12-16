@@ -1,0 +1,32 @@
+{
+  "sources": [
+    16974253345,
+    16975032285
+  ],
+  "method": "least squares CSS card height on CSS width, grouped by observed layout tier; no new observation opened",
+  "mobile": {
+    "profiles": 2,
+    "uniqueWidths": 2,
+    "slope": 1.05650423,
+    "intercept": 95.34064501,
+    "classification": "two-point fit not predictive"
+  },
+  "tablet": {
+    "profiles": 5,
+    "slope": 1.19553136,
+    "intercept": 44.98245974,
+    "maxResidual": 0.006609
+  },
+  "desktop": {
+    "profiles": 5,
+    "uniqueWidths": 4,
+    "slope": 1.19323066,
+    "intercept": 56.34542209,
+    "maxResidual": 0.064759
+  },
+  "classification": "exploratory archival fit after workflow launch, not preregistered independent forecast; height mechanism HOLD",
+  "stageExtra": {
+    "mobile": 104,
+    "other": 136
+  }
+}

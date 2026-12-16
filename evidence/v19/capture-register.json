@@ -19,7 +19,7 @@
     ]
   },
   "score": {
-    "initialization": "1/2",
+    "initialization": "0/2",
     "revealStart": "1/2",
     "settlement": "2/2"
   },
@@ -62,5 +62,5 @@
       0.97
     ]
   },
-  "classification": "FROZEN_SETTLEMENT_ENDPOINT_SIGNATURE_PASS_2_OF_2; simple initialization/start alternatives rejected 1/2 each. Capture during late reveal after resize also compatible; precise internal capture timestamp and event controller HOLD."
+  "classification": "FROZEN_SETTLEMENT_ENDPOINT_SIGNATURE_PASS_2_OF_2; initialization 0/2 and reveal start 1/2 rejected. Capture during late reveal after resize also compatible; precise internal capture timestamp and event controller HOLD."
 }

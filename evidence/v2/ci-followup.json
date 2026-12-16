@@ -1,0 +1,16 @@
+{
+  "run": 49716814679,
+  "job": 153150445544,
+  "conclusion": "failure",
+  "unitPassed": 4,
+  "build": "PASS",
+  "chromiumInstall": "PASS",
+  "browser": "DISCOVERY_FAIL",
+  "error": "Module routes.json needs an import attribute of \"type: json\"",
+  "artifact": {
+    "id": 16962790234,
+    "sha256": "60343eb23fa7bb5bdb151ff3c0073184898b3f9b74d586214fc2c595a341a13a"
+  },
+  "fix": "Explicit fs JSON load in smoke and responsive tests",
+  "acceptance": "PENDING_RETEST"
+}

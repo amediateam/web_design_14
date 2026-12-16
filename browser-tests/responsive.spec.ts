@@ -1,5 +1,6 @@
 import {test,expect} from '@playwright/test';
-import routes from '../src/config/routes.json';
+import {readFileSync} from 'node:fs';
+const routes=JSON.parse(readFileSync(new URL('../src/config/routes.json',import.meta.url),'utf8')) as {path:string;label:string;kind:string}[];
 for(const width of [390,768,1440]) for(const r of routes){
  test('local geometry '+width+' '+r.path,async({page},info)=>{
   const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));

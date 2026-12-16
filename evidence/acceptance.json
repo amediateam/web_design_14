@@ -54,39 +54,9 @@
     "originalReaudit": false
   },
   "currentStage": {
-    "version": "16.0",
-    "register": "evidence/v16/acceptance.json",
-    "status": "V16_LOCAL_ACCEPTED_TRIGGER_BRACKETS_NEUTRAL_2_OF_3_REENTRY_PASS_EXACT_TRIGGER_HOLD",
-    "v15HistoricalAccepted": true,
-    "finalEvidence": {
-      "run": 49762208863,
-      "job": 153299657786,
-      "testedCommit": "5a5847eaf3dc5ba591a054524fde94e93a2b0e6a",
-      "conclusion": "success",
-      "artifact": 16981253758,
-      "bytes": 10832644,
-      "sha256": "9ef936f1ae5f2d6097fe63dd0637319ef826a36e16360a80f589ca5e48d72921",
-      "reportSha256": "ec5bb83a4396b90d5710df440f73c4d1d9ae55b9efa0c7299e497787b1c86f1c",
-      "crc": "PASS",
-      "browserPassed": 155,
-      "unitPassed": 87,
-      "failed": 0,
-      "skipped": 0,
-      "flaky": 0,
-      "modules": 98,
-      "geometry": {
-        "historical": 86,
-        "new": 3,
-        "total": 89,
-        "historicalRecordsExactlyEqual": 86
-      },
-      "png": {
-        "decoded": 89,
-        "protectedV15": 86,
-        "byteIdentical": 86,
-        "new": 3
-      },
-      "review": "Three full-page captures decoded and contact sheet visually reviewed. Own homepage blocks, local controls and caveats visible; fan clipping confined to stage; no obvious blocking overview defect. Synthetic neutral preview on mobile is a local design, not original mobile lifecycle parity."
-    }
+    "version": "17.0",
+    "register": "evidence/v17/acceptance.json",
+    "status": "PARTIAL_PENDING_CI_HOLDOUT",
+    "v16HistoricalAccepted": true
   }
 }

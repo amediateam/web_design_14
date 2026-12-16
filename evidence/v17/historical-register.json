@@ -1,0 +1,45 @@
+{
+  "artifacts": [
+    16981253758,
+    16981248818,
+    16981166140,
+    16979637366
+  ],
+  "sha256": [
+    "9ef936f1ae5f2d6097fe63dd0637319ef826a36e16360a80f589ca5e48d72921",
+    "9ceedf54ef6329ca9cc4ecdbc1f948aa57668ed3ea5c7f9d57351eba0baf1791",
+    "cc54fb0f153182ce2ad96d122d71c8a4d8c9ee2173b55ba0bd1a9bf3a04cd077",
+    "63fc9ba0f824308e98551e974f004b5ef43b2222c7c115d144a803a46b212d38"
+  ],
+  "crc": "PASS",
+  "decoded": 89,
+  "protected": 86,
+  "byteIdentical": 86,
+  "browser": 155,
+  "priorFrames": 748,
+  "priorMatrices": 3740,
+  "v16Frames": 592,
+  "v16Matrices": 3115,
+  "neutral": [
+    850,
+    920,
+    1400
+  ],
+  "mobile500": "HOLD",
+  "reentry": 1455,
+  "offscreen": 29,
+  "negative": {
+    "v8": "both rejected",
+    "v9": "1/6",
+    "v10": "0/6",
+    "v11": "5/6",
+    "v12": "7/9",
+    "v13": "55/65",
+    "v14v15": "critical933/935; clock nonunique",
+    "inactiveFrames": [
+      98,
+      143
+    ],
+    "orb": 4
+  }
+}

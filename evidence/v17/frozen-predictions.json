@@ -1,0 +1,80 @@
+{
+  "baseline": "da9ac284c02e89b4768f65a3ba54af3fbb0d8878",
+  "contexts": [
+    {
+      "width": 500,
+      "touch": false
+    },
+    {
+      "width": 620,
+      "touch": true
+    },
+    {
+      "width": 700,
+      "touch": false
+    },
+    {
+      "width": 700,
+      "touch": true
+    }
+  ],
+  "height": 900,
+  "fractions": [
+    0.2,
+    0.23,
+    0.24,
+    0.245,
+    0.248,
+    0.25,
+    0.252,
+    0.255,
+    0.26,
+    0.28,
+    0.35,
+    0.55,
+    1
+  ],
+  "dwellMs": 350,
+  "epsilon": 0.05,
+  "thresholdCandidate": 0.25,
+  "thresholdCriterion": "last inactive and first active step static projected center AABB bracket contains .25; score each context separately; no causal claim",
+  "targetCandidates": [
+    "center card",
+    "immediate parent",
+    "grandparent",
+    "great-grandparent"
+  ],
+  "projection": "initial AABB shifted by actual scroll delta; record live rect separately; compare actual pre-change rect where available",
+  "stateHypotheses": {
+    "widthOnly": "500 and620 z6; both700 z3",
+    "touchOnly": "mouse z3, touch z6",
+    "interaction": "exploratory; no exact breakpoint inferred from four contexts"
+  },
+  "lifecycle": {
+    "settleMs": 1500,
+    "confirmMs": 250,
+    "focusBlur": true,
+    "hoverLeave": true,
+    "touchHeldCancel": true,
+    "neutralZ": 3,
+    "engagedZ": 6
+  },
+  "limits": {
+    "perContext": 190,
+    "total": 760,
+    "stop": [
+      401,
+      403,
+      429
+    ]
+  },
+  "localPolicy": {
+    "target": "synthetic untransformed stage marker",
+    "threshold": 0.25,
+    "oneShot": true,
+    "offscreen": "continue",
+    "input": "independent hover/focus/touch toggles; escape clears touch; reset disables auto",
+    "classification": "candidate implementation not original"
+  },
+  "rule": "Frozen before observation; preserve negative results; no retry unless justified."
+}

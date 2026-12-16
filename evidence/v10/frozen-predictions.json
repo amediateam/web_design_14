@@ -1,0 +1,159 @@
+{
+  "baseline": "14b48c8acf99fdc9fad209a492993ea265b68f16",
+  "source": 16973468090,
+  "anchors": [
+    [
+      430,
+      265,
+      371,
+      145.875
+    ],
+    [
+      700,
+      200,
+      284,
+      132
+    ],
+    [
+      900,
+      253,
+      348,
+      167.203125
+    ],
+    [
+      1100,
+      280,
+      390,
+      207.21875
+    ],
+    [
+      1280,
+      311,
+      428,
+      230.40625
+    ],
+    [
+      1600,
+      344,
+      467,
+      254.40625
+    ]
+  ],
+  "widths": [
+    500,
+    820,
+    980,
+    1200,
+    1360,
+    1500
+  ],
+  "predictions": [
+    {
+      "width": 500,
+      "cardWidth": 248.14814814814815,
+      "cardHeight": 348.44444444444446,
+      "pitch": 142.27777777777777
+    },
+    {
+      "width": 820,
+      "cardWidth": 231.8,
+      "cardHeight": 322.4,
+      "pitch": 153.121875
+    },
+    {
+      "width": 980,
+      "cardWidth": 263.8,
+      "cardHeight": 364.8,
+      "pitch": 183.209375
+    },
+    {
+      "width": 1200,
+      "cardWidth": 297.22222222222223,
+      "cardHeight": 411.1111111111111,
+      "pitch": 220.10069444444446
+    },
+    {
+      "width": 1360,
+      "cardWidth": 319.25,
+      "cardHeight": 437.75,
+      "pitch": 236.40625
+    },
+    {
+      "width": 1500,
+      "cardWidth": 333.6875,
+      "cardHeight": 454.8125,
+      "pitch": 246.90625
+    }
+  ],
+  "endpoint": {
+    "widthSource": "computed untransformed width, not offsetWidth",
+    "heightSource": "offsetHeight",
+    "neutralX": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "neutralY": [
+      -0.06,
+      0.15,
+      -0.11,
+      0.13,
+      -0.07
+    ],
+    "neutralAngles": [
+      6,
+      -8,
+      -3.5,
+      6.5,
+      3
+    ],
+    "engagedX": [
+      -0.17,
+      -0.24,
+      0,
+      0.24,
+      0.17
+    ],
+    "engagedY": [
+      -0.03,
+      0.18,
+      -0.04,
+      0.16,
+      -0.04
+    ],
+    "engagedAngles": [
+      9,
+      -11,
+      0,
+      9.5,
+      6
+    ]
+  },
+  "clock": {
+    "duration": 600,
+    "easing": [
+      0.2,
+      0.7,
+      0.2,
+      1
+    ],
+    "revealDelay": [
+      140,
+      70,
+      0,
+      70,
+      140
+    ],
+    "classification": "hypothesis, not inferred exact clock"
+  },
+  "criteria": {
+    "size": 1,
+    "pitch": 1,
+    "endpointTranslation": 0.05,
+    "angle": 0.05,
+    "stableMatrix": 0.001
+  },
+  "rule": "Immutable after observation; require actual neutral and engaged flags and stable matrices before scoring; conditional endpoints separate from end-to-end geometry."
+}

@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {geometry,endpoint,progress,revealDelay,frame,widths} from '../src/research/v10/oracle.mjs';
+test('V10 frozen anchors and holdout isolation',()=>{assert.equal(geometry(900).pitch,167.203125);assert.equal(widths.length,6);assert.ok(widths.every(w=>![430,700,900,1100,1280,1600].includes(w)))});
+test('V10 normalized endpoints',()=>{assert.ok(Math.abs(endpoint(300,400,0,true).x+51)<1e-8);assert.equal(endpoint(300,400,2,true).y,-16);assert.equal(endpoint(300,400,2,true).z,6);assert.equal(endpoint(300,400,2).z,3)});
+test('V10 time and symmetric stagger hypothesis',()=>{assert.equal(progress(0),0);assert.equal(progress(600),1);assert.equal(progress(100,140),0);assert.deepEqual([0,1,2,3,4].map(revealDelay),[140,70,0,70,140])});
+test('V10 local reveal and leave endpoints',()=>{const p=geometry(900);for(let i=0;i<5;i++){assert.equal(frame(p,i,'reveal',0).x,0);assert.ok(Math.abs(frame(p,i,'reveal',1000).x-(i-2)*p.pitch)<1e-8);assert.ok(Math.abs(frame(p,i,'leave',600).x-(i-2)*p.pitch)<1e-8)}});
+test('V10 invalid inputs',()=>{assert.throws(()=>geometry(NaN));assert.throws(()=>endpoint(0,400,0));assert.throws(()=>progress(10,0,0));assert.throws(()=>frame(geometry(900),0,'bad',0))});

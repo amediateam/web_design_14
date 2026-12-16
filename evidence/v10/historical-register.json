@@ -1,0 +1,75 @@
+{
+  "archives": [
+    {
+      "id": 16973468090,
+      "sha256": "0f4565fb10e8d03f746af677f6db03df074f45e0354f329f77ad73737c84e128"
+    },
+    {
+      "id": 16973464628,
+      "sha256": "42f2ab4eebe098bfd2e492d2f214f059c3a072cf91dba54eb92c1ca3d57ad2ee"
+    },
+    {
+      "id": 16969094238,
+      "sha256": "ec985098c2f94a7cab639b422e06995a4435b4a73519dab595002f9b7b7d6ef0"
+    }
+  ],
+  "crc": "PASS",
+  "protectedV8Png": 65,
+  "byteIdentical": 65,
+  "baselineReport": {
+    "expected": 120,
+    "unexpected": 0,
+    "skipped": 0,
+    "flaky": 0
+  },
+  "pitchAnchors": [
+    [
+      430,
+      265,
+      371,
+      145.875
+    ],
+    [
+      700,
+      200,
+      284,
+      132
+    ],
+    [
+      900,
+      253,
+      348,
+      167.203125
+    ],
+    [
+      1100,
+      280,
+      390,
+      207.21875
+    ],
+    [
+      1280,
+      311,
+      428,
+      230.40625
+    ],
+    [
+      1600,
+      344,
+      467,
+      254.40625
+    ]
+  ],
+  "method": "card rect center X minus matrix translation X; uniform center-to-center pitch; size from integer offset dimensions; initial V9 state engaged-like, neutral equality only at 900/1280",
+  "negative": {
+    "v8": [
+      "fixed",
+      "proportional"
+    ],
+    "v9Size": "1/6",
+    "v7Dwell": 4029.8,
+    "v8Dwell": 5017.4,
+    "orb": 4,
+    "playback": "HOLD"
+  }
+}

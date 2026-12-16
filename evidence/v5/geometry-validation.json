@@ -1,0 +1,134 @@
+{
+  "sourceArtifact": 16967892960,
+  "toleranceCssPx": 0.05,
+  "conditioning": "observed card width and gap; not end-to-end independent prediction of column selection",
+  "rows": [
+    {
+      "width": 375,
+      "distinctColumnCoordinates": 54,
+      "pitchChecks": 53,
+      "pitchPass": 53,
+      "pairedVideoGapChecks": 26,
+      "pairedVideoGapPass": 26,
+      "mediaHeightChecks": 80,
+      "mediaHeightPass": 80,
+      "pitchMaxError": 0,
+      "gapMaxError": 0,
+      "mediaMaxError": 0.00719
+    },
+    {
+      "width": 600,
+      "distinctColumnCoordinates": 54,
+      "pitchChecks": 53,
+      "pitchPass": 53,
+      "pairedVideoGapChecks": 26,
+      "pairedVideoGapPass": 26,
+      "mediaHeightChecks": 80,
+      "mediaHeightPass": 80,
+      "pitchMaxError": 0,
+      "gapMaxError": 0,
+      "mediaMaxError": 0.005
+    },
+    {
+      "width": 809,
+      "distinctColumnCoordinates": 54,
+      "pitchChecks": 53,
+      "pitchPass": 53,
+      "pairedVideoGapChecks": 26,
+      "pairedVideoGapPass": 26,
+      "mediaHeightChecks": 80,
+      "mediaHeightPass": 80,
+      "pitchMaxError": 0.01,
+      "gapMaxError": 0,
+      "mediaMaxError": 0.00813
+    },
+    {
+      "width": 900,
+      "distinctColumnCoordinates": 54,
+      "pitchChecks": 53,
+      "pitchPass": 53,
+      "pairedVideoGapChecks": 26,
+      "pairedVideoGapPass": 26,
+      "mediaHeightChecks": 80,
+      "mediaHeightPass": 80,
+      "pitchMaxError": 0,
+      "gapMaxError": 0.01,
+      "mediaMaxError": 0.005
+    },
+    {
+      "width": 1000,
+      "distinctColumnCoordinates": 54,
+      "pitchChecks": 53,
+      "pitchPass": 53,
+      "pairedVideoGapChecks": 26,
+      "pairedVideoGapPass": 26,
+      "mediaHeightChecks": 80,
+      "mediaHeightPass": 80,
+      "pitchMaxError": 0,
+      "gapMaxError": 0.01,
+      "mediaMaxError": 0.005
+    },
+    {
+      "width": 1199,
+      "distinctColumnCoordinates": 54,
+      "pitchChecks": 53,
+      "pitchPass": 53,
+      "pairedVideoGapChecks": 26,
+      "pairedVideoGapPass": 26,
+      "mediaHeightChecks": 80,
+      "mediaHeightPass": 80,
+      "pitchMaxError": 0,
+      "gapMaxError": 0.01,
+      "mediaMaxError": 0.01359
+    },
+    {
+      "width": 1280,
+      "distinctColumnCoordinates": 54,
+      "pitchChecks": 53,
+      "pitchPass": 53,
+      "pairedVideoGapChecks": 26,
+      "pairedVideoGapPass": 26,
+      "mediaHeightChecks": 80,
+      "mediaHeightPass": 80,
+      "pitchMaxError": 0,
+      "gapMaxError": 0,
+      "mediaMaxError": 0.0025
+    },
+    {
+      "width": 1600,
+      "distinctColumnCoordinates": 54,
+      "pitchChecks": 53,
+      "pitchPass": 53,
+      "pairedVideoGapChecks": 26,
+      "pairedVideoGapPass": 26,
+      "mediaHeightChecks": 80,
+      "mediaHeightPass": 80,
+      "pitchMaxError": 0,
+      "gapMaxError": 0,
+      "mediaMaxError": 0.0025
+    }
+  ],
+  "totals": {
+    "pitch": 424,
+    "pitchPass": 424,
+    "videoGap": 208,
+    "videoGapPass": 208,
+    "mediaHeight": 640,
+    "mediaHeightPass": 640,
+    "maxPitchError": 0.01,
+    "maxGapError": 0.01,
+    "maxMediaHeightError": 0.01359375
+  },
+  "columnTransitions": {
+    "twoToThree": {
+      "lowerExclusive": 600,
+      "upperInclusive": 809
+    },
+    "threeToFour": {
+      "lowerExclusive": 900,
+      "upperInclusive": 1000
+    },
+    "classification": "BRACKETS_UNDER_SINGLE_MONOTONIC_TRANSITION_HYPOTHESIS"
+  },
+  "originalPhotoWallComplete": "HOLD"
+}

@@ -27,7 +27,8 @@
   "runs": {
     "initial": 49730198372,
     "localWithObservation": 49730240111,
-    "holdout": 49730240201
+    "holdout": 49730240201,
+    "refined": 49730594630
   },
   "initialCI": {
     "run": 49730198372,

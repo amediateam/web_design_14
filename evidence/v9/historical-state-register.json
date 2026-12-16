@@ -1,0 +1,21 @@
+{
+  "source": 16969094238,
+  "geometryMatrices": 40,
+  "interactionMatrices": 70,
+  "geometryZMatches": 40,
+  "origin": "approximately centered, offset sizes rounded to integer CSS px",
+  "homeCenterCoincidence": "all four top profiles",
+  "casesCenterHoverZ": 6,
+  "casesCenterFocusZ": 6,
+  "homeHoverConfounded": true,
+  "negativeEvidence": {
+    "v7DwellMs": 4029.8,
+    "v8DwellMs": 5017.4,
+    "mediaORB": 4,
+    "playback": "HOLD",
+    "rejectedV8Models": [
+      "fixed",
+      "proportional"
+    ]
+  }
+}

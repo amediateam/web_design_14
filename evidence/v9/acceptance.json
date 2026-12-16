@@ -1,0 +1,26 @@
+{
+  "version": "9.0",
+  "baseline": {
+    "commit": "e725a82a2ea0c0771132e42b62e960c7de9d5908",
+    "browser": 115,
+    "unit": 42,
+    "geometry": 65,
+    "png": 65
+  },
+  "overall": "PARTIAL_PENDING_CI",
+  "local": {
+    "route": "/research/fan-v9",
+    "newBrowser": 4,
+    "newUnit": 5,
+    "status": "PENDING"
+  },
+  "original": {
+    "geometry": "HOLD",
+    "transition": "HOLD",
+    "media": "HOLD_ORB_NO_RETEST",
+    "attribution": "HOLD",
+    "source": "HOLD",
+    "visualParity": "HOLD"
+  },
+  "deployment": "NOT_RUN"
+}

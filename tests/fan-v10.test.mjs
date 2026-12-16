@@ -4,3 +4,6 @@ test('V10 normalized endpoints',()=>{assert.ok(Math.abs(endpoint(300,400,0,true)
 test('V10 time and symmetric stagger hypothesis',()=>{assert.equal(progress(0),0);assert.equal(progress(600),1);assert.equal(progress(100,140),0);assert.deepEqual([0,1,2,3,4].map(revealDelay),[140,70,0,70,140])});
 test('V10 local reveal and leave endpoints',()=>{const p=geometry(900);for(let i=0;i<5;i++){assert.equal(frame(p,i,'reveal',0).x,0);assert.ok(Math.abs(frame(p,i,'reveal',1000).x-(i-2)*p.pitch)<1e-8);assert.ok(Math.abs(frame(p,i,'leave',600).x-(i-2)*p.pitch)<1e-8)}});
 test('V10 invalid inputs',()=>{assert.throws(()=>geometry(NaN));assert.throws(()=>endpoint(0,400,0));assert.throws(()=>progress(10,0,0));assert.throws(()=>frame(geometry(900),0,'bad',0))});
+
+import {sampledGeometry,sampledFrame} from '../src/research/v10/oracle.mjs';
+test('V10 sampled layer preserves rejected frozen model',()=>{const p=sampledGeometry(980);assert.equal(p.cardWidth,277.562);assert.equal(p.cardHeight,376.812);assert.equal(p.classification,'OBSERVED_V10_SIZE_PROFILE');assert.equal(sampledGeometry(500).neutralConfirmed,false);assert.equal(sampledGeometry(1001).classification,'REJECTED_FROZEN_UNVALIDATED_WIDTH');assert.notEqual(geometry(980).cardWidth,p.cardWidth);assert.equal(sampledFrame(p,2,'engage',600).y,-15.08)});

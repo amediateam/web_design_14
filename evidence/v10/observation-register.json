@@ -1,0 +1,172 @@
+{
+  "run": 49745483348,
+  "artifact": 16974253345,
+  "sha256": "13371d8fca9c5cbd0b6b086aae1a1a0d299bb74e1e7fa22a12fe0f57f4a6583b",
+  "jsonSha256": "73d3a638388f29de55957e0b85c339dd6a62f16b8059fc1c2c6f2664ab412554",
+  "frozenSha256": "b7f0bad46bc16c914a4f3ffe8a05bc10204efcbc62188c6a1c9a6b97350efdf4",
+  "frozenCommit": "7865d87862f0dce5e66a797a0ec95e61aeed5be7",
+  "crc": "PASS",
+  "http": [
+    200,
+    200
+  ],
+  "requests": {
+    "allowed": 220,
+    "blocked": 16,
+    "mediaExcluded": 0,
+    "stopped": null
+  },
+  "rows": [
+    {
+      "width": 500,
+      "offsetSize": [
+        313,
+        426
+      ],
+      "cssSize": [
+        312.797,
+        425.812
+      ],
+      "pitch": 172.04687243652342,
+      "errors": [
+        64.85185185185185,
+        77.55555555555554,
+        29.769094658745644
+      ],
+      "fullGeometryPass": false,
+      "neutralConfirmed": false,
+      "engagedConfirmed": true,
+      "neutralCardPass": 0,
+      "engagedCardPass": 5
+    },
+    {
+      "width": 820,
+      "offsetSize": [
+        229,
+        319
+      ],
+      "cssSize": [
+        229.078,
+        318.859
+      ],
+      "pitch": 151.20312309265137,
+      "errors": [
+        2.8000000000000114,
+        3.3999999999999773,
+        1.9187519073486214
+      ],
+      "fullGeometryPass": false,
+      "neutralConfirmed": true,
+      "engagedConfirmed": true,
+      "neutralCardPass": 5,
+      "engagedCardPass": 5
+    },
+    {
+      "width": 980,
+      "offsetSize": [
+        278,
+        377
+      ],
+      "cssSize": [
+        277.562,
+        376.812
+      ],
+      "pitch": 183.18749809265137,
+      "errors": [
+        14.199999999999989,
+        12.199999999999989,
+        0.021876907348627128
+      ],
+      "fullGeometryPass": false,
+      "neutralConfirmed": true,
+      "engagedConfirmed": true,
+      "neutralCardPass": 5,
+      "engagedCardPass": 5
+    },
+    {
+      "width": 1200,
+      "offsetSize": [
+        290,
+        402
+      ],
+      "cssSize": [
+        289.719,
+        402.016
+      ],
+      "pitch": 214.40625381469727,
+      "errors": [
+        7.2222222222222285,
+        9.111111111111086,
+        5.6944406297471915
+      ],
+      "fullGeometryPass": false,
+      "neutralConfirmed": true,
+      "engagedConfirmed": true,
+      "neutralCardPass": 5,
+      "engagedCardPass": 5
+    },
+    {
+      "width": 1360,
+      "offsetSize": [
+        333,
+        454
+      ],
+      "cssSize": [
+        332.969,
+        453.719
+      ],
+      "pitch": 246.40625953674316,
+      "errors": [
+        13.75,
+        16.25,
+        10.000009536743164
+      ],
+      "fullGeometryPass": false,
+      "neutralConfirmed": true,
+      "engagedConfirmed": true,
+      "neutralCardPass": 5,
+      "engagedCardPass": 5
+    },
+    {
+      "width": 1500,
+      "offsetSize": [
+        344,
+        467
+      ],
+      "cssSize": [
+        343.781,
+        466.516
+      ],
+      "pitch": 254.40624618530273,
+      "errors": [
+        10.3125,
+        12.1875,
+        7.499996185302734
+      ],
+      "fullGeometryPass": false,
+      "neutralConfirmed": true,
+      "engagedConfirmed": true,
+      "neutralCardPass": 5,
+      "engagedCardPass": 5
+    }
+  ],
+  "score": {
+    "geometryFull": 0,
+    "geometryTotal": 6,
+    "pitchOnly": 1,
+    "neutralContexts": 5,
+    "engagedContexts": 6,
+    "neutralMatrices": 25,
+    "engagedMatrices": 30,
+    "conditionalEndpointPass": 55,
+    "total": 55,
+    "maxTranslationXError": 0.00332,
+    "maxTranslationYError": 1.4210854715202004e-14,
+    "maxAngleErrorDeg": 0.0000280109703894027,
+    "profileMatrices": 410,
+    "revealMatrices": 70,
+    "allMatrices": 480
+  },
+  "conditioning": "CSS width and integer offset height; normalized endpoint ratios frozen before measurement. No unconditional responsive prediction claim.",
+  "neutral500": "stable engaged-like after blur, center z6, all hover/focus false; neutral not accepted"
+}

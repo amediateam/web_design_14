@@ -10,23 +10,37 @@
   "overall": "PARTIAL_PENDING_CI_AND_HOLDOUT",
   "local": {
     "route": "/research/fan-v10",
-    "newBrowser": 4,
-    "newUnit": 5,
-    "status": "PENDING"
+    "newBrowser": 5,
+    "newUnit": 6,
+    "status": "PENDING_REFINED_CI"
   },
   "original": {
-    "responsive": "HOLD",
-    "endpoints": "HOLD",
-    "exactTiming": "HOLD",
+    "responsive": "REJECTED_FROZEN_0_OF_6",
+    "endpoints": "CONDITIONAL_INDEPENDENT_55_OF_55",
+    "exactTiming": "HOLD_FROZEN_REVEAL_REJECTED",
     "media": "HOLD_ORB_NO_RETEST",
     "attribution": "HOLD",
     "source": "HOLD",
-    "visualParity": "HOLD"
+    "visualParity": "HOLD",
+    "neutral": "OBSERVED_5_OF_6",
+    "revealOrder": "OBSERVED_CENTER_INNER_OUTER"
   },
   "deployment": "NOT_RUN",
   "runs": {
     "initial": 49745422886,
     "local": 49745483054,
     "observation": 49745483348
+  },
+  "initialCI": {
+    "run": 49745483054,
+    "artifact": 16975005496,
+    "sha256": "9c707a659bf0b482cc234353b1671d2e5a2f42bedfb3710d5d16ca69c2e09079",
+    "reportSha256": "02f158e8f13919e0afd334ddaa1e9ee82015fad9799f77e02d761f2cf1c4ee0d",
+    "browserPassed": 124,
+    "unitPassed": 53,
+    "protectedPng": 68,
+    "byteIdentical": 68,
+    "crc": "PASS",
+    "newPng": 3
   }
 }

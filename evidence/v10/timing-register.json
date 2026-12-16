@@ -1,0 +1,92 @@
+{
+  "artifact": 16974253345,
+  "waapi": {
+    "records": 33,
+    "property": "box-shadow",
+    "type": "CSSTransition",
+    "duration": 600,
+    "delay": 0,
+    "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+    "transformRecords": 0
+  },
+  "focus": [
+    {
+      "width": 980,
+      "firstSettledSampleMs": 931.7
+    },
+    {
+      "width": 1360,
+      "firstSettledSampleMs": 929.9
+    }
+  ],
+  "blur": [
+    {
+      "width": 980,
+      "firstSettledSampleMs": 929.1
+    },
+    {
+      "width": 1360,
+      "firstSettledSampleMs": 926.1
+    }
+  ],
+  "reveal": {
+    "width": 980,
+    "baselineFirstSampleMs": 141.7,
+    "firstDetectedChangeRelativeMs": {
+      "center": 53.3,
+      "inner": 158.8,
+      "outer": 261.6
+    },
+    "startBracketsMs": {
+      "center": [
+        0,
+        53.3
+      ],
+      "inner": [
+        105.4,
+        158.8
+      ],
+      "outer": [
+        158.8,
+        261.6
+      ]
+    },
+    "samples": [
+      {
+        "ms": 0,
+        "outerX": 366.4,
+        "innerX": 183.2
+      },
+      {
+        "ms": 261.6,
+        "outerX": 289.559,
+        "innerX": 98.8943
+      },
+      {
+        "ms": 620.8,
+        "outerX": 46.5239,
+        "innerX": 15.7141
+      },
+      {
+        "ms": 925.4,
+        "outerX": 9.16234,
+        "innerX": 2.5729
+      },
+      {
+        "ms": 1228,
+        "outerX": 0.238426,
+        "innerX": 0
+      },
+      {
+        "ms": 1482,
+        "outerX": 0,
+        "innerX": 0
+      }
+    ],
+    "cssDelay": "0s",
+    "waapiTransformRecords": 0,
+    "classification": "OBSERVED_CENTER_OUT_ORDER; exact delays and trigger clock HOLD"
+  },
+  "frozenClock": "REJECTED_AS_COMPLETE_REVEAL_MODEL",
+  "limitation": "Actual sampled first-change brackets, not exact animation start. Box-shadow timing must not be attributed to transform. No proof of frame quantization or scheduler."
+}

@@ -1,0 +1,74 @@
+{
+  "sourceArtifact": 16960604695,
+  "method": "offline extraction of original HTML scriptRefs, no new requests",
+  "uniqueReferences": 68,
+  "fetchedPreviously": 18,
+  "unfetched": 50,
+  "routeReferenceCounts": {
+    "/": 23,
+    "/creators": 14,
+    "/resources": 12,
+    "/case-studies": 15,
+    "/company": 13,
+    "/join": 11,
+    "/join/brands": 13,
+    "/partners/tiktok": 16,
+    "/partners/youtube": 18,
+    "/partners/pinterest": 16,
+    "/partners/snapchat": 15,
+    "/privacy": 14,
+    "/terms": 14,
+    "/cookie-policy": 11
+  },
+  "components": [
+    {
+      "name": "PhotoWall",
+      "routes": [
+        "/",
+        "/company",
+        "/partners/tiktok"
+      ],
+      "lexicalTargets": [
+        "Rolldown",
+        "React",
+        "Motion",
+        "Framer"
+      ]
+    },
+    {
+      "name": "CaseCardFan",
+      "routes": [
+        "/",
+        "/case-studies"
+      ],
+      "lexicalTargets": [
+        "Rolldown",
+        "React",
+        "Motion",
+        "Framer"
+      ]
+    },
+    {
+      "name": "LogoSwap",
+      "routes": [
+        "/",
+        "/join",
+        "/join/brands"
+      ],
+      "lexicalTargets": []
+    },
+    {
+      "name": "RollButton",
+      "routes": [
+        "/",
+        "/creators",
+        "/company",
+        "/partners/youtube",
+        "/partners/pinterest",
+        "/partners/snapchat"
+      ],
+      "lexicalTargets": []
+    }
+  ],
+  "limitation": "References are not proof of execution, component identity, or behavior."
+}

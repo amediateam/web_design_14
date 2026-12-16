@@ -52,5 +52,11 @@
     "geometry": 42,
     "png": 42,
     "originalReaudit": false
+  },
+  "currentStage": {
+    "version": "3.0",
+    "register": "evidence/v3/acceptance.json",
+    "status": "PARTIAL_PENDING_CI",
+    "v2HistoricalAccepted": true
   }
 }

@@ -12,7 +12,9 @@
     "route": "/research/components",
     "components": 4,
     "authoredBrowserTests": 12,
-    "status": "PENDING_CI"
+    "status": "PENDING_CI",
+    "totalPlannedBrowserTests": 79,
+    "totalPlannedUnitTests": 4
   },
   "original": {
     "source": "HOLD",
@@ -21,5 +23,10 @@
     "geometry": "HOLD",
     "componentBehavior": "HOLD"
   },
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "runs": {
+    "localInitial": 49726920924,
+    "localFinal": 49726984038,
+    "publicObservation": 49726984164
+  }
 }

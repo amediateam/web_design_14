@@ -5,3 +5,5 @@ export function stagger(index:number,base?:number):number;
 export function delayCandidate(delay:number):{base:number;index:number}[];
 
 export function periodColumn(p:ReturnType<typeof candidate>,i:number):ReturnType<typeof columnAt>;
+
+export function resolvedPhase(w:number):ReturnType<typeof candidate>;

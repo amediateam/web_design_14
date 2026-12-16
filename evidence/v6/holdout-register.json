@@ -1,0 +1,279 @@
+{
+  "run": 49731379688,
+  "artifact": 16968371531,
+  "sha256": "24946518e5acba27de6dbac11f8d9a6cedf846e68ccb0ec1343a2294e7d73a99",
+  "jsonSha256": "099cc77661ac7b4743c0ed25d6fe91327789d526612c45b856184e69afda72be",
+  "frozenSha256": "39106ac0ddc61d4c040d717067804d844483dd47cfb0147854b32e0041714fff",
+  "crc": "PASS",
+  "requests": {
+    "allowed": 201,
+    "blocked": 6,
+    "stopped": null
+  },
+  "http": [
+    200,
+    200
+  ],
+  "rows": [
+    {
+      "width": 640,
+      "columns": 2,
+      "gap": 16,
+      "card": 312,
+      "wall": 628.0625,
+      "firstX": -3123.3798828125,
+      "frozen": {
+        "columns": 2,
+        "card": 312,
+        "wall": 628.0699999999999,
+        "wallError": 0.007499999999936335
+      },
+      "frozenPass": true,
+      "conditionalPhaseError": 0.6201171875,
+      "columnsSampled": 54,
+      "tagPass": 54,
+      "offsetPass": 54
+    },
+    {
+      "width": 720,
+      "columns": 2,
+      "gap": 16,
+      "card": 352,
+      "wall": 706.359375,
+      "firstX": -3503.510009765625,
+      "frozen": {
+        "columns": 2,
+        "card": 352,
+        "wall": 706.36,
+        "wallError": 0.0006250000000136424
+      },
+      "frozenPass": true,
+      "conditionalPhaseError": 0.489990234375,
+      "columnsSampled": 54,
+      "tagPass": 54,
+      "offsetPass": 54
+    },
+    {
+      "width": 767,
+      "columns": 2,
+      "gap": 16,
+      "card": 375.5,
+      "wall": 752.328125,
+      "firstX": -3727.39990234375,
+      "frozen": {
+        "columns": 2,
+        "card": 375.5,
+        "wall": 752.355375,
+        "wallError": 0.0272499999999809
+      },
+      "frozenPass": true,
+      "conditionalPhaseError": -0.14990234375,
+      "columnsSampled": 54,
+      "tagPass": 54,
+      "offsetPass": 54
+    },
+    {
+      "width": 768,
+      "columns": 3,
+      "gap": 24,
+      "card": 240,
+      "wall": 519.078125,
+      "firstX": -2387.679931640625,
+      "frozen": {
+        "columns": 3,
+        "card": 240,
+        "wall": 519.0840000000001,
+        "wallError": 0.005875000000060027
+      },
+      "frozenPass": true,
+      "conditionalPhaseError": 0.320068359375,
+      "columnsSampled": 54,
+      "tagPass": 54,
+      "offsetPass": 54
+    },
+    {
+      "width": 800,
+      "columns": 3,
+      "gap": 24,
+      "card": 250.65625,
+      "wall": 540.890625,
+      "firstX": -2483.7099609375,
+      "frozen": {
+        "columns": 3,
+        "card": 250.66666666666666,
+        "wall": 540.9,
+        "wallError": 0.009374999999977263
+      },
+      "frozenPass": true,
+      "conditionalPhaseError": 0.29003906249954525,
+      "columnsSampled": 54,
+      "tagPass": 54,
+      "offsetPass": 54
+    },
+    {
+      "width": 920,
+      "columns": 3,
+      "gap": 24,
+      "card": 290.65625,
+      "wall": 622.703125,
+      "firstX": -2843.72998046875,
+      "frozen": {
+        "columns": 3,
+        "card": 290.6666666666667,
+        "wall": 622.71,
+        "wallError": 0.00687500000003638
+      },
+      "frozenPass": true,
+      "conditionalPhaseError": 0.27001953125045475,
+      "columnsSampled": 54,
+      "tagPass": 54,
+      "offsetPass": 54
+    },
+    {
+      "width": 959,
+      "columns": 3,
+      "gap": 24,
+      "card": 303.65625,
+      "wall": 649.296875,
+      "firstX": -2960.85009765625,
+      "frozen": {
+        "columns": 3,
+        "card": 303.6666666666667,
+        "wall": 649.29825,
+        "wallError": 0.0013750000000527507
+      },
+      "frozenPass": true,
+      "conditionalPhaseError": 0.14990234375045475,
+      "columnsSampled": 54,
+      "tagPass": 54,
+      "offsetPass": 54
+    },
+    {
+      "width": 960,
+      "columns": 3,
+      "gap": 24,
+      "card": 304,
+      "wall": 649.96875,
+      "firstX": -2963.97998046875,
+      "frozen": {
+        "columns": 4,
+        "card": 222,
+        "wall": 503.9175,
+        "wallError": 146.05124999999998
+      },
+      "frozenPass": false,
+      "conditionalPhaseError": 0.02001953125,
+      "columnsSampled": 54,
+      "tagPass": 54,
+      "offsetPass": 54
+    },
+    {
+      "width": 980,
+      "columns": 3,
+      "gap": 24,
+      "card": 310.65625,
+      "wall": 663.609375,
+      "firstX": -3023.7900390625,
+      "frozen": {
+        "columns": 4,
+        "card": 227,
+        "wall": 514.58375,
+        "wallError": 149.025625
+      },
+      "frozenPass": false,
+      "conditionalPhaseError": 0.20996093750045475,
+      "columnsSampled": 54,
+      "tagPass": 54,
+      "offsetPass": 54
+    },
+    {
+      "width": 1100,
+      "columns": 4,
+      "gap": 24,
+      "card": 257,
+      "wall": 578.578125,
+      "firstX": -2400.360107421875,
+      "frozen": {
+        "columns": 4,
+        "card": 257,
+        "wall": 578.58125,
+        "wallError": 0.0031249999999545253
+      },
+      "frozenPass": true,
+      "conditionalPhaseError": 0.139892578125,
+      "columnsSampled": 54,
+      "tagPass": 54,
+      "offsetPass": 54
+    },
+    {
+      "width": 1366,
+      "columns": 4,
+      "gap": 24,
+      "card": 323.5,
+      "wall": 720.421875,
+      "firstX": -2965.610107421875,
+      "frozen": {
+        "columns": 4,
+        "card": 323.5,
+        "wall": 720.442375,
+        "wallError": 0.020499999999969987
+      },
+      "frozenPass": true,
+      "conditionalPhaseError": 0.139892578125,
+      "columnsSampled": 54,
+      "tagPass": 54,
+      "offsetPass": 54
+    }
+  ],
+  "score": {
+    "frozenWall": 9,
+    "total": 11,
+    "media": 880,
+    "periodColumns": 594,
+    "periodTagPass": 594,
+    "periodOffsetPass": 594,
+    "clipObserved": 11
+  },
+  "discovery": [
+    {
+      "lo": 767,
+      "hi": 768,
+      "lowerColumns": 2,
+      "upperColumns": 3,
+      "steps": [
+        704,
+        756,
+        782,
+        769,
+        762,
+        765,
+        767,
+        768
+      ]
+    },
+    {
+      "lo": 991,
+      "hi": 992,
+      "lowerColumns": 3,
+      "upperColumns": 4,
+      "steps": [
+        950,
+        975,
+        987,
+        993,
+        990,
+        991,
+        992
+      ]
+    }
+  ],
+  "classification": "adjacent integer viewport transitions, not proof of fractional threshold or original CSS implementation",
+  "attribution": {
+    "CaseCardFan": "HOLD",
+    "LogoSwap": "HOLD",
+    "RollButton": "HOLD",
+    "exactMatches": 0,
+    "partialMatches": 0
+  },
+  "revisedIndependentHoldout": "HOLD"
+}

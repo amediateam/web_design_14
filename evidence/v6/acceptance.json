@@ -15,18 +15,20 @@
   },
   "local": {
     "route": "/research/phase",
-    "newBrowser": 4,
-    "newUnit": 5,
-    "status": "PENDING"
+    "newBrowser": 5,
+    "newUnit": 7,
+    "status": "PENDING_REFINED_CI"
   },
   "original": {
-    "breakpoints": "HOLD",
-    "phase": "HOLD",
+    "breakpoints": "OBSERVED_ADJACENT_INTEGER_768_992",
+    "phase": "21_PERIOD_594_OF_594_HOLDOUT_CONDITIONAL_PHASE_APPROXIMATE",
     "motion": "HOLD",
     "attribution": "HOLD",
     "font": "HOLD",
     "source": "HOLD",
-    "visualParity": "HOLD"
+    "visualParity": "HOLD",
+    "frozen": "9_OF_11",
+    "revisedIndependentHoldout": "HOLD"
   },
   "deployment": "NOT_RUN",
   "runs": {

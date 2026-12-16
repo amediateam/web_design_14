@@ -7,3 +7,6 @@ test('invalid arguments',()=>{assert.throws(()=>candidate(NaN));assert.throws(()
 
 import {periodColumn} from '../src/research/v6/phase.mjs';
 test('21-column historical fit preserves rejected four-column hypothesis',()=>{const p=candidate(800);assert.equal(periodColumn(p,7).y,0);assert.notEqual(columnAt(p,7).y,0);for(let i=0;i<21;i++){const a=periodColumn(p,i),b=periodColumn(p,i+21);assert.equal(a.paired,b.paired);assert.equal(a.y,b.y);assert.ok(Math.abs(b.x-a.x-21*(p.card+p.gap))<1e-8);}});
+
+import {resolvedPhase} from '../src/research/v6/phase.mjs';
+test('refined observed integer transitions retain rejected 960 prediction',()=>{assert.deepEqual([767,768,991,992].map(w=>resolvedPhase(w).columns),[2,3,3,4]);assert.equal(candidate(960).columns,4);assert.equal(resolvedPhase(960).columns,3);});

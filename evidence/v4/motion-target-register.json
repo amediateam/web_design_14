@@ -1,0 +1,87 @@
+{
+  "sourceArtifact": 16966720968,
+  "classification": "historical snapshot tag groups, not unique tracks",
+  "groups": [
+    {
+      "path": "/",
+      "viewport": 1440,
+      "phase": "top",
+      "tag": "img",
+      "duration": 1800,
+      "count": 4
+    },
+    {
+      "path": "/",
+      "viewport": 1440,
+      "phase": "scroll700",
+      "tag": "img",
+      "duration": 1800,
+      "count": 4
+    },
+    {
+      "path": "/",
+      "viewport": 390,
+      "phase": "scroll700",
+      "tag": "div",
+      "duration": 600,
+      "count": 21
+    },
+    {
+      "path": "/",
+      "viewport": 390,
+      "phase": "scroll700",
+      "tag": "div",
+      "duration": 900,
+      "count": 21
+    },
+    {
+      "path": "/case-studies",
+      "viewport": 1024,
+      "phase": "scroll700",
+      "tag": "a",
+      "duration": 600,
+      "count": 1
+    },
+    {
+      "path": "/case-studies",
+      "viewport": 1024,
+      "phase": "scroll700",
+      "tag": "img",
+      "duration": 800,
+      "count": 1
+    },
+    {
+      "path": "/case-studies",
+      "viewport": 390,
+      "phase": "top",
+      "tag": "a",
+      "duration": 569.3988261835672,
+      "count": 1
+    },
+    {
+      "path": "/case-studies",
+      "viewport": 390,
+      "phase": "top",
+      "tag": "img",
+      "duration": 711.0508405462876,
+      "count": 1
+    },
+    {
+      "path": "/case-studies",
+      "viewport": 390,
+      "phase": "top",
+      "tag": "a",
+      "duration": 600,
+      "count": 1
+    }
+  ],
+  "total": 55,
+  "targetIdentity": "HOLD",
+  "cta": {
+    "transformMs": 500,
+    "colorMs": 300,
+    "scaleAt250": 1.04791,
+    "endpoint": "HOLD",
+    "easing": "HOLD"
+  }
+}

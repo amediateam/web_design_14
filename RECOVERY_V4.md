@@ -1,0 +1,4 @@
+# HASHTAGPAID V4.0
+Baseline 7538a9ddbef2382bd93bfc27b37722922503d61e. Four historical ZIPs independently checked against recorded SHA-256 and CRC. Existing V1–V3 evidence preserved. Offline raw V3 analysis: six nav geometry pairs identical at scroll 0/700, 55 animation observations grouped by tag, phase and viewport, three wall envelopes. Sticky mechanism, unique animation tracks, inner wall geometry and original font identity HOLD.
+## Integration
+Opt-in lazy route /research/integration. Numeric oracle uses three historical calibration widths, explicit interpolation/clamping hypotheses, system font, synthetic wall interior, local sticky scroll panel and local CTA transition. Existing routes and V3 component code not modified. No original source/font/media copied. Four new unit and nine browser tests authored; CI pending. Original observations and local tests must not be conflated.

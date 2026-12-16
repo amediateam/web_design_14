@@ -1,0 +1,27 @@
+{
+  "version": "4.0",
+  "overall": "PARTIAL_PENDING_CI",
+  "baseline": {
+    "commit": "7538a9ddbef2382bd93bfc27b37722922503d61e",
+    "browser": 79,
+    "unit": 4,
+    "geometry": 47,
+    "png": 47,
+    "protectedV2Png": 42
+  },
+  "newLab": {
+    "route": "/research/integration",
+    "newBrowser": 9,
+    "newUnit": 4,
+    "status": "PENDING_CI"
+  },
+  "original": {
+    "typography": "CALIBRATION_ONLY",
+    "nav": "SIX_HISTORICAL_GEOMETRY_PAIRS",
+    "photoWallInner": "HOLD",
+    "motionTargets": "TAG_GROUPS_ONLY",
+    "source": "HOLD",
+    "visualParity": "HOLD"
+  },
+  "deployment": "NOT_RUN"
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "width": 390,
+    "homeSize": 44,
+    "casesSize": 36,
+    "homeWidth": 350,
+    "casesWidth": 350,
+    "wallHeight": 383.41,
+    "navWidth": 358,
+    "navHeight": 60,
+    "navY": 16
+  },
+  {
+    "width": 1024,
+    "homeSize": 72,
+    "casesSize": 52,
+    "homeWidth": 960,
+    "casesWidth": 838,
+    "wallHeight": 538.05,
+    "navWidth": 984,
+    "navHeight": 60,
+    "navY": 30
+  },
+  {
+    "width": 1440,
+    "homeSize": 97,
+    "casesSize": 72,
+    "homeWidth": 1272,
+    "casesWidth": 838,
+    "wallHeight": 759.91,
+    "navWidth": 1012,
+    "navHeight": 68,
+    "navY": 30
+  }
+]

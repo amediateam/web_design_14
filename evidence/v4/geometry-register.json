@@ -1,0 +1,117 @@
+{
+  "sourceArtifact": 16966720968,
+  "nav": [
+    {
+      "width": 390,
+      "path": "/",
+      "scroll": [
+        0,
+        700
+      ],
+      "rect": [
+        16,
+        16,
+        358,
+        60
+      ],
+      "deltaY": 0
+    },
+    {
+      "width": 390,
+      "path": "/case-studies",
+      "scroll": [
+        0,
+        700
+      ],
+      "rect": [
+        16,
+        16,
+        358,
+        60
+      ],
+      "deltaY": 0
+    },
+    {
+      "width": 1024,
+      "path": "/",
+      "scroll": [
+        0,
+        700
+      ],
+      "rect": [
+        20,
+        30,
+        984,
+        60
+      ],
+      "deltaY": 0
+    },
+    {
+      "width": 1024,
+      "path": "/case-studies",
+      "scroll": [
+        0,
+        700
+      ],
+      "rect": [
+        20,
+        30,
+        984,
+        60
+      ],
+      "deltaY": 0
+    },
+    {
+      "width": 1440,
+      "path": "/",
+      "scroll": [
+        0,
+        700
+      ],
+      "rect": [
+        214,
+        30,
+        1012,
+        68
+      ],
+      "deltaY": 0
+    },
+    {
+      "width": 1440,
+      "path": "/case-studies",
+      "scroll": [
+        0,
+        700
+      ],
+      "rect": [
+        214,
+        30,
+        1012,
+        68
+      ],
+      "deltaY": 0
+    }
+  ],
+  "photoWall": [
+    {
+      "width": 390,
+      "height": 383.41,
+      "scrollDeltaY": -700,
+      "inner": "HOLD"
+    },
+    {
+      "width": 1024,
+      "height": 538.05,
+      "scrollDeltaY": -700,
+      "inner": "HOLD"
+    },
+    {
+      "width": 1440,
+      "height": 759.91,
+      "scrollDeltaY": -700,
+      "inner": "HOLD"
+    }
+  ],
+  "mechanism": "HOLD",
+  "localSticky": "HYPOTHESIS"
+}

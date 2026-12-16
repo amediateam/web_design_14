@@ -54,9 +54,9 @@
     "originalReaudit": false
   },
   "currentStage": {
-    "version": "3.0",
-    "register": "evidence/v3/acceptance.json",
-    "status": "V3_LOCAL_ACCEPTED_ORIGINAL_PARITY_HOLD",
-    "v2HistoricalAccepted": true
+    "version": "4.0",
+    "register": "evidence/v4/acceptance.json",
+    "status": "PARTIAL_PENDING_CI",
+    "v3HistoricalAccepted": true
   }
 }

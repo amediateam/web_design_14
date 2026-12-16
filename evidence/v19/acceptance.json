@@ -11,19 +11,50 @@
   "local": {
     "route": "/research/home-v19",
     "newBrowser": 5,
-    "newUnit": 5,
-    "status": "PENDING"
+    "newUnit": 6,
+    "status": "PENDING_REFINED_CI"
   },
   "original": {
-    "capture": "HOLD",
-    "trigger": "HOLD",
-    "target": "HOLD",
-    "continuousResize": "HOLD",
+    "capture": "SETTLEMENT_SIGNATURE_2_OF_2_OTHER_SIMPLE_MODELS_1_OF_2_EXACT_TIME_HOLD",
+    "trigger": "MATCHED_HEIGHT_OVERLAP_2_OF_2_MATCHED_WIDTH_0_OF_2_CROSS_RUN",
+    "target": "HOLD_NONUNIQUE",
+    "continuousResize": "6_TRACES_796_FRAMES_SETTLED_Z_RETENTION_532_OF_532_ROUNDTRIP_2_OF_2",
     "controller": "HOLD",
     "clock": "HOLD",
     "media": "HOLD_ORB_NO_RETEST",
     "source": "HOLD",
     "visualParity": "HOLD"
   },
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "runs": {
+    "initial": 49772050752,
+    "duplicateInitial": 49772133626,
+    "observation": 49772133755
+  },
+  "infrastructure": {
+    "run": 49772133755,
+    "attempt1": "403 packages.microsoft.com apt dependency installation; original script skipped; no original request",
+    "attempt2": "success after retry failed job only"
+  },
+  "initialCI": {
+    "run": 49772133626,
+    "artifact": 16984209026,
+    "sha256": "d06820b7cce93db2d0bc912b11206f1f12d898dd8b4e5df2ace45070b4c3f244",
+    "reportSha256": "d2f8bf88232117510787a46414c3ff6e0025d4b91a77e2b38e08c083e86377a6",
+    "browser": 171,
+    "unit": 102,
+    "png": 98,
+    "geometry": 98,
+    "protectedPng": 95,
+    "protectedGeometry": 95,
+    "extraNavigationPixelAttachments": 5,
+    "crc": "PASS",
+    "duplicate": {
+      "run": 49772050752,
+      "artifact": 16985786923,
+      "sha256": "41a59a0ee5fed3f8ab3ceb43e1a9baa30628216def02e598f84b88e72a340997",
+      "pngEqual": 98,
+      "geometryEqual": 98
+    }
+  }
 }

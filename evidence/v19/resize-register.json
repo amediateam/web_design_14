@@ -1,0 +1,114 @@
+{
+  "artifact": 16986153450,
+  "rows": [
+    {
+      "mode": "settled",
+      "from": 560,
+      "to": 780,
+      "height": 1050,
+      "n": 133,
+      "pre": 6,
+      "post": 127,
+      "z": [
+        6,
+        6
+      ],
+      "distinctPost": 49,
+      "settleFromFirstNewWidth": 707.7,
+      "maxGap": 27.7,
+      "delta": 22.9818
+    },
+    {
+      "mode": "settled",
+      "from": 780,
+      "to": 560,
+      "height": 1050,
+      "n": 133,
+      "pre": 7,
+      "post": 126,
+      "z": [
+        6,
+        6
+      ],
+      "distinctPost": 48,
+      "settleFromFirstNewWidth": 695,
+      "maxGap": 22.4,
+      "delta": 22.9818
+    },
+    {
+      "mode": "settled",
+      "from": 780,
+      "to": 560,
+      "height": 750,
+      "n": 133,
+      "pre": 6,
+      "post": 127,
+      "z": [
+        3,
+        3
+      ],
+      "distinctPost": 48,
+      "settleFromFirstNewWidth": 682,
+      "maxGap": 35.3,
+      "delta": 18
+    },
+    {
+      "mode": "settled",
+      "from": 560,
+      "to": 780,
+      "height": 750,
+      "n": 133,
+      "pre": 6,
+      "post": 127,
+      "z": [
+        3,
+        3
+      ],
+      "distinctPost": 47,
+      "settleFromFirstNewWidth": 691.1,
+      "maxGap": 26.3,
+      "delta": 18
+    },
+    {
+      "mode": "before",
+      "from": 560,
+      "to": 780,
+      "height": 900,
+      "n": 132,
+      "pre": 6,
+      "post": 126,
+      "z": [
+        3,
+        3
+      ],
+      "distinctPost": 3,
+      "settleFromFirstNewWidth": 35.8,
+      "maxGap": 37.3,
+      "delta": 56
+    },
+    {
+      "mode": "during",
+      "from": 780,
+      "to": 560,
+      "height": 900,
+      "n": 132,
+      "pre": 6,
+      "post": 126,
+      "z": [
+        3,
+        6
+      ],
+      "distinctPost": 93,
+      "settleFromFirstNewWidth": 1486.4,
+      "maxGap": 40.3,
+      "delta": 158.202
+    }
+  ],
+  "frameCount": 796,
+  "matrixCount": 3980,
+  "settledFrames": 532,
+  "settledZRetention": "4/4 traces;532/532 sampled center z",
+  "settledRoundtrip": "2/2 exact",
+  "confirmDelta": 0,
+  "classification": "observed post-settlement resize transformation continues after viewport width change; geometry transition not just instantaneous jump. rAF gaps and original controller uncertainty preserved."
+}

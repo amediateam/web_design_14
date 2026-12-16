@@ -1,0 +1,272 @@
+{
+  "run": 49772133755,
+  "attempt": 2,
+  "job": 153334604922,
+  "artifact": 16986153450,
+  "bytes": 307739,
+  "sha256": "c99ebaaa43171af8dcd5ce404a661743a80371e514d9fd6c8b16209c2e472d90",
+  "jsonSha256": "7bada348d831293a1615dfce36f2380409728099d45b299f31379cb37439d985",
+  "frozenSha256": "b69af73b0d9ebf993217a3de25b6c5c3a6fa9efe4845b3d0e4a8118479217800",
+  "frozenCommit": "f164a5c69f015b80cf7c17296803b6c20b202e4b",
+  "crc": "PASS",
+  "requests": {
+    "allowed": 643,
+    "blocked": 12,
+    "mediaExcluded": 0,
+    "stopped": null,
+    "http": [
+      200,
+      200,
+      200,
+      200
+    ]
+  },
+  "counts": {
+    "contexts": 4,
+    "steps": 32,
+    "stepFrames": 704,
+    "resizeFrames": 796,
+    "snapshots": 34,
+    "totalMatrices": 7670
+  },
+  "rows": [
+    {
+      "id": "matched-mobile",
+      "width": 560,
+      "height": 1050,
+      "depth": [
+        130.44482421875,
+        140.44482421875
+      ],
+      "ratio": [
+        0.29357930237950547,
+        0.31608531625455094
+      ],
+      "prechange": 0.3160858657177803,
+      "prechangeMatrixDelta": 0,
+      "latency": 24.9,
+      "stepFrames": 242,
+      "ancDepth": [
+        [
+          224.953125,
+          234.953125
+        ],
+        [
+          224.953125,
+          234.953125
+        ],
+        [
+          369.671875,
+          379.671875
+        ],
+        [
+          7700,
+          7710
+        ]
+      ],
+      "ancRatio": [
+        [
+          0.4185782817269952,
+          0.4371856374473034
+        ],
+        [
+          0.4185782817269952,
+          0.4371856374473034
+        ],
+        [
+          0.18917362971254947,
+          0.19429096869627793
+        ],
+        [
+          0.10927451155756832,
+          0.10927451155756832
+        ]
+      ]
+    },
+    {
+      "id": "matched-tablet",
+      "width": 780,
+      "height": 750,
+      "depth": [
+        70.10107421875,
+        80.10107421875
+      ],
+      "ratio": [
+        0.21858956010158528,
+        0.2497716158029684
+      ],
+      "prechange": 0.2497720441534916,
+      "prechangeMatrixDelta": 0,
+      "latency": 30.5,
+      "stepFrames": 110,
+      "ancDepth": [
+        [
+          159.84375,
+          169.84375
+        ],
+        [
+          159.84375,
+          169.84375
+        ],
+        [
+          268.203125,
+          278.203125
+        ],
+        [
+          7436,
+          7446
+        ]
+      ],
+      "ancRatio": [
+        [
+          0.3559498956158664,
+          0.3782185107863605
+        ],
+        [
+          0.3559498956158664,
+          0.3782185107863605
+        ],
+        [
+          0.21261968760451375,
+          0.22054724950762408
+        ],
+        [
+          0.08567924902138233,
+          0.08567924902138233
+        ]
+      ]
+    },
+    {
+      "id": "before",
+      "width": 780,
+      "height": 900,
+      "depth": [
+        100.10107421875,
+        110.10107421875
+      ],
+      "ratio": [
+        0.31213572720573457,
+        0.3433177829071177
+      ],
+      "prechange": 0.3433181578465057,
+      "prechangeMatrixDelta": 0,
+      "latency": 21.1,
+      "stepFrames": 176,
+      "ancDepth": [
+        [
+          189.84375,
+          199.84375
+        ],
+        [
+          189.84375,
+          199.84375
+        ],
+        [
+          298.203125,
+          308.203125
+        ],
+        [
+          7466,
+          7476
+        ]
+      ],
+      "ancRatio": [
+        [
+          0.42275574112734865,
+          0.4450243562978427
+        ],
+        [
+          0.42275574112734865,
+          0.4450243562978427
+        ],
+        [
+          0.23640237331384475,
+          0.24432993521695506
+        ],
+        [
+          0.1028150988256588,
+          0.1028150988256588
+        ]
+      ]
+    },
+    {
+      "id": "during",
+      "width": 780,
+      "height": 900,
+      "depth": [
+        100.10107421875,
+        110.10107421875
+      ],
+      "ratio": [
+        0.31213572720573457,
+        0.3433177829071177
+      ],
+      "prechange": 0.3433181578465057,
+      "prechangeMatrixDelta": 0,
+      "latency": 21.8,
+      "stepFrames": 176,
+      "ancDepth": [
+        [
+          189.84375,
+          199.84375
+        ],
+        [
+          189.84375,
+          199.84375
+        ],
+        [
+          298.203125,
+          308.203125
+        ],
+        [
+          7466,
+          7476
+        ]
+      ],
+      "ancRatio": [
+        [
+          0.42275574112734865,
+          0.4450243562978427
+        ],
+        [
+          0.42275574112734865,
+          0.4450243562978427
+        ],
+        [
+          0.23640237331384475,
+          0.24432993521695506
+        ],
+        [
+          0.1028150988256588,
+          0.1028150988256588
+        ]
+      ]
+    }
+  ],
+  "matchedScores": {
+    "sameHeight": "2/2",
+    "sameWidth": "0/2",
+    "fixed104": "0/2 matched;2/4 all",
+    "viewportLinear": "0/2 matched;2/4 all",
+    "commonAt750": [
+      70.10107421875,
+      80.10107421875
+    ],
+    "commonAt1050": [
+      130.44482421875,
+      140.44482421875
+    ],
+    "classification": "matched-height overlap supported, width-only invariant depth rejected; archived controls are cross-run, not same session"
+  },
+  "diagnostic": {
+    "candidate": "D=.2*viewportHeight-76",
+    "predictions": {
+      "750": 74,
+      "900": 104,
+      "1050": 134
+    },
+    "classification": "post-holdout descriptive candidate; fits four matched cells and two 900px capture trials; V18 1250x900 95.613–99.613 contradicts universality. Not a frozen accepted model.",
+    "target": "parent depth also overlaps at equal height; observer target remains nonunique. Fourth ancestor clipped ratio constant within each context."
+  },
+  "limitations": "AABB projections and sampled frames, not original observer callback. No causal exact threshold or target."
+}

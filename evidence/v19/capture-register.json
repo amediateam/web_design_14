@@ -1,0 +1,66 @@
+{
+  "artifact": 16986153450,
+  "observed": [
+    3,
+    6
+  ],
+  "predictions": {
+    "initialization": [
+      6,
+      3
+    ],
+    "revealStart": [
+      3,
+      3
+    ],
+    "settlement": [
+      3,
+      6
+    ]
+  },
+  "score": {
+    "initialization": "1/2",
+    "revealStart": "1/2",
+    "settlement": "2/2"
+  },
+  "before": {
+    "initialWidth": 560,
+    "activeWidth": 780,
+    "settledWidth": 780,
+    "z": 3,
+    "offscreenMaxIntersection": 0,
+    "resizeActionRelativeRevealMs": -5352.3,
+    "confirmDelta": 0
+  },
+  "during": {
+    "initialWidth": 780,
+    "activeWidth": 780,
+    "settledWidth": 560,
+    "z": 6,
+    "resizeActionRelativeRevealMs": 511.2,
+    "firstNewWidthRelativeResizeMs": 23.9,
+    "preResizeDistinctSets": 6,
+    "preResizeLastDeltas": [
+      5.8047,
+      5.632,
+      5.1388
+    ],
+    "zChangeBracketRelativeResizeMs": [
+      793.8,
+      810.9
+    ],
+    "zChangeBracketRelativeRevealMs": [
+      1305,
+      1322.1
+    ],
+    "confirmDelta": 0,
+    "finalScales": [
+      0.97,
+      0.97,
+      1.05,
+      0.97,
+      0.97
+    ]
+  },
+  "classification": "FROZEN_SETTLEMENT_ENDPOINT_SIGNATURE_PASS_2_OF_2; simple initialization/start alternatives rejected 1/2 each. Capture during late reveal after resize also compatible; precise internal capture timestamp and event controller HOLD."
+}

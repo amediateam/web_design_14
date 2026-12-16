@@ -4,3 +4,5 @@ test('V19 pre-reveal resize discriminates initialization',()=>{for(const p of ['
 test('V19 running resize discriminates settlement',()=>{for(const p of ['initialization','revealStart','settlement']){let s=reduce(initial(780,p),{type:'play'});s=reduce(s,{type:'resize',width:560});s=reduce(s,{type:'finish',generation:0});assert.equal(engaged(s),p==='settlement')}});
 test('V19 reset and stale callback preserve policy',()=>{let s=reduce(initial(780,'initialization'),{type:'play'});s=reduce(s,{type:'resize',width:560});s=reduce(s,{type:'reset'});assert.equal(s.initialWidth,560);assert.equal(s.policy,'initialization');s=reduce(s,{type:'play'});assert.equal(reduce(s,{type:'finish',generation:0}).phase,'running');assert.equal(engaged(reduce(s,{type:'finish',generation:1})),true)});
 test('V19 policy locked after start and interval overlap',()=>{let s=reduce(initial(),{type:'play'});assert.equal(reduce(s,{type:'policy',policy:'settlement'}),s);assert.equal(overlap([1,2],[2,3]),false);assert.equal(overlap([1,3],[2,4]),true)});
+
+test('V19 settlement is default; not a claim of exact original capture',()=>{assert.equal(initial().policy,'settlement')});

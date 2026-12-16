@@ -1,0 +1,2 @@
+import {Link} from 'react-router-dom';
+export function RollButton(){return <section className="lab-section" aria-labelledby="roll-title"><h2 id="roll-title">Roll button experiment</h2><p>Local link with a decorative, reduced-motion-aware label transition.</p><Link className="lab-roll" to="/join/brands" aria-label="Explore local demo"><span aria-hidden="true"><span>Explore local demo</span><span>Explore local demo</span></span></Link></section>;}

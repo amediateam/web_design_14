@@ -1,0 +1,3 @@
+import {useState} from 'react';
+const tiles=['Studio','Field','Workshop','Garden','Travel','Desk'];
+export function PhotoWall(){const [selected,setSelected]=useState<number|null>(null);return <section className="lab-section" aria-labelledby="wall-title"><h2 id="wall-title">Photo wall experiment</h2><p>Six synthetic compositions, no photography imported.</p><div className="lab-wall">{tiles.map((name,i)=><button key={name} type="button" className={'lab-photo lab-tone-'+i} aria-pressed={selected===i} onClick={()=>setSelected(v=>v===i?null:i)}><span className="lab-shape" aria-hidden="true"/><span>{name}</span></button>)}</div><p role="status">{selected===null?'No composition selected':tiles[selected]+' selected'}</p></section>;}

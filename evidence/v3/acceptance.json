@@ -1,0 +1,25 @@
+{
+  "version": "3.0",
+  "overall": "PARTIAL_PENDING_CI",
+  "baseline": {
+    "commit": "4f15380ad851fb4170bf55da230ccc9f81c37b43",
+    "browser": 67,
+    "unit": 4,
+    "geometry": 42,
+    "png": 42
+  },
+  "newLab": {
+    "route": "/research/components",
+    "components": 4,
+    "authoredBrowserTests": 12,
+    "status": "PENDING_CI"
+  },
+  "original": {
+    "source": "HOLD",
+    "motion": "HOLD",
+    "typography": "HOLD",
+    "geometry": "HOLD",
+    "componentBehavior": "HOLD"
+  },
+  "deployment": "NOT_RUN"
+}

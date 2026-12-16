@@ -1,0 +1,68 @@
+{
+  "baseline": "4f15380ad851fb4170bf55da230ccc9f81c37b43",
+  "sources": [
+    {
+      "artifact": 16960604695,
+      "sha256": "e020e3e1f3281701d409e9ea363825bb9db1659e1c65f43b0dccdeee26b00330"
+    },
+    {
+      "artifact": 16962357876,
+      "sha256": "0cf400c159f296533ddafb528594b1725c960f9f804b62fea06ec60d132b688e"
+    }
+  ],
+  "components": [
+    {
+      "name": "PhotoWall",
+      "original": "HTTP_200_FILENAME_ONLY",
+      "local": "selection grid",
+      "originalBehavior": "HOLD",
+      "localAcceptance": "PENDING_CI"
+    },
+    {
+      "name": "CaseCardFan",
+      "original": "HTTP_200_FILENAME_ONLY",
+      "local": "manual keyboard-accessible case selector",
+      "originalBehavior": "HOLD",
+      "localAcceptance": "PENDING_CI"
+    },
+    {
+      "name": "LogoSwap",
+      "original": "REFERENCED_ONLY",
+      "local": "manual synthetic wordmark cycling",
+      "originalBehavior": "HOLD",
+      "localAcceptance": "PENDING_CI"
+    },
+    {
+      "name": "RollButton",
+      "original": "REFERENCED_ONLY",
+      "local": "CSS hover/focus link transition",
+      "originalBehavior": "HOLD",
+      "localAcceptance": "PENDING_CI"
+    }
+  ],
+  "publicSurfaceObservations": [
+    {
+      "url": "https://hashtagpaid.com/",
+      "observed": "media groups, brand strip, navigation, CTA, feature sections",
+      "method": "public text reader"
+    },
+    {
+      "url": "https://hashtagpaid.com/case-studies",
+      "observed": "featured cases, category controls and load more",
+      "method": "public text reader"
+    }
+  ],
+  "tokens": {
+    "originalBreakpoints": [
+      810,
+      1200
+    ],
+    "lab": "independent scoped CSS",
+    "originalTypography": "HOLD",
+    "originalMotion": "HOLD"
+  },
+  "additionalRoutes": {
+    "linkedOnly": 26,
+    "notAddedToLocalRouter": true
+  }
+}

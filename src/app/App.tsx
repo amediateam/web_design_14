@@ -7,9 +7,11 @@ const Creators = lazy(() => import('../pages/Creators'));
 const Listing = lazy(() => import('../pages/Listing'));
 const Info = lazy(() => import('../pages/Info'));
 const Join = lazy(() => import('../pages/Join'));
+const ComponentLab = lazy(() => import('../pages/ComponentLab'));
 const NotFound = lazy(() => import('../pages/NotFound'));
 export default function App() {
  return <Layout><Suspense fallback={<p role="status" className="container">Loading page…</p>}><Routes>
  {routes.map(r => <Route key={r.path} path={r.path} element={r.kind==='home'?<Home/>:r.kind==='creators'?<Creators/>:r.kind==='resources'||r.kind==='cases'?<Listing key={r.kind} kind={r.kind}/>:r.kind==='join'||r.kind==='demo'?<Join demo={r.kind==='demo'}/>:<Info title={r.label} kind={r.kind} path={r.path}/>}/>)}
+ <Route path="/research/components" element={<ComponentLab/>}/>
  <Route path="*" element={<NotFound/>}/></Routes></Suspense></Layout>;
 }

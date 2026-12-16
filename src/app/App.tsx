@@ -15,6 +15,7 @@ const TemporalHome = lazy(() => import('../pages/TemporalHome'));
 const FanLab = lazy(() => import('../pages/FanLab'));
 const FanTransition = lazy(() => import('../pages/FanTransition'));
 const FanGeometry = lazy(() => import('../pages/FanGeometry'));
+const ConstraintLab = lazy(() => import('../pages/ConstraintLab'));
 const NotFound = lazy(() => import('../pages/NotFound'));
 export default function App() {
  return <Layout><Suspense fallback={<p role="status" className="container">Loading page…</p>}><Routes>
@@ -27,5 +28,6 @@ export default function App() {
  <Route path="/research/fan-v8" element={<FanLab/>}/>
  <Route path="/research/fan-v9" element={<FanTransition/>}/>
  <Route path="/research/fan-v10" element={<FanGeometry/>}/>
+ <Route path="/research/fan-v11" element={<ConstraintLab/>}/>
  <Route path="*" element={<NotFound/>}/></Routes></Suspense></Layout>;
 }

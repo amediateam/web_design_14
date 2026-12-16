@@ -1,0 +1,69 @@
+{
+  "baseline": "6a33a56ecdcfd554f585eba9c31ea60800dd7298",
+  "widths": [
+    550,
+    750,
+    875,
+    1050,
+    1320,
+    1550
+  ],
+  "conditionalPitch": [
+    {
+      "width": 550,
+      "ratio": 0.55
+    },
+    {
+      "width": 750,
+      "ratio": 0.66
+    },
+    {
+      "width": 875,
+      "ratio": 0.66
+    },
+    {
+      "width": 1050,
+      "ratio": 0.74
+    },
+    {
+      "width": 1320,
+      "ratio": 0.74
+    },
+    {
+      "width": 1550,
+      "ratio": 0.74
+    }
+  ],
+  "criteria": {
+    "pitchCssPx": 0.05,
+    "springResidual": 0.05
+  },
+  "tierThresholds": [
+    600,
+    1024
+  ],
+  "thresholdStatus": "HYPOTHESIS",
+  "spring": {
+    "calibration": "V10 980 reveal, first post-scroll sample relative clock, 13 samples each outer/inner, bounded overdamped least squares",
+    "outer": {
+      "delay": 209.275,
+      "omega": 29.865095,
+      "zeta": 2.939472,
+      "mae": 0.00371334
+    },
+    "inner": {
+      "delay": 97.69745,
+      "omega": 11.463964,
+      "zeta": 1.312621,
+      "mae": 0.00443568
+    },
+    "holdoutWidth": 875,
+    "clock": "first post-scroll snapshot, not shadow clock",
+    "classification": "fitted candidate"
+  },
+  "quantization": {
+    "candidateStep": 16.666666666666668,
+    "classification": "UNVERIFIED"
+  },
+  "rule": "Do not rewrite after observation; conditional pitch uses measured card width, not full width prediction."
+}

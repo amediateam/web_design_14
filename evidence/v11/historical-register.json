@@ -1,0 +1,47 @@
+{
+  "archives": [
+    16973808482,
+    16974253345,
+    16973464628
+  ],
+  "shaCrc": "PASS",
+  "baselineReport": {
+    "expected": 125,
+    "unexpected": 0,
+    "skipped": 0,
+    "flaky": 0
+  },
+  "protectedV9": 68,
+  "byteIdentical": 68,
+  "pitch": {
+    "v9": {
+      "profiles": 6,
+      "maxResidual": 0.0216209351
+    },
+    "v10": {
+      "profiles": 6,
+      "maxResidual": 0.0141938147
+    },
+    "candidateRatios": [
+      0.55,
+      0.66,
+      0.74
+    ],
+    "classification": "retrospective conditional fit, no independent test yet"
+  },
+  "aspectRatioV10": {
+    "min": 1.35701507646,
+    "max": 1.39192327504,
+    "constant": "NOT_ESTABLISHED"
+  },
+  "negative": {
+    "v8": "fixed and proportional rejected",
+    "v9": "1/6",
+    "v10": "0/6",
+    "neutral500": "HOLD",
+    "orb": 4,
+    "v7Dwell": 4029.8,
+    "v8Dwell": 5017.4,
+    "media": "HOLD"
+  }
+}

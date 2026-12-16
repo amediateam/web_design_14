@@ -1,0 +1,29 @@
+{
+  "version": "11.0",
+  "baseline": {
+    "commit": "6a33a56ecdcfd554f585eba9c31ea60800dd7298",
+    "browser": 125,
+    "unit": 54,
+    "geometry": 71,
+    "png": 71
+  },
+  "overall": "PARTIAL_PENDING_CI_HOLDOUT",
+  "local": {
+    "route": "/research/fan-v11",
+    "newBrowser": 4,
+    "newUnit": 5,
+    "status": "PENDING"
+  },
+  "original": {
+    "layout": "HOLD",
+    "pitch": "HOLD_PENDING",
+    "spring": "HOLD",
+    "quantization": "HOLD",
+    "timing": "HOLD",
+    "media": "HOLD_ORB_NO_RETEST",
+    "attribution": "HOLD",
+    "source": "HOLD",
+    "visualParity": "HOLD"
+  },
+  "deployment": "NOT_RUN"
+}

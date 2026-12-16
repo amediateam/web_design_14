@@ -1,0 +1,394 @@
+{
+  "artifact": 16967892960,
+  "run": 49730240201,
+  "archiveSha256": "2ab3083d3bdb33f348e6460b3a8b58514fb1abd50e3760cbd8261c512a92418a",
+  "jsonSha256": "eec34751f77620b733476b03f8f88edae76134c2bf83209f1e89282b4c147467",
+  "frozenSha256FromRunner": "d9461b6fdf96de7bae3da47af2c180a5e759f48298b1761430274cd817b1f0d4",
+  "frozenCommit": "3d16b638ea2bbe9ab88f73c82eedeb09a001c42a",
+  "crc": "PASS",
+  "pages": 2,
+  "samples": 16,
+  "http": [
+    200,
+    200
+  ],
+  "requests": {
+    "allowed": 250,
+    "blocked": 31,
+    "stopped": null
+  },
+  "rows": [
+    {
+      "width": 375,
+      "predicted": {
+        "width": 375,
+        "home": 44,
+        "cases": 36,
+        "columns": 2,
+        "gap": 16,
+        "card": 179.5,
+        "video": 159.8671875,
+        "image": 335.734375,
+        "wall": 368.734375,
+        "navWidth": 343,
+        "navHeight": 60,
+        "navY": 16
+      },
+      "observed": {
+        "width": 375,
+        "card": 179.5,
+        "gap": 16,
+        "video": 159.86,
+        "image": 335.73,
+        "wall": 368.72,
+        "columns": 2,
+        "mediaCount": 93,
+        "sampled": 80
+      },
+      "errors": {
+        "card": 0,
+        "gap": 0,
+        "video": 0.007187499999986358,
+        "image": 0.00437499999998181,
+        "wall": 0.014374999999972715
+      },
+      "geometryPass": true,
+      "homeTypographyPass": true,
+      "casesTypographyPass": true,
+      "navBothPass": true,
+      "observedHeading": {
+        "home": 44,
+        "cases": 36
+      },
+      "namedExactAndPartialMatches": 0
+    },
+    {
+      "width": 600,
+      "predicted": {
+        "width": 600,
+        "home": 44,
+        "cases": 36,
+        "columns": 2,
+        "gap": 16,
+        "card": 292,
+        "video": 260.0625,
+        "image": 536.125,
+        "wall": 588.925,
+        "navWidth": 568,
+        "navHeight": 60,
+        "navY": 16
+      },
+      "observed": {
+        "width": 600,
+        "card": 292,
+        "gap": 16,
+        "video": 260.06,
+        "image": 536.13,
+        "wall": 588.92,
+        "columns": 2,
+        "mediaCount": 93,
+        "sampled": 80
+      },
+      "errors": {
+        "card": 0,
+        "gap": 0,
+        "video": 0.0024999999999977263,
+        "image": 0.0049999999999954525,
+        "wall": 0.0049999999999954525
+      },
+      "geometryPass": true,
+      "homeTypographyPass": true,
+      "casesTypographyPass": true,
+      "navBothPass": true,
+      "observedHeading": {
+        "home": 44,
+        "cases": 36
+      },
+      "namedExactAndPartialMatches": 0
+    },
+    {
+      "width": 809,
+      "predicted": {
+        "width": 809,
+        "home": 44,
+        "cases": 36,
+        "columns": 2,
+        "gap": 16,
+        "card": 396.5,
+        "video": 353.1328125,
+        "image": 722.265625,
+        "wall": 793.457625,
+        "navWidth": 777,
+        "navHeight": 60,
+        "navY": 16
+      },
+      "observed": {
+        "width": 809,
+        "card": 253.66,
+        "gap": 24,
+        "video": 225.92,
+        "image": 475.84,
+        "wall": 547.03,
+        "columns": 3,
+        "mediaCount": 93,
+        "sampled": 80
+      },
+      "errors": {
+        "card": 142.84,
+        "gap": 8,
+        "video": 127.21281250000001,
+        "image": 246.42562500000003,
+        "wall": 246.42762500000003
+      },
+      "geometryPass": false,
+      "homeTypographyPass": true,
+      "casesTypographyPass": true,
+      "navBothPass": true,
+      "observedHeading": {
+        "home": 44,
+        "cases": 36
+      },
+      "namedExactAndPartialMatches": 0
+    },
+    {
+      "width": 900,
+      "predicted": {
+        "width": 900,
+        "home": 72,
+        "cases": 52,
+        "columns": 3,
+        "gap": 24,
+        "card": 284,
+        "video": 252.9375,
+        "image": 529.875,
+        "wall": 609.075,
+        "navWidth": 860,
+        "navHeight": 60,
+        "navY": 30
+      },
+      "observed": {
+        "width": 900,
+        "card": 284,
+        "gap": 24,
+        "video": 252.94,
+        "image": 529.88,
+        "wall": 609.06,
+        "columns": 3,
+        "mediaCount": 93,
+        "sampled": 80
+      },
+      "errors": {
+        "card": 0,
+        "gap": 0,
+        "video": 0.0024999999999977263,
+        "image": 0.0049999999999954525,
+        "wall": 0.015000000000100044
+      },
+      "geometryPass": true,
+      "homeTypographyPass": true,
+      "casesTypographyPass": true,
+      "navBothPass": true,
+      "observedHeading": {
+        "home": 72,
+        "cases": 52
+      },
+      "namedExactAndPartialMatches": 0
+    },
+    {
+      "width": 1000,
+      "predicted": {
+        "width": 1000,
+        "home": 72,
+        "cases": 52,
+        "columns": 4,
+        "gap": 24,
+        "card": 232,
+        "video": 206.625,
+        "image": 437.25,
+        "wall": 525.25,
+        "navWidth": 960,
+        "navHeight": 60,
+        "navY": 30
+      },
+      "observed": {
+        "width": 1000,
+        "card": 232,
+        "gap": 24,
+        "video": 206.63,
+        "image": 437.25,
+        "wall": 525.25,
+        "columns": 4,
+        "mediaCount": 93,
+        "sampled": 80
+      },
+      "errors": {
+        "card": 0,
+        "gap": 0,
+        "video": 0.0049999999999954525,
+        "image": 0,
+        "wall": 0
+      },
+      "geometryPass": true,
+      "homeTypographyPass": true,
+      "casesTypographyPass": true,
+      "navBothPass": true,
+      "observedHeading": {
+        "home": 72,
+        "cases": 52
+      },
+      "namedExactAndPartialMatches": 0
+    },
+    {
+      "width": 1199,
+      "predicted": {
+        "width": 1199,
+        "home": 72,
+        "cases": 52,
+        "columns": 4,
+        "gap": 24,
+        "card": 281.75,
+        "video": 250.93359375,
+        "image": 525.8671875,
+        "wall": 631.3791875,
+        "navWidth": 1159,
+        "navHeight": 60,
+        "navY": 30
+      },
+      "observed": {
+        "width": 1199,
+        "card": 281.75,
+        "gap": 24,
+        "video": 250.92,
+        "image": 525.86,
+        "wall": 631.34,
+        "columns": 4,
+        "mediaCount": 93,
+        "sampled": 80
+      },
+      "errors": {
+        "card": 0,
+        "gap": 0,
+        "video": 0.013593750000012506,
+        "image": 0.007187499999986358,
+        "wall": 0.03918749999991178
+      },
+      "geometryPass": true,
+      "homeTypographyPass": true,
+      "casesTypographyPass": true,
+      "navBothPass": true,
+      "observedHeading": {
+        "home": 72,
+        "cases": 52
+      },
+      "namedExactAndPartialMatches": 0
+    },
+    {
+      "width": 1280,
+      "predicted": {
+        "width": 1280,
+        "home": 97,
+        "cases": 72,
+        "columns": 4,
+        "gap": 24,
+        "card": 302,
+        "video": 268.96875,
+        "image": 561.9375,
+        "wall": 674.5775,
+        "navWidth": 1012,
+        "navHeight": 68,
+        "navY": 30
+      },
+      "observed": {
+        "width": 1280,
+        "card": 302,
+        "gap": 24,
+        "video": 268.97,
+        "image": 561.94,
+        "wall": 674.56,
+        "columns": 4,
+        "mediaCount": 93,
+        "sampled": 80
+      },
+      "errors": {
+        "card": 0,
+        "gap": 0,
+        "video": 0.0012500000000272848,
+        "image": 0.0025000000000545697,
+        "wall": 0.017500000000040927
+      },
+      "geometryPass": true,
+      "homeTypographyPass": true,
+      "casesTypographyPass": true,
+      "navBothPass": true,
+      "observedHeading": {
+        "home": 97,
+        "cases": 72
+      },
+      "namedExactAndPartialMatches": 0
+    },
+    {
+      "width": 1600,
+      "predicted": {
+        "width": 1600,
+        "home": 97,
+        "cases": 72,
+        "columns": 4,
+        "gap": 24,
+        "card": 382,
+        "video": 340.21875,
+        "image": 704.4375,
+        "wall": 845.2375,
+        "navWidth": 1012,
+        "navHeight": 68,
+        "navY": 30
+      },
+      "observed": {
+        "width": 1600,
+        "card": 382,
+        "gap": 24,
+        "video": 340.22,
+        "image": 704.44,
+        "wall": 845.23,
+        "columns": 4,
+        "mediaCount": 93,
+        "sampled": 80
+      },
+      "errors": {
+        "card": 0,
+        "gap": 0,
+        "video": 0.0012500000000272848,
+        "image": 0.0025000000000545697,
+        "wall": 0.007499999999936335
+      },
+      "geometryPass": true,
+      "homeTypographyPass": true,
+      "casesTypographyPass": true,
+      "navBothPass": true,
+      "observedHeading": {
+        "home": 97,
+        "cases": 72
+      },
+      "namedExactAndPartialMatches": 0
+    }
+  ],
+  "score": {
+    "typography": 16,
+    "typographyTotal": 16,
+    "navigation": 16,
+    "navigationTotal": 16,
+    "wallProfiles": 7,
+    "wallProfilesTotal": 8,
+    "mediaRecords": 640,
+    "mediaWidthHeightCompatible": 560,
+    "mediaWidthHeightTotal": 640,
+    "formulaUsingObservedCardAndGap": 8,
+    "formulaUsingObservedCardAndGapTotal": 8
+  },
+  "named": {
+    "CaseCardFan": "HOLD_NO_EXACT_OR_PARTIAL_MATCH",
+    "LogoSwap": "HOLD_NO_EXACT_OR_PARTIAL_MATCH",
+    "RollButton": "HOLD_NO_EXACT_OR_PARTIAL_MATCH"
+  },
+  "limits": "80 of 93 nonzero visible-style media elements sampled per home width, cap reached; not viewport-visible count. Frozen candidate failed at 809; no fitting this evidence as independent holdout.",
+  "disposition": "REJECT_FULL_FROZEN_GEOMETRY; ACCEPT_SAMPLED_TYPOGRAPHY_AND_NAV_NUMERIC_PREDICTIONS"
+}

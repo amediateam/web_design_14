@@ -11,12 +11,12 @@
   },
   "local": {
     "route": "/research/responsive",
-    "newBrowser": 6,
-    "newUnit": 8,
-    "status": "PENDING_CI"
+    "newBrowser": 8,
+    "newUnit": 10,
+    "status": "PENDING_REFINED_CI"
   },
   "original": {
-    "holdout": "NOT_RUN",
+    "holdout": "PARTIAL_7_OF_8_WALL_16_OF_16_TYPOGRAPHY_NAV",
     "photoWallMotion": "HOLD",
     "namedComponentAttribution": "HOLD",
     "fontIdentity": "HOLD",
@@ -28,5 +28,13 @@
     "initial": 49730198372,
     "localWithObservation": 49730240111,
     "holdout": 49730240201
+  },
+  "initialCI": {
+    "run": 49730198372,
+    "artifact": 16968325512,
+    "sha256": "d23a2a88a08893ed02d8550873594e4a4590f4a93c248ee5a62ee6e6785278e8",
+    "browserPassed": 95,
+    "protectedV4PngIdentical": 52,
+    "newPng": 3
   }
 }

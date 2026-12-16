@@ -15,3 +15,6 @@ Both initial runs failed exactly one new browser test waiting for exact accessib
 
 ## Refined conditional endpoint integration
 Add endpointFit for measured 900/1280 only and calibratedSample for spread/engage/leave. The original frozen sample() is retained; unknown widths and reveal use labelled local hypothesis. Timeline duration remains a simulation, not observed exact clock. Additional unit and browser tests, total planned 120 browser/48 unit. Full CI required.
+
+## Intermediate retest
+49744528305 SUCCESS on accessible-name correction. Artifact 16972574953 SHA/CRC independently verified; 119 expected browser, 0 failed/skipped/flaky, all 65 protected V8 PNG byte-identical. 47 unit tests from unchanged unit suite. Latest refined CI 49744657474 on 90a581a2df649021b3b249344ee69d86d803f5f6 unit and build steps passed, browser pending at check. Final acceptance requires its own artifact and visual review.

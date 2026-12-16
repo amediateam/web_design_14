@@ -27,7 +27,9 @@
   "runs": {
     "initial": 49744005295,
     "local": 49744066601,
-    "observation": 49744066779
+    "observation": 49744066779,
+    "accessibleNameRetest": 49744528305,
+    "refinedFinal": 49744657474
   },
   "failedCI": [
     {
@@ -44,5 +46,19 @@
       "browserFailed": 1,
       "unitPassed": 47
     }
-  ]
+  ],
+  "intermediate": {
+    "run": 49744528305,
+    "artifact": 16972574953,
+    "sha256": "5e1420f03692e160acd13be40ed5920e067a2fb89ebf08d31a74a8036b35a797",
+    "browserPassed": 119,
+    "unitPassed": 47,
+    "protectedV8PngByteIdentical": 65,
+    "crc": "PASS"
+  },
+  "finalPending": {
+    "run": 49744657474,
+    "commit": "90a581a2df649021b3b249344ee69d86d803f5f6",
+    "status": "IN_PROGRESS_AT_CHECK"
+  }
 }

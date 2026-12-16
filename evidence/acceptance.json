@@ -56,7 +56,7 @@
   "currentStage": {
     "version": "9.0",
     "register": "evidence/v9/acceptance.json",
-    "status": "PARTIAL_PENDING_CI",
+    "status": "PARTIAL_FINAL_CALIBRATION_CI_PENDING",
     "v8HistoricalAccepted": true
   }
 }

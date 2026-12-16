@@ -1,0 +1,142 @@
+{
+  "sourceArtifact": 16966328656,
+  "records": 213,
+  "routeScopedTargets": 28,
+  "uniqueDurations": 11,
+  "insidePhotoWall": 0,
+  "states": {
+    "running": 213
+  },
+  "widthCounts": {
+    "390": 36,
+    "810": 135,
+    "1200": 18,
+    "1440": 24
+  },
+  "delays": [
+    {
+      "ms": 0,
+      "count": 91
+    },
+    {
+      "ms": 60,
+      "count": 2
+    },
+    {
+      "ms": 70,
+      "count": 6
+    },
+    {
+      "ms": 140,
+      "count": 6
+    },
+    {
+      "ms": 210,
+      "count": 6
+    },
+    {
+      "ms": 250,
+      "count": 9
+    },
+    {
+      "ms": 280,
+      "count": 6
+    },
+    {
+      "ms": 320,
+      "count": 9
+    },
+    {
+      "ms": 350,
+      "count": 9
+    },
+    {
+      "ms": 390,
+      "count": 9
+    },
+    {
+      "ms": 420,
+      "count": 9
+    },
+    {
+      "ms": 460,
+      "count": 12
+    },
+    {
+      "ms": 530,
+      "count": 12
+    },
+    {
+      "ms": 600,
+      "count": 12
+    },
+    {
+      "ms": 670,
+      "count": 15
+    }
+  ],
+  "durationGroups": [
+    {
+      "ms": 500,
+      "count": 4
+    },
+    {
+      "ms": 600,
+      "count": 56
+    },
+    {
+      "ms": 900,
+      "count": 78
+    },
+    {
+      "ms": 1262.5001902704118,
+      "count": 10
+    },
+    {
+      "ms": 1284.2230122794697,
+      "count": 12
+    },
+    {
+      "ms": 1299.480088467591,
+      "count": 12
+    },
+    {
+      "ms": 1411.8982806598067,
+      "count": 6
+    },
+    {
+      "ms": 1508.592350367306,
+      "count": 6
+    },
+    {
+      "ms": 1512.653527380599,
+      "count": 5
+    },
+    {
+      "ms": 1600,
+      "count": 12
+    },
+    {
+      "ms": 1800,
+      "count": 12
+    }
+  ],
+  "notes": [
+    "Delays rounded for grouping; recurring 70ms spacing is observed, not a unique scheduling rule.",
+    "DOM paths are contextual; no proven target attribution for CaseCardFan, LogoSwap, RollButton.",
+    "Zero WAAPI records inside sampled PhotoWall does not rule out CSS/JS/media motion."
+  ],
+  "cta": {
+    "source": "V4 observed CSS and nominal times",
+    "duration": 500,
+    "easing": [
+      0.18,
+      1.9,
+      0.4,
+      1
+    ],
+    "endpoint": 1.04,
+    "model": "src/research/v5/engine.mjs",
+    "timingValidation": "HOLD_NOMINAL_CLOCK_ONLY"
+  }
+}

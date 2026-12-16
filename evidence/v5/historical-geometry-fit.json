@@ -1,0 +1,51 @@
+{
+  "sourceArtifact": 16966328656,
+  "classification": "CALIBRATION_ONLY",
+  "candidate": {
+    "videoRatio": 0.890625,
+    "image": "2*video+gap",
+    "outer": "image+0.088*viewport",
+    "card": "(width-(columns-1)*gap)/columns"
+  },
+  "rows": [
+    {
+      "width": 390,
+      "card": 187,
+      "video": 166.546875,
+      "image": 349.09375,
+      "outer": 383.41375,
+      "outerError": 0.00375,
+      "maxMediaHeightError": 0.00375
+    },
+    {
+      "width": 810,
+      "card": 254,
+      "video": 226.21875,
+      "image": 476.4375,
+      "outer": 547.7175,
+      "outerError": 0.0175,
+      "maxMediaHeightError": 0.0025
+    },
+    {
+      "width": 1200,
+      "card": 282,
+      "video": 251.15625,
+      "image": 526.3125,
+      "outer": 631.9125,
+      "outerError": 0.0025,
+      "maxMediaHeightError": 0.00375
+    },
+    {
+      "width": 1440,
+      "card": 342,
+      "video": 304.59375,
+      "image": 633.1875,
+      "outer": 759.9075,
+      "outerError": 0.0025,
+      "maxMediaHeightError": 0.00375
+    }
+  ],
+  "maxOuterError": 0.0175,
+  "maxMediaHeightError": 0.00375,
+  "threshold1000": "UNVERIFIED"
+}

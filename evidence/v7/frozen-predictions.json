@@ -1,0 +1,137 @@
+{
+  "candidate": "V6_REFINED_768_992",
+  "baseline": "9497de34bdbe32a981e3e1212c294ad7884eefd9",
+  "widths": [
+    360,
+    700,
+    790,
+    850,
+    970,
+    990,
+    994,
+    1025,
+    1441
+  ],
+  "predictions": [
+    {
+      "width": 360,
+      "columns": 2,
+      "gap": 16,
+      "card": 172,
+      "video": 153.1875,
+      "image": 322.375,
+      "wall": 354.055,
+      "firstX": -1794,
+      "period": 3948
+    },
+    {
+      "width": 700,
+      "columns": 2,
+      "gap": 16,
+      "card": 342,
+      "video": 304.59375,
+      "image": 625.1875,
+      "wall": 686.7875,
+      "firstX": -3409,
+      "period": 7518
+    },
+    {
+      "width": 790,
+      "columns": 3,
+      "gap": 24,
+      "card": 247.33333333333334,
+      "video": 220.28125,
+      "image": 464.5625,
+      "wall": 534.0825,
+      "firstX": -2454.0000000000005,
+      "period": 5698.000000000001
+    },
+    {
+      "width": 850,
+      "columns": 3,
+      "gap": 24,
+      "card": 267.3333333333333,
+      "video": 238.09374999999997,
+      "image": 500.18749999999994,
+      "wall": 574.9875,
+      "firstX": -2633.9999999999995,
+      "period": 6118
+    },
+    {
+      "width": 970,
+      "columns": 3,
+      "gap": 24,
+      "card": 307.3333333333333,
+      "video": 273.71875,
+      "image": 571.4375,
+      "wall": 656.7975,
+      "firstX": -2993.9999999999995,
+      "period": 6958
+    },
+    {
+      "width": 990,
+      "columns": 3,
+      "gap": 24,
+      "card": 314,
+      "video": 279.65625,
+      "image": 583.3125,
+      "wall": 670.4325,
+      "firstX": -3054,
+      "period": 7098
+    },
+    {
+      "width": 994,
+      "columns": 4,
+      "gap": 24,
+      "card": 230.5,
+      "video": 205.2890625,
+      "image": 434.578125,
+      "wall": 522.050125,
+      "firstX": -2175.25,
+      "period": 5344.5
+    },
+    {
+      "width": 1025,
+      "columns": 4,
+      "gap": 24,
+      "card": 238.25,
+      "video": 212.19140625,
+      "image": 448.3828125,
+      "wall": 538.5828125,
+      "firstX": -2241.125,
+      "period": 5507.25
+    },
+    {
+      "width": 1441,
+      "columns": 4,
+      "gap": 24,
+      "card": 342.25,
+      "video": 304.81640625,
+      "image": 633.6328125,
+      "wall": 760.4408125,
+      "firstX": -3125.125,
+      "period": 7691.25
+    }
+  ],
+  "tolerances": {
+    "geometry": 0.05,
+    "phase": 1
+  },
+  "temporal": {
+    "width": 850,
+    "nominalMs": [
+      0,
+      250,
+      500,
+      1000,
+      2000,
+      4000
+    ],
+    "nullHypothesis": "relative first-media x range <=1 CSS px while scroll unchanged",
+    "scrollNull": "absolute relative-x change <=1 CSS px after 200px scroll perturbation",
+    "velocity": "HOLD",
+    "loop": "HOLD",
+    "videoSynchronization": "HOLD"
+  },
+  "rule": "Freeze before observation; never rewrite after data. Samples at nominal intervals must include actual performance.now and scrollY."
+}

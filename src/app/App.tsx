@@ -11,6 +11,7 @@ const ComponentLab = lazy(() => import('../pages/ComponentLab'));
 const IntegrationLab = lazy(() => import('../pages/IntegrationLab'));
 const ResponsiveLab = lazy(() => import('../pages/ResponsiveLab'));
 const PhaseLab = lazy(() => import('../pages/PhaseLab'));
+const TemporalHome = lazy(() => import('../pages/TemporalHome'));
 const NotFound = lazy(() => import('../pages/NotFound'));
 export default function App() {
  return <Layout><Suspense fallback={<p role="status" className="container">Loading page…</p>}><Routes>
@@ -19,5 +20,6 @@ export default function App() {
  <Route path="/research/integration" element={<IntegrationLab/>}/>
  <Route path="/research/responsive" element={<ResponsiveLab/>}/>
  <Route path="/research/phase" element={<PhaseLab/>}/>
+ <Route path="/research/home-v7" element={<TemporalHome/>}/>
  <Route path="*" element={<NotFound/>}/></Routes></Suspense></Layout>;
 }

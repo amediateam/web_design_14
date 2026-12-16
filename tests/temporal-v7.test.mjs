@@ -1,0 +1,7 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {profile,wrap,phaseAt,shortestDelta,estimateVelocity,tiles,widths} from '../src/research/v7/temporal.mjs';
+test('V7 revised integer geometry',()=>{assert.deepEqual([767,768,991,992].map(w=>profile(w).columns),[2,3,3,4]);assert.equal(profile(809).columns,3);});
+test('V7 positive negative wrapping',()=>{assert.equal(wrap(-5,100),95);assert.equal(wrap(205,100),5);assert.equal(shortestDelta(95,5,100),10);assert.equal(shortestDelta(5,95,100),-10);});
+test('V7 time and scroll independent terms',()=>{assert.equal(phaseAt({period:100,elapsed:1000,velocity:-10}),90);assert.equal(phaseAt({period:100,scrollDelta:50,scrollGain:.2}),10);assert.equal(phaseAt({period:100,elapsed:8000}),0);});
+test('V7 signed velocity across wrap',()=>{assert.equal(estimateVelocity([{ms:0,phase:95},{ms:500,phase:0},{ms:1000,phase:5}],100),10);assert.equal(estimateVelocity([{ms:0,phase:5},{ms:1000,phase:95}],100),-10);});
+test('V7 invalid inputs rejected',()=>{assert.throws(()=>wrap(0,0));assert.throws(()=>phaseAt({period:100,elapsed:-1}));assert.throws(()=>estimateVelocity([{ms:0,phase:1},{ms:0,phase:2}],100));});
+test('V7 phase repeats and tiles cover viewport',()=>{for(const w of widths){const p=profile(w),a=tiles(w,0),b=tiles(w,p.period);assert.deepEqual(a,b);assert.ok(a.length>=p.columns);assert.ok(a[0].x<=0);assert.ok(a.at(-1).x+a.at(-1).width>=w-p.gap);}});

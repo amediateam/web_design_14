@@ -1,0 +1,29 @@
+{
+  "version": "7.0",
+  "baseline": {
+    "commit": "9497de34bdbe32a981e3e1212c294ad7884eefd9",
+    "browser": 102,
+    "unit": 27,
+    "geometry": 59,
+    "png": 59
+  },
+  "overall": "PARTIAL_PENDING_CI_AND_OBSERVATION",
+  "local": {
+    "route": "/research/home-v7",
+    "newBrowser": 5,
+    "newUnit": 6,
+    "status": "PENDING"
+  },
+  "original": {
+    "revisedHoldout": "HOLD",
+    "phase": "HOLD",
+    "velocity": "HOLD",
+    "loop": "HOLD",
+    "scrollMotion": "HOLD",
+    "videoSynchronization": "HOLD",
+    "attribution": "HOLD",
+    "source": "HOLD",
+    "visualParity": "HOLD"
+  },
+  "deployment": "NOT_RUN"
+}

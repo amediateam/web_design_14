@@ -56,7 +56,36 @@
   "currentStage": {
     "version": "5.0",
     "register": "evidence/v5/acceptance.json",
-    "status": "PARTIAL_PENDING_CI_AND_HOLDOUT",
-    "v4HistoricalAccepted": true
+    "status": "V5_LOCAL_ACCEPTED_ORIGINAL_COLUMN_SELECTION_HOLD",
+    "v4HistoricalAccepted": true,
+    "finalEvidence": {
+      "run": 49730594630,
+      "job": 153195520420,
+      "testedCommit": "a47b441f27219a09138355c4d914b85e184b30f0",
+      "conclusion": "success",
+      "artifact": 16968086400,
+      "archiveBytes": 6378524,
+      "sha256": "193482d0c7bee052e90161b5299edc64bc5a80c8330a43aba4cda7d62bad603e",
+      "reportSha256": "047be2eb4023a20a61ee7d5a083529c7c8c6a28db9b26dfd68d2cc108cc162e9",
+      "crc": "PASS",
+      "browserPassed": 97,
+      "unitPassed": 20,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "modules": 65,
+      "geometry": {
+        "historical": 52,
+        "new": 4,
+        "total": 56
+      },
+      "png": {
+        "verified": 56,
+        "protectedV4": 52,
+        "byteIdentical": 52,
+        "new": 4
+      },
+      "review": "All four new PNG decoded and contact sheet inspected; no obvious blocking layout defect. Local research laboratory only."
+    }
   }
 }

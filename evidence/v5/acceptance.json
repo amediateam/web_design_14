@@ -1,6 +1,6 @@
 {
   "version": "5.0",
-  "overall": "PARTIAL_PENDING_CI_AND_HOLDOUT",
+  "overall": "V5_LOCAL_ACCEPTED_ORIGINAL_COLUMN_SELECTION_HOLD",
   "baseline": {
     "commit": "df4d52e75c3d67893abb61af8a555715be637715",
     "browser": 89,
@@ -13,7 +13,7 @@
     "route": "/research/responsive",
     "newBrowser": 8,
     "newUnit": 10,
-    "status": "PENDING_REFINED_CI"
+    "status": "PASS_8_NEW_BROWSER_10_NEW_UNIT_4_VISUAL_CAPTURES"
   },
   "original": {
     "holdout": "PARTIAL_7_OF_8_WALL_16_OF_16_TYPOGRAPHY_NAV",
@@ -37,5 +37,34 @@
     "browserPassed": 95,
     "protectedV4PngIdentical": 52,
     "newPng": 3
+  },
+  "final": {
+    "run": 49730594630,
+    "job": 153195520420,
+    "testedCommit": "a47b441f27219a09138355c4d914b85e184b30f0",
+    "conclusion": "success",
+    "artifact": 16968086400,
+    "archiveBytes": 6378524,
+    "sha256": "193482d0c7bee052e90161b5299edc64bc5a80c8330a43aba4cda7d62bad603e",
+    "reportSha256": "047be2eb4023a20a61ee7d5a083529c7c8c6a28db9b26dfd68d2cc108cc162e9",
+    "crc": "PASS",
+    "browserPassed": 97,
+    "unitPassed": 20,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "modules": 65,
+    "geometry": {
+      "historical": 52,
+      "new": 4,
+      "total": 56
+    },
+    "png": {
+      "verified": 56,
+      "protectedV4": 52,
+      "byteIdentical": 52,
+      "new": 4
+    },
+    "review": "All four new PNG decoded and contact sheet inspected; no obvious blocking layout defect. Local research laboratory only."
   }
 }

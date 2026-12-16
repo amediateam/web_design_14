@@ -8,3 +8,6 @@ Four measured media profiles: maximum media height residual 0.00375 px, wall hei
 
 ## Additional offline holdout geometry
 Using observed widths/gaps, 424/424 adjacent pitch checks, 208/208 paired-video gap checks and 640/640 individual media height checks pass tolerance 0.05 CSS px. Maximum residuals 0.01/0.01/0.01359375 px respectively. These conditional subformula checks do not repair the failed frozen column selection. Separate geometry-validation.json preserves this distinction. Refined CI run 49730594630 on a47b441f27219a09138355c4d914b85e184b30f0 pending final archive verification.
+
+## Final local V5 acceptance
+49730594630 SUCCESS on a47b441f27219a09138355c4d914b85e184b30f0. Artifact 16968086400 SHA-256/CRC verified; 97/97 browser and 20/20 unit tests; zero failed/skipped/flaky. Build 65 modules. 56 geometry attachments and 56 PNG; 52/52 prior V4 PNG byte-identical, four new V5 PNG decoded and contact sheet visually reviewed. Local observed 809 correction and uncertainty labels accepted. No claim that updated model passed independent holdout: original frozen geometry remains 7/8, typography and nav 16/16 sampled; exact column breakpoint, named component attribution, motion completeness, font identity and original visual/source parity HOLD. No new original requests after holdout; main unchanged, no deployment. Evidence-only closing commit.

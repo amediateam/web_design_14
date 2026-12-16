@@ -1,0 +1,63 @@
+{
+  "artifact": 16968086400,
+  "rows": [
+    {
+      "width": 375,
+      "png": [
+        375,
+        1986
+      ],
+      "path": "test-results/responsive-v5-V5-responsive-lab-375/v5.png",
+      "sha256": "6615be0996677ada5c651fa4b3cd0f79aa56542bc4ea4c5ab0a17c1c5fa3bb8d",
+      "targetWallHeight": 368.72,
+      "measuredWallHeight": 368.71875,
+      "error": 0.0012500000000272848,
+      "horizontalOverflow": 0,
+      "status": "PASS"
+    },
+    {
+      "width": 809,
+      "png": [
+        809,
+        2063
+      ],
+      "path": "test-results/responsive-v5-V5-observed-809-geometry-correction/v5.png",
+      "sha256": "f145e1cbdee409493c4bc4506ce6170f1dabb2ebf24101e29fbf2608d6a0b1b5",
+      "targetWallHeight": 547.03,
+      "measuredWallHeight": 547.015625,
+      "error": 0.014374999999972715,
+      "horizontalOverflow": 0,
+      "status": "PASS"
+    },
+    {
+      "width": 900,
+      "png": [
+        900,
+        2159
+      ],
+      "path": "test-results/responsive-v5-V5-responsive-lab-900/v5.png",
+      "sha256": "92ffcb066b66edb700441279dd879701f97efce250b8d602e5bcbdc7f3e41730",
+      "targetWallHeight": 609.06,
+      "measuredWallHeight": 609.046875,
+      "error": 0.01312499999994543,
+      "horizontalOverflow": 0,
+      "status": "PASS"
+    },
+    {
+      "width": 1280,
+      "png": [
+        1280,
+        2344
+      ],
+      "path": "test-results/responsive-v5-V5-responsive-lab-1280/v5.png",
+      "sha256": "a1ecb3fd344c00862b8e89cf2bcb6bd4542cee9dd83890d14ed20f7e933b2ebc",
+      "targetWallHeight": 674.56,
+      "measuredWallHeight": 674.546875,
+      "error": 0.01312499999994543,
+      "horizontalOverflow": 0,
+      "status": "PASS"
+    }
+  ],
+  "maxWallHeightError": 0.014374999999972715,
+  "review": "All four new PNG decoded and contact sheet inspected; no obvious blocking layout defect. Local research laboratory only."
+}

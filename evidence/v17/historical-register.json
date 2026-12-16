@@ -41,5 +41,30 @@
       143
     ],
     "orb": 4
+  },
+  "projectedV16": {
+    "method": "Initial center AABB shifted vertically by measured scrollY difference; clip against actual viewport; no change to V16 live-geometry register.",
+    "rows": [
+      {
+        "width": 500,
+        "lastInactive": 0.09989036682365839,
+        "firstChangedProjected": 0.25110360335164283
+      },
+      {
+        "width": 850,
+        "lastInactive": 0.24934814909029943,
+        "firstChangedProjected": 0.40031161653244224
+      },
+      {
+        "width": 1400,
+        "lastInactive": 0.09965979587752652,
+        "firstChangedProjected": 0.2502154353836792
+      }
+    ],
+    "common": [
+      0.24934814909029943,
+      0.2502154353836792
+    ],
+    "classification": "historical diagnostic after V17 freeze, before opening new observation; projection assumes fixed original size and position; not causal threshold"
   }
 }

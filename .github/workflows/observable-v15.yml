@@ -1,0 +1,26 @@
+name: V15 motion discrimination holdout
+on:
+  push:
+    branches: ['recovery/production-audit']
+    paths: ['scripts/observe-v15.mjs', '.github/workflows/observable-v15.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/observe-v15.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v15-observation
+          path: audit-output/v15.json
+          if-no-files-found: error

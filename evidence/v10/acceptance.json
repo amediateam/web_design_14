@@ -7,12 +7,12 @@
     "geometry": 68,
     "png": 68
   },
-  "overall": "PARTIAL_PENDING_CI_AND_HOLDOUT",
+  "overall": "V10_LOCAL_ACCEPTED_ORIGINAL_RESPONSIVE_TIMING_HOLD",
   "local": {
     "route": "/research/fan-v10",
     "newBrowser": 5,
     "newUnit": 6,
-    "status": "PENDING_REFINED_CI"
+    "status": "PASS_5_NEW_BROWSER_6_NEW_UNIT_3_REFINED_VISUAL_CAPTURES"
   },
   "original": {
     "responsive": "REJECTED_FROZEN_0_OF_6",
@@ -23,7 +23,9 @@
     "source": "HOLD",
     "visualParity": "HOLD",
     "neutral": "OBSERVED_5_OF_6",
-    "revealOrder": "OBSERVED_CENTER_INNER_OUTER"
+    "revealOrder": "OBSERVED_CENTER_INNER_OUTER",
+    "neutral500": "HOLD",
+    "revealDelays": "HOLD"
   },
   "deployment": "NOT_RUN",
   "runs": {
@@ -53,9 +55,35 @@
     "browser": "NOT_RUN",
     "reason": "IEEE754 strict equality -15.079999999999998 vs -15.08"
   },
-  "finalPending": {
+  "final": {
     "run": 49746206338,
-    "commit": "9360dd0f71e95b833cbdf11821c3f372b2c13f73",
-    "status": "PENDING_AT_CHECK"
+    "job": 153246337996,
+    "testedCommit": "9360dd0f71e95b833cbdf11821c3f372b2c13f73",
+    "conclusion": "success",
+    "artifact": 16973808482,
+    "bytes": 8357964,
+    "sha256": "7fdfe6d1e99e02d29281ec5cb99bd0b364abf429489708619092e09402189f16",
+    "reportSha256": "35f0911ee30af2eeaae761bd09c22a979cf35d5da6d5bd24443a1d42ed0e1677",
+    "crc": "PASS",
+    "browserPassed": 125,
+    "unitPassed": 54,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "modules": 80,
+    "geometry": {
+      "historical": 68,
+      "new": 3,
+      "total": 71,
+      "historicalRecordsExactlyEqual": 68
+    },
+    "png": {
+      "decoded": 71,
+      "protectedV9": 68,
+      "byteIdentical": 68,
+      "new": 3
+    },
+    "review": "Three refined full-page PNG decoded and contact sheet inspected. All three show observed size profile; 500px shows unconfirmed neutral warning. Intentional clipping confined to synthetic stage, controls visible, no obvious blocking overview defect. Not original visual parity.",
+    "originalRequestsDuringClosure": 0
   }
 }

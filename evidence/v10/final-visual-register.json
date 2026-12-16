@@ -1,0 +1,51 @@
+{
+  "artifact": 16973808482,
+  "rows": [
+    {
+      "viewport": 500,
+      "png": [
+        500,
+        1490
+      ],
+      "path": "test-results/fan-v10-V10-isolated-geometry-500/v10.png",
+      "sha256": "c47883f1411969f4ff424a5b5d2eaa779a9fe487b61414e12ec0337d72f73d8e",
+      "stageWidth": 468,
+      "stageHeight": 480,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 980,
+      "png": [
+        980,
+        1542
+      ],
+      "path": "test-results/fan-v10-V10-isolated-geometry-980/v10.png",
+      "sha256": "7d104267b18854138d428e0aaf4e787e12fe69f09531d66b13af2dfe1377b9b1",
+      "stageWidth": 932,
+      "stageHeight": 650,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 1360,
+      "png": [
+        1360,
+        1569
+      ],
+      "path": "test-results/fan-v10-V10-isolated-geometry-1360/v10.png",
+      "sha256": "67fd5010941240d59c6a38ffb5dffdfdbf282488abdeb972fa623eca0e6d25c3",
+      "stageWidth": 1180,
+      "stageHeight": 650,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    }
+  ],
+  "review": "Three refined full-page PNG decoded and contact sheet inspected. All three show observed size profile; 500px shows unconfirmed neutral warning. Intentional clipping confined to synthetic stage, controls visible, no obvious blocking overview defect. Not original visual parity."
+}

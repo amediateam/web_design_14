@@ -1,0 +1,71 @@
+{
+  "scope": "offline archive revalidation; no original or media requests",
+  "archives": [
+    {
+      "id": 16973808482,
+      "sha256": "7fdfe6d1e99e02d29281ec5cb99bd0b364abf429489708619092e09402189f16",
+      "crc": "PASS",
+      "png": 71,
+      "protectedByteIdentical": 68
+    },
+    {
+      "id": 16973464628,
+      "sha256": "42f2ab4eebe098bfd2e492d2f214f059c3a072cf91dba54eb92c1ca3d57ad2ee",
+      "crc": "PASS",
+      "png": 68
+    },
+    {
+      "id": 16974253345,
+      "sha256": "13371d8fca9c5cbd0b6b086aae1a1a0d299bb74e1e7fa22a12fe0f57f4a6583b",
+      "crc": "PASS",
+      "jsonSha256": "73d3a638388f29de55957e0b85c339dd6a62f16b8059fc1c2c6f2664ab412554"
+    },
+    {
+      "id": 16975005496,
+      "sha256": "9c707a659bf0b482cc234353b1671d2e5a2f42bedfb3710d5d16ca69c2e09079",
+      "crc": "PASS",
+      "png": 71,
+      "protectedByteIdentical": 68
+    },
+    {
+      "id": 16974600807,
+      "sha256": "cb7fb0f90e9b6810e143f67411b9eebcf52c9aa579b22d8e820808327bf4a896",
+      "crc": "PASS",
+      "png": 71,
+      "protectedByteIdentical": 68
+    }
+  ],
+  "observation": {
+    "profileMatrices": 410,
+    "revealMatrices": 70,
+    "total": 480,
+    "stableRepeatedPairs": 12,
+    "maxRepeatedMatrixDelta": 0,
+    "neutralContexts": 5,
+    "engagedContexts": 6,
+    "neutral500": "HOLD_ENGAGED_LIKE_Z6_WITHOUT_FOCUS_HOVER",
+    "conditionalEndpointChecks": 55,
+    "conditionalEndpointPass": 55,
+    "maxXError": 0.00332000000000221,
+    "maxYError": 1.4210854715202004e-14,
+    "maxAngleError": 0.0000280109703894027,
+    "frozenResponsive": "REJECTED_0_OF_6",
+    "waapi": {
+      "boxShadow": 33,
+      "transform": 0
+    },
+    "crossWidth": {
+      "matchedPairs": 14,
+      "focusMaxDelta": 0.003921366729610354,
+      "blurMaxDelta": 0.009721411600046803,
+      "proxyEasingMaxError": 0.07562462300085548,
+      "proxyEasingMAE": 0.032081204755692316
+    },
+    "reveal": {
+      "outerXAt1228ms": 0.238426,
+      "outerXAt1482ms": 0,
+      "exactTiming": "HOLD"
+    },
+    "limitations": "Endpoint comparisons conditional on observed CSS width and offset height; shadow currentTime proxy cannot prove transform timing."
+  }
+}

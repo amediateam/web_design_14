@@ -56,7 +56,38 @@
   "currentStage": {
     "version": "10.0",
     "register": "evidence/v10/acceptance.json",
-    "status": "PARTIAL_PENDING_CI_AND_HOLDOUT",
-    "v9HistoricalAccepted": true
+    "status": "V10_LOCAL_ACCEPTED_ORIGINAL_RESPONSIVE_TIMING_HOLD",
+    "v9HistoricalAccepted": true,
+    "finalEvidence": {
+      "run": 49746206338,
+      "job": 153246337996,
+      "testedCommit": "9360dd0f71e95b833cbdf11821c3f372b2c13f73",
+      "conclusion": "success",
+      "artifact": 16973808482,
+      "bytes": 8357964,
+      "sha256": "7fdfe6d1e99e02d29281ec5cb99bd0b364abf429489708619092e09402189f16",
+      "reportSha256": "35f0911ee30af2eeaae761bd09c22a979cf35d5da6d5bd24443a1d42ed0e1677",
+      "crc": "PASS",
+      "browserPassed": 125,
+      "unitPassed": 54,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "modules": 80,
+      "geometry": {
+        "historical": 68,
+        "new": 3,
+        "total": 71,
+        "historicalRecordsExactlyEqual": 68
+      },
+      "png": {
+        "decoded": 71,
+        "protectedV9": 68,
+        "byteIdentical": 68,
+        "new": 3
+      },
+      "review": "Three refined full-page PNG decoded and contact sheet inspected. All three show observed size profile; 500px shows unconfirmed neutral warning. Intentional clipping confined to synthetic stage, controls visible, no obvious blocking overview defect. Not original visual parity.",
+      "originalRequestsDuringClosure": 0
+    }
   }
 }

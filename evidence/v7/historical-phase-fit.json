@@ -1,0 +1,77 @@
+{
+  "sourceArtifact": 16968371531,
+  "method": "Direct raw relative rectangles, use observed card width and observed gap, not theoretical rounded width; group consecutive matching x positions",
+  "rows": [
+    {
+      "width": 640,
+      "groups": 54,
+      "firstXResidual": 0.6201171875,
+      "pitchMaxResidual": 0
+    },
+    {
+      "width": 720,
+      "groups": 54,
+      "firstXResidual": 0.489990234375,
+      "pitchMaxResidual": 0.000244140625
+    },
+    {
+      "width": 767,
+      "groups": 54,
+      "firstXResidual": -0.14990234375,
+      "pitchMaxResidual": 0.00048828125
+    },
+    {
+      "width": 768,
+      "groups": 54,
+      "firstXResidual": 0.320068359375,
+      "pitchMaxResidual": 0.000244140625
+    },
+    {
+      "width": 800,
+      "groups": 54,
+      "firstXResidual": 0.1806640625,
+      "pitchMaxResidual": 0
+    },
+    {
+      "width": 920,
+      "groups": 54,
+      "firstXResidual": 0.16064453125,
+      "pitchMaxResidual": 0.00048828125
+    },
+    {
+      "width": 959,
+      "groups": 54,
+      "firstXResidual": 0.04052734375,
+      "pitchMaxResidual": 0.00048828125
+    },
+    {
+      "width": 960,
+      "groups": 54,
+      "firstXResidual": 0.02001953125,
+      "pitchMaxResidual": 0.00048828125
+    },
+    {
+      "width": 980,
+      "groups": 54,
+      "firstXResidual": 0.1005859375,
+      "pitchMaxResidual": 0
+    },
+    {
+      "width": 1100,
+      "groups": 54,
+      "firstXResidual": 0.139892578125,
+      "pitchMaxResidual": 0.000244140625
+    },
+    {
+      "width": 1366,
+      "groups": 54,
+      "firstXResidual": 0.139892578125,
+      "pitchMaxResidual": 0.000244140625
+    }
+  ],
+  "groups": 594,
+  "maxAbsFirstXResidual": 0.6201171875,
+  "maxPitchResidual": 0.00048828125,
+  "classification": "STATIC_CONDITIONAL_FIT_ONLY",
+  "temporalInterpretation": "HOLD_NO_CONTINUOUS_TIME_DATA"
+}

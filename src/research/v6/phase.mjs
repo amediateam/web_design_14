@@ -4,3 +4,6 @@ export function candidate(w){if(!Number.isFinite(w)||w<320||w>2560)throw new Ran
 export function columnAt(p,i){if(!Number.isInteger(i)||i<0||i>100)throw new RangeError('index');const paired=i%2===1;return{x:p.firstX+i*(p.card+p.gap),y:paired?(i%4===1?0:p.width*.088):p.width*.044,width:p.card,height:paired?p.video:p.image,paired};}
 export function stagger(index,base=0){if(!Number.isInteger(index)||index<0||!Number.isFinite(base))throw new RangeError('stagger');return base+70*index;}
 export function delayCandidate(delay){if(!Number.isFinite(delay))return [];return [0,250,460].map(base=>({base,index:Math.round((delay-base)/70)})).filter(x=>x.index>=0&&Math.abs(stagger(x.index,x.base)-delay)<.001);}
+
+// Historical 21-column candidate. Retain columnAt() as the rejected four-column experiment.
+export function periodColumn(p,i){if(!Number.isInteger(i)||i<0||i>100)throw new RangeError('index');const k=i%21,paired=k%2===1;return{x:p.firstX+i*(p.card+p.gap),y:paired?(k%6===3?p.width*.088:0):p.width*.044,width:p.card,height:paired?p.video:p.image,paired};}

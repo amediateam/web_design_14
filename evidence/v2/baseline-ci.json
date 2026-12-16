@@ -1,0 +1,46 @@
+{
+  "sourceCommit": "e9ea613737145307d92e0e4315de01d65e495932",
+  "runs": [
+    {
+      "id": 49716376578,
+      "job": 153148990435,
+      "conclusion": "failure",
+      "unit": "PASS",
+      "build": "PASS",
+      "browser": "NOT_RUN",
+      "artifact": {
+        "id": 16961531893,
+        "bytes": 90585,
+        "sha256": "3a8b6b10ca8744c239d252836b972be8bda2c662b62b7b8dfe319fa534a986e7"
+      }
+    },
+    {
+      "id": 49716433997,
+      "job": 153149177565,
+      "conclusion": "failure",
+      "unitPassed": 2,
+      "build": "PASS",
+      "transformedModules": 51,
+      "browser": "NOT_RUN",
+      "error": "ERROR: Playwright does not support chromium on ubuntu26.04-x64",
+      "artifact": {
+        "id": 16962850543,
+        "bytes": 90585,
+        "sha256": "915c999abb2fd50aa34c0aa5b2902b8f4bcc0faaa93e318c2aaa82e048c4b51a"
+      }
+    },
+    {
+      "id": 49716434083,
+      "job": 153149177803,
+      "conclusion": "success",
+      "artifact": {
+        "id": 16961976721,
+        "bytes": 1094,
+        "sha256": "696b3466fdc56192134b459e03b8f1b28cab28b2c2a28c6c3642ba66295656f2",
+        "archiveDigestVerified": true
+      },
+      "records": 15,
+      "emptyMaps": 7
+    }
+  ]
+}

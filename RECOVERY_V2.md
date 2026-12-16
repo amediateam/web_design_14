@@ -1,0 +1,8 @@
+# HASHTAGPAID V2.0
+Status PARTIAL. V1 baseline e9ea613737145307d92e0e4315de01d65e495932. Historical files preserved except explicit CI/config/acceptance updates.
+## Actual evidence
+CI 49716376578 and 49716433997: install, unit tests and production build pass; browser install fails. Latest log exact error: Playwright does not support chromium on ubuntu26.04-x64. CI pinned to ubuntu-24.04 without changing dependencies or weakening gates. 49716434083 success; downloaded artifact 16961976721 SHA-256 verified against GitHub. Inventory JSON transcribed from ZIP, 15 HTTP 200, 7 scripts and 7 valid empty maps (74 bytes each, identical SHA-256, zero sources and sourcesContent). No original source copied. Filenames identify likely React, Framer, Motion, Rolldown and dependencies; exact versions/build tool integration and 2 opaque chunk roles HOLD. See evidence/v2.
+## New verification
+Local responsive test matrix 14 routes x 3 widths (42 screenshots/geometry records), plus Escape test and 18 prior browser tests. Tests authored, not passed until CI completes. Original visual parity remains HOLD. Deep public metadata job collects route/document flags, semantic counts, width condition candidates and lexical import edges, max 32 requests, no original code/media saved, stops on 401/403/429. No runtime execution of original. Results pending. Framer documentation https://www.framer.com/help/articles/guide-to-framer-hosting-infrastructure/ is contextual, not a measurement of the target.
+## Decisions and limits
+Independent Vite reconstruction remains; no migration, no source transcription, no live APIs, no deployment. No claims about exact original module graph or motion. Original V1 CI build passed; current CI pending. Main unchanged.

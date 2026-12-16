@@ -1,24 +1,35 @@
 {
-  "version": "1.0",
+  "version": "2.0",
   "overall": "PARTIAL",
   "routeEvidence": {
-    "status": "OBSERVED",
+    "status": "OBSERVED_V1",
     "count": 14
   },
   "framerCdn": "OBSERVED",
-  "originalStack": "HOLD",
+  "originalStack": {
+    "status": "PARTIAL",
+    "observed": [
+      "React",
+      "Framer",
+      "Motion",
+      "Rolldown filenames"
+    ],
+    "vite": "HOLD"
+  },
   "sourceMaps": {
-    "status": "HOLD",
-    "verified": 0
+    "status": "DISCOVERY_PASS",
+    "verified": 7,
+    "embeddedSources": 0,
+    "recovery": "HOLD"
   },
   "bundles": {
-    "status": "HOLD",
-    "verified": 0
+    "status": "METADATA_PASS_SAMPLED",
+    "verified": 7
   },
   "moduleGraph": "HOLD",
   "visualParity": "HOLD",
   "apiContracts": "HOLD",
-  "build": "PENDING_CI",
-  "browser": "PENDING_CI",
-  "deployment": "NOT_REQUESTED"
+  "build": "PASS_V1",
+  "browser": "HOLD_V2_CI_PENDING",
+  "deployment": "NOT_RUN"
 }

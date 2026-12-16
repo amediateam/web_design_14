@@ -2,13 +2,14 @@ name: Recovery CI
 on:
   push:
     branches: [main, 'recovery/**']
+    paths-ignore: ['evidence/**', 'RECOVERY_V*.md']
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   verify:
-    runs-on: ubuntu-latest
-    timeout-minutes: 12
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -26,4 +27,6 @@ jobs:
           path: |
             dist
             package-lock.json
+            test-results
+            playwright-report
           if-no-files-found: warn

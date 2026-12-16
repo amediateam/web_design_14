@@ -32,6 +32,27 @@
     "initial": 49752488960,
     "local": 49752583551,
     "observation": 49752583737,
-    "gapRefinement": 49752838610
+    "gapRefinement": 49752838610,
+    "refinedFinal": 49753220120
+  },
+  "initialCI": {
+    "run": 49752488960,
+    "artifact": 16977157380,
+    "sha256": "3f7e9efc23da40cd430443cd1cc3ad9fbc2031f13fbb02c9124c99cdc6d2cfc3",
+    "browser": 138,
+    "unit": 71,
+    "geometry": 80,
+    "png": 80,
+    "protectedByteIdentical": 77,
+    "protectedGeometryEqual": 77,
+    "crc": "PASS"
+  },
+  "gapCI": {
+    "run": 49752838610,
+    "artifact": 16976444708,
+    "browser": 139,
+    "unit": 71,
+    "conclusion": "success",
+    "archiveReview": "not repeated; final artifact required"
   }
 }

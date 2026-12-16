@@ -132,5 +132,41 @@
     }
   },
   "classification": "INDEPENDENT_CROSS_WIDTH_REVEAL_BRACKETS_PASS; exact trigger, scheduler, spring, internal quantization HOLD",
-  "shadowClockUsed": false
+  "shadowClockUsed": false,
+  "multiAxis": {
+    "method": "Normalize each component by measured initial/final values, skip zero denominator, compare nearest old frame within8.5ms relative second scroll action; diagnostic offline, not frozen forecast.",
+    "crossWidth": {
+      "x": {
+        "pairs": 624,
+        "max": 0.0159606986899562,
+        "mae": 0.0006609792003184987
+      },
+      "y": {
+        "pairs": 780,
+        "max": 0.019861418835244282,
+        "mae": 0.0006732350437599173
+      },
+      "angle": {
+        "pairs": 780,
+        "max": 0.019862383288786423,
+        "mae": 0.0006729256950150281
+      },
+      "totalPairs": 2184
+    },
+    "sameCardXY": [
+      {
+        "width": 980,
+        "records": 628,
+        "max": 0.000013449376252638867,
+        "mae": 0.000001098946423628422
+      },
+      {
+        "width": 1120,
+        "records": 628,
+        "max": 0.00001277804413723398,
+        "mae": 9.844878758823242e-7
+      }
+    ],
+    "classification": "Shared per-card normalized progress supported in two traces; not exact transform clock, scheduler or unique dynamics."
+  }
 }

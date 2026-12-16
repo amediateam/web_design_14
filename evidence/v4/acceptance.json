@@ -38,6 +38,9 @@
     "observation": 49727762968,
     "refinedArtifact": 16967535211,
     "refinedArtifactSha256": "0b8d41271c4c58548d8d5f90d343adfae1ec6f1794e53204efb26d5bb97436d1",
-    "refinedProtectedPngByteIdentical": 47
+    "refinedProtectedPngByteIdentical": 47,
+    "visualRetest": 49728426148,
+    "visualRetestCommit": "4866356fa522e6e2ac7791912783e4df224a3f70",
+    "visualRetestStatus": "IN_PROGRESS_AT_CHECK"
   }
 }

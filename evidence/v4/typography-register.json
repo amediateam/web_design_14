@@ -49,5 +49,73 @@
   "declaredFamily": "ABC Diatype Bold",
   "actualFontIdentity": "HOLD",
   "localFamily": "Arial, Helvetica, sans-serif",
-  "intermediate": "INTERPOLATED_HYPOTHESIS"
+  "intermediate": "INTERPOLATED_HYPOTHESIS",
+  "v4": {
+    "artifact": 16966328656,
+    "calibrationProfiles": [
+      {
+        "width": 390,
+        "homeSize": 44,
+        "casesSize": 36,
+        "homeWidth": 350,
+        "casesWidth": 350,
+        "wallHeight": 383.41,
+        "navWidth": 358,
+        "navHeight": 60,
+        "navY": 16
+      },
+      {
+        "width": 810,
+        "homeSize": 72,
+        "casesSize": 52,
+        "homeWidth": 746,
+        "casesWidth": 746,
+        "wallHeight": 547.7,
+        "navWidth": 770,
+        "navHeight": 60,
+        "navY": 30
+      },
+      {
+        "width": 1024,
+        "homeSize": 72,
+        "casesSize": 52,
+        "homeWidth": 960,
+        "casesWidth": 838,
+        "wallHeight": 538.05,
+        "navWidth": 984,
+        "navHeight": 60,
+        "navY": 30
+      },
+      {
+        "width": 1200,
+        "homeSize": 97,
+        "casesSize": 72,
+        "homeWidth": 1072,
+        "casesWidth": 838,
+        "wallHeight": 631.91,
+        "navWidth": 1012,
+        "navHeight": 68,
+        "navY": 30
+      },
+      {
+        "width": 1440,
+        "homeSize": 97,
+        "casesSize": 72,
+        "homeWidth": 1272,
+        "casesWidth": 838,
+        "wallHeight": 759.91,
+        "navWidth": 1012,
+        "navHeight": 68,
+        "navY": 30
+      }
+    ],
+    "rejectedCandidate": "linear interpolation between V3 points",
+    "newMeasuredWidths": [
+      810,
+      1200
+    ],
+    "holdoutDisposition": "used for calibration after initial prediction failure",
+    "remainingIndependentHoldout": "NONE",
+    "localFontIdentity": "HOLD"
+  }
 }

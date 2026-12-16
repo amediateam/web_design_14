@@ -11,3 +11,6 @@ Opt-in lazy route /research/integration. Numeric oracle uses three historical ca
 
 ## Refined CI and visual readiness defect
 49728085538 passed 89 browser / 10 unit tests. Verified artifact 16967535211 (hash/CRC); 47/47 V3 PNG byte-identical, five V4 PNG decoded. Contact sheet showed empty navigation iframe in 1200/1440 captures. The frame may not have painted after changing srcDoc. Do not accept those visual captures. Explicit keyed frame remount and wait for expected computed fixed navigation styles plus two animation frames added before each V4 screenshot. Full CI and visual retest required; prior test assertions preserved.
+
+## Additional offline wall geometry
+At each of 390/810/1200/1440 widths the sampled 40 media rectangles occupy 27 distinct horizontal coordinates. 104 adjacent-column pitch checks: 203/278/306/366 px. Horizontal gaps 16/24/24/24 px. 52 sampled paired-video vertical gaps 16/24/24/24.01 px respectively (rounded). These are sampled geometry values, not complete wall layout or inferred exact responsive formula. Updated historical/observed typography and geometry registers. Visual retest run 49728426148 on 4866356fa522e6e2ac7791912783e4df224a3f70 pending at check.

@@ -113,5 +113,141 @@
     }
   ],
   "mechanism": "HOLD",
-  "localSticky": "HYPOTHESIS"
+  "localSticky": "HYPOTHESIS",
+  "v4": {
+    "artifact": 16966328656,
+    "nav": {
+      "fixedAncestorSamples": 20,
+      "navComputedPosition": "relative",
+      "ancestorComputedPosition": "fixed",
+      "topPx": 0,
+      "profiles": [
+        {
+          "width": 390,
+          "rect": [
+            16,
+            16,
+            358,
+            60
+          ],
+          "fixedRect": [
+            0,
+            0,
+            390,
+            76
+          ]
+        },
+        {
+          "width": 810,
+          "rect": [
+            20,
+            30,
+            770,
+            60
+          ],
+          "fixedRect": [
+            0,
+            0,
+            810,
+            90
+          ]
+        },
+        {
+          "width": 1200,
+          "rect": [
+            94,
+            30,
+            1012,
+            68
+          ],
+          "fixedRect": [
+            0,
+            0,
+            1200,
+            98
+          ]
+        },
+        {
+          "width": 1440,
+          "rect": [
+            214,
+            30,
+            1012,
+            68
+          ],
+          "fixedRect": [
+            0,
+            0,
+            1440,
+            98
+          ]
+        }
+      ]
+    },
+    "wall": {
+      "classification": "sampled 40-media prefix per width, not full component",
+      "profiles": [
+        {
+          "width": 390,
+          "cardWidth": 187,
+          "pitch": 203,
+          "imageHeight": 349.09,
+          "videoHeight": 166.55,
+          "horizontalGap": 16,
+          "verticalGap": 16,
+          "sampledColumns": 27,
+          "adjacentColumnPitchChecks": 26,
+          "videoPairGapChecks": 13,
+          "sampledMedia": 40
+        },
+        {
+          "width": 810,
+          "cardWidth": 254,
+          "pitch": 278,
+          "imageHeight": 476.44,
+          "videoHeight": 226.22,
+          "horizontalGap": 24,
+          "verticalGap": 24,
+          "sampledColumns": 27,
+          "adjacentColumnPitchChecks": 26,
+          "videoPairGapChecks": 13,
+          "sampledMedia": 40
+        },
+        {
+          "width": 1200,
+          "cardWidth": 282,
+          "pitch": 306,
+          "imageHeight": 526.31,
+          "videoHeight": 251.16,
+          "horizontalGap": 24,
+          "verticalGap": 24,
+          "sampledColumns": 27,
+          "adjacentColumnPitchChecks": 26,
+          "videoPairGapChecks": 13,
+          "sampledMedia": 40
+        },
+        {
+          "width": 1440,
+          "cardWidth": 342,
+          "pitch": 366,
+          "imageHeight": 633.19,
+          "videoHeight": 304.59,
+          "horizontalGap": 24,
+          "verticalGap": 24.01,
+          "sampledColumns": 27,
+          "adjacentColumnPitchChecks": 26,
+          "videoPairGapChecks": 13,
+          "sampledMedia": 40
+        }
+      ],
+      "sampleCounts": {
+        "columnsPerWidth": 27,
+        "adjacentColumnPitchChecks": 104,
+        "videoPairGapChecks": 52
+      },
+      "clipping": "inner overflow hidden",
+      "fullLayout": "HOLD",
+      "motion": "HOLD"
+    }
+  }
 }

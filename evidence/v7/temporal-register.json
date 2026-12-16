@@ -1,0 +1,153 @@
+{
+  "artifact": 16969216924,
+  "width": 850,
+  "rows": [
+    {
+      "label": "dwell-0",
+      "ms": 3967,
+      "scrollY": 3031,
+      "relativeFirstX": -2633.8701171875,
+      "media": 80,
+      "wallWAAPI": 0,
+      "ancestorTransform": "matrix(1, 0, 0, 1, -2633.87, 0)",
+      "intersectingVideos": 4,
+      "videoReadyState": 0,
+      "currentTime": 0,
+      "paused": true
+    },
+    {
+      "label": "dwell-250",
+      "ms": 4223.5,
+      "scrollY": 3031,
+      "relativeFirstX": -2633.8701171875,
+      "media": 80,
+      "wallWAAPI": 0,
+      "ancestorTransform": "matrix(1, 0, 0, 1, -2633.87, 0)",
+      "intersectingVideos": 4,
+      "videoReadyState": 0,
+      "currentTime": 0,
+      "paused": true
+    },
+    {
+      "label": "dwell-500",
+      "ms": 4478.59999999986,
+      "scrollY": 3031,
+      "relativeFirstX": -2633.8701171875,
+      "media": 80,
+      "wallWAAPI": 0,
+      "ancestorTransform": "matrix(1, 0, 0, 1, -2633.87, 0)",
+      "intersectingVideos": 4,
+      "videoReadyState": 0,
+      "currentTime": 0,
+      "paused": true
+    },
+    {
+      "label": "dwell-1000",
+      "ms": 4985.899999999907,
+      "scrollY": 3031,
+      "relativeFirstX": -2633.8701171875,
+      "media": 80,
+      "wallWAAPI": 0,
+      "ancestorTransform": "matrix(1, 0, 0, 1, -2633.87, 0)",
+      "intersectingVideos": 4,
+      "videoReadyState": 0,
+      "currentTime": 0,
+      "paused": true
+    },
+    {
+      "label": "dwell-2000",
+      "ms": 5992.699999999953,
+      "scrollY": 3031,
+      "relativeFirstX": -2633.8701171875,
+      "media": 80,
+      "wallWAAPI": 0,
+      "ancestorTransform": "matrix(1, 0, 0, 1, -2633.87, 0)",
+      "intersectingVideos": 4,
+      "videoReadyState": 0,
+      "currentTime": 0,
+      "paused": true
+    },
+    {
+      "label": "dwell-4000",
+      "ms": 7996.800000000047,
+      "scrollY": 3031,
+      "relativeFirstX": -2633.8701171875,
+      "media": 80,
+      "wallWAAPI": 0,
+      "ancestorTransform": "matrix(1, 0, 0, 1, -2633.87, 0)",
+      "intersectingVideos": 4,
+      "videoReadyState": 0,
+      "currentTime": 0,
+      "paused": true
+    },
+    {
+      "label": "scroll-before",
+      "ms": 8002.5,
+      "scrollY": 3031,
+      "relativeFirstX": -2633.8701171875,
+      "media": 80,
+      "wallWAAPI": 0,
+      "ancestorTransform": "matrix(1, 0, 0, 1, -2633.87, 0)",
+      "intersectingVideos": 4,
+      "videoReadyState": 0,
+      "currentTime": 0,
+      "paused": true
+    },
+    {
+      "label": "scroll-plus200",
+      "ms": 8307.899999999907,
+      "scrollY": 3231,
+      "relativeFirstX": -2633.8701171875,
+      "media": 80,
+      "wallWAAPI": 0,
+      "ancestorTransform": "matrix(1, 0, 0, 1, -2633.87, 0)",
+      "intersectingVideos": 4,
+      "videoReadyState": 0,
+      "currentTime": 0,
+      "paused": true
+    },
+    {
+      "label": "scroll-return",
+      "ms": 8612.5,
+      "scrollY": 3031,
+      "relativeFirstX": -2633.8701171875,
+      "media": 80,
+      "wallWAAPI": 0,
+      "ancestorTransform": "matrix(1, 0, 0, 1, -2633.87, 0)",
+      "intersectingVideos": 4,
+      "videoReadyState": 0,
+      "currentTime": 0,
+      "paused": true
+    }
+  ],
+  "dwellActualMs": 4029.8000000000466,
+  "scrollDelta": 200,
+  "relativeRectMaxChange": {
+    "dwell": 0,
+    "scroll": 0
+  },
+  "sampledMediaRecords": 720,
+  "video": {
+    "observations": 36,
+    "indices": [
+      13,
+      14,
+      16,
+      17
+    ],
+    "allPaused": true,
+    "allReadyStateZero": true,
+    "allCurrentTimeZero": true,
+    "allMuted": true,
+    "allLoopFlagsTrue": true,
+    "duration": null,
+    "synchronization": "HOLD_NOT_LOADED"
+  },
+  "timeNull": "NOT_REJECTED_IN_SAMPLED_ENVIRONMENT",
+  "scrollNull": "NOT_REJECTED_IN_SAMPLED_ENVIRONMENT",
+  "observedNetVelocityPxPerSecond": 0,
+  "direction": "HOLD_NO_DISPLACEMENT",
+  "loopPeriod": "HOLD_NO_OBSERVED_WRAP",
+  "wrapAround": "HOLD",
+  "limitation": "Bounded headless browser with restricted resource requests and unloaded videos. Six discrete dwell samples, not continuous tracking; do not generalize to fully hydrated or media-loaded original."
+}

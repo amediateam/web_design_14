@@ -1,0 +1,36 @@
+{
+  "run": 49732701717,
+  "job": 153202336553,
+  "testedCommit": "d3c65b3b5877fa5878799cca83535211ed88a086",
+  "conclusion": "success",
+  "artifact": 16969475428,
+  "bytes": 7292876,
+  "sha256": "25fbdc96ea4b35bf418854d5b18e831785dc089f2f4788d5fd6d1ba6eb1421b2",
+  "reportSha256": "f8c50d1da6a53b91fafb11c703e383aaf538c75e0f1beb88ba0ec24b54621423",
+  "crc": "PASS",
+  "browserPassed": 107,
+  "unitPassed": 33,
+  "failed": 0,
+  "skipped": 0,
+  "flaky": 0,
+  "modules": 71,
+  "geometry": {
+    "historical": 59,
+    "new": 3,
+    "total": 62
+  },
+  "png": {
+    "decoded": 62,
+    "protectedV6": 59,
+    "byteIdentical": 59,
+    "new": 3
+  },
+  "initial": {
+    "run": 49732623431,
+    "artifact": 16969371652,
+    "sha256": "acad45940864a11b957f9df926f8731e87bb2b11558c59badb3d0a8b2ac5d92e",
+    "browserPassed": 107,
+    "protectedByteIdentical": 59
+  },
+  "review": "Three new PNG overview contact sheet inspected; no obvious blocking layout defect. Independent local preview, not original visual parity."
+}

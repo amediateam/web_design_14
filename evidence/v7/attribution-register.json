@@ -1,0 +1,60 @@
+{
+  "artifact": 16969216924,
+  "paths": [
+    {
+      "path": "/",
+      "caseLinks": 5,
+      "transformedCaseLinks": 5,
+      "ctaCount": 2,
+      "rotationsApproxDegrees": [
+        2,
+        -2,
+        2,
+        -2,
+        2
+      ],
+      "translateX": [
+        314.4,
+        157.2,
+        0,
+        -157.2,
+        -314.4
+      ],
+      "translateY": [
+        39.6,
+        39.6,
+        39.6,
+        39.6,
+        39.6
+      ]
+    },
+    {
+      "path": "/case-studies",
+      "caseLinks": 14,
+      "transformedCaseLinks": 5,
+      "ctaCount": 1
+    }
+  ],
+  "named": [
+    {
+      "name": "CaseCardFan",
+      "exact": 0,
+      "partial": 0,
+      "structuralCandidate": "five transformed case links with one media element each on home",
+      "status": "HOLD"
+    },
+    {
+      "name": "LogoSwap",
+      "exact": 0,
+      "partial": 0,
+      "status": "HOLD"
+    },
+    {
+      "name": "RollButton",
+      "exact": 0,
+      "partial": 0,
+      "status": "HOLD"
+    }
+  ],
+  "classification": "structural candidates only; no proof linking observed DOM to module names"
+}

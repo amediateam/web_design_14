@@ -1,0 +1,45 @@
+{
+  "artifact": 16969475428,
+  "rows": [
+    {
+      "width": 360,
+      "png": [
+        360,
+        3758
+      ],
+      "path": "test-results/temporal-v7-V7-protected-integration-360/v7.png",
+      "sha256": "6d16d53d2973e7052d03ba0293006fde51848562d66074a6bec54087b47cc371",
+      "wallHeight": 354.046875,
+      "tiles": 3,
+      "overflow": 0,
+      "status": "PASS"
+    },
+    {
+      "width": 850,
+      "png": [
+        850,
+        3360
+      ],
+      "path": "test-results/temporal-v7-V7-protected-integration-850/v7.png",
+      "sha256": "651f3826ea5f8d11a3ec4f294a46b02c116b9a2bc4f13425aabc4f8e6f1ed5f2",
+      "wallHeight": 574.984375,
+      "tiles": 3,
+      "overflow": 0,
+      "status": "PASS"
+    },
+    {
+      "width": 1441,
+      "png": [
+        1441,
+        3572
+      ],
+      "path": "test-results/temporal-v7-V7-protected-integration-1441/v7.png",
+      "sha256": "5b06863a5ba4175d11d10375dc9283d0e3beb32e1013ad7be3a88a8315188792",
+      "wallHeight": 760.4375,
+      "tiles": 5,
+      "overflow": 0,
+      "status": "PASS"
+    }
+  ],
+  "review": "Three new PNG overview contact sheet inspected; no obvious blocking layout defect. Independent local preview, not original visual parity."
+}

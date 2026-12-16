@@ -1,0 +1,137 @@
+{
+  "classification": "POST_HOLDOUT_DIAGNOSTIC_NOT_PRIMARY_SCORE; effective delay depends on chosen model",
+  "method": "Per card least squares clock offset bounded +/-40ms, fixed V14 rates, include measured normalized Y residual >.05 and <.95, no change to frozen score. Absolute delays = frozen delay + group stagger + fitted offset.",
+  "sources": [
+    16976371829,
+    16977805972,
+    16977059867,
+    16979637366
+  ],
+  "rows": [
+    {
+      "width": 980,
+      "over": {
+        "offset": [
+          0.15689,
+          0.14084,
+          0.28383,
+          0.13997,
+          0.15684
+        ],
+        "groupIntervals": [
+          79.88448,
+          80.04436
+        ]
+      },
+      "weibull": {
+        "offset": [
+          0.26325,
+          0.22322,
+          0.69351,
+          0.22227,
+          0.26321
+        ],
+        "groupIntervals": [
+          79.62777,
+          80.13901
+        ]
+      }
+    },
+    {
+      "width": 1120,
+      "over": {
+        "offset": [
+          -0.33258,
+          -0.36941,
+          -0.39461,
+          -0.36917,
+          -0.33264
+        ],
+        "groupIntervals": [
+          80.05322,
+          80.06458
+        ]
+      },
+      "weibull": {
+        "offset": [
+          -0.24554,
+          -0.31186,
+          0.09352,
+          -0.3116,
+          -0.2456
+        ],
+        "groupIntervals": [
+          79.69327,
+          80.16469
+        ]
+      }
+    },
+    {
+      "width": 1280,
+      "over": {
+        "offset": [
+          0.02725,
+          0.04968,
+          0.16779,
+          0.04914,
+          0.02731
+        ],
+        "groupIntervals": [
+          79.90953,
+          80.00578
+        ]
+      },
+      "weibull": {
+        "offset": [
+          0.1047,
+          0.09356,
+          0.59643,
+          0.09312,
+          0.10476
+        ],
+        "groupIntervals": [
+          79.59544,
+          80.10991
+        ]
+      }
+    },
+    {
+      "width": 920,
+      "over": {
+        "offset": [
+          0.11361,
+          0.05289,
+          0.12611,
+          0.05338,
+          0.11361
+        ],
+        "groupIntervals": [
+          79.95493,
+          80.08838
+        ]
+      },
+      "weibull": {
+        "offset": [
+          0.18961,
+          0.08575,
+          0.57169,
+          0.08627,
+          0.1896
+        ],
+        "groupIntervals": [
+          79.61285,
+          80.20213
+        ]
+      }
+    }
+  ],
+  "overGroupIntervalRange": [
+    79.88448,
+    80.08838
+  ],
+  "weibullGroupIntervalRange": [
+    79.59544,
+    80.20213
+  ],
+  "conclusion": "Consistent relative group stagger around80ms; differing absolute delay estimates demonstrate model-dependent time origin. Sub-frame estimates are fitted, not measured scheduler timestamps."
+}

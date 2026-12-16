@@ -31,6 +31,26 @@
   "runs": {
     "initial": 49759351322,
     "local": 49759425266,
-    "observation": 49759425316
+    "observation": 49759425316,
+    "refinedFinal": 49759791177
+  },
+  "initialCI": {
+    "run": 49759425266,
+    "testedCommit": "5a6a1c3908a5aed4da63963af18e63b13e9658de",
+    "artifact": 16980700777,
+    "sha256": "b083b75377221f79af70ef4700abd4968ca47c6eb0a72f9c6fbe737b244cb449",
+    "reportSha256": "73c52aac86945d1201e103d1eb41a671bc0593cc3438f8d7c50b43ced348b946",
+    "crc": "PASS",
+    "browser": 148,
+    "unit": 81,
+    "png": 86,
+    "geometry": 86,
+    "protectedPngByteIdentical": 83,
+    "protectedGeometryEqual": 83
+  },
+  "finalPending": {
+    "run": 49759791177,
+    "commit": "e8017a6870fb8f8f4f00cca7bfa512249ff81c6e",
+    "status": "IN_PROGRESS_AT_CHECK"
   }
 }

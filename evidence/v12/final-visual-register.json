@@ -1,0 +1,51 @@
+{
+  "artifact": 16976103253,
+  "rows": [
+    {
+      "viewport": 570,
+      "png": [
+        570,
+        1411
+      ],
+      "path": "test-results/fan-v12-V12-protected-layout-570/v12.png",
+      "sha256": "47315c89a2f3bead3d6f7aa4eda1fba112dcbb34df424eac0393a11dc0127f08",
+      "stageWidth": 538,
+      "stageHeight": 434,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 840,
+      "png": [
+        840,
+        1376
+      ],
+      "path": "test-results/fan-v12-V12-protected-layout-840/v12.png",
+      "sha256": "f2960f0f0203a5e38fe1572b4627875f742e92070550a4becef82035d944a51f",
+      "stageWidth": 792,
+      "stageHeight": 466,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 1250,
+      "png": [
+        1250,
+        1402
+      ],
+      "path": "test-results/fan-v12-V12-protected-layout-1250/v12.png",
+      "sha256": "5a270b095527ca3d58d6aa140506f271d8f73ec2bc94e2f45f7d95fc24aac4fd",
+      "stageWidth": 1180,
+      "stageHeight": 466,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    }
+  ],
+  "review": "All three refined full-page PNG decoded and contact sheet inspected. Model disclosure and controls visible; clipped outer cards confined to synthetic stage. No obvious blocking overview defect. Not original visual parity."
+}

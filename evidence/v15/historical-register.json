@@ -1,0 +1,119 @@
+{
+  "archives": [
+    16979243142,
+    16977059867,
+    16977805972,
+    16976371829
+  ],
+  "crc": "PASS",
+  "protectedV13": 80,
+  "byteIdentical": 80,
+  "baselinePng": 83,
+  "frames": 561,
+  "matrices": 2805,
+  "method": "V14 frozen candidates, normalized Y, second scroll action; early group-relative 0–120ms, tail500–1000ms, finite differences actual times",
+  "rows": [
+    {
+      "width": 980,
+      "earlyCount": 36,
+      "tailCount": 151,
+      "earlyMAE": {
+        "exp": 0.0158306187,
+        "weibull": 0.00807650815,
+        "critical": 0.0179082641,
+        "over": 0.00391096344
+      },
+      "tailMAE": {
+        "exp": 0.00433267418,
+        "weibull": 0.00305759406,
+        "critical": 0.00922571326,
+        "over": 0.00311745638
+      },
+      "velocityMAE": {
+        "exp": 0.04400081635,
+        "weibull": 0.02765346435,
+        "critical": 0.05621189497,
+        "over": 0.02142905011
+      },
+      "accelerationMAE": {
+        "exp": 2.62119748,
+        "weibull": 1.70669234,
+        "critical": 2.14282121,
+        "over": 1.58851006
+      }
+    },
+    {
+      "width": 1120,
+      "earlyCount": 36,
+      "tailCount": 150,
+      "earlyMAE": {
+        "exp": 0.01475155867,
+        "weibull": 0.00695988532,
+        "critical": 0.01756341936,
+        "over": 0.00417158346
+      },
+      "tailMAE": {
+        "exp": 0.00441608302,
+        "weibull": 0.00300065744,
+        "critical": 0.00918260068,
+        "over": 0.00308915446
+      },
+      "velocityMAE": {
+        "exp": 0.04275835029,
+        "weibull": 0.02598360357,
+        "critical": 0.0587375229,
+        "over": 0.02285471099
+      },
+      "accelerationMAE": {
+        "exp": 2.62145089,
+        "weibull": 1.45760445,
+        "critical": 2.204315,
+        "over": 1.67696229
+      }
+    },
+    {
+      "width": 1280,
+      "earlyCount": 36,
+      "tailCount": 150,
+      "earlyMAE": {
+        "exp": 0.01547624689,
+        "weibull": 0.00766947139,
+        "critical": 0.01794530974,
+        "over": 0.00441817424
+      },
+      "tailMAE": {
+        "exp": 0.00431396388,
+        "weibull": 0.00305903071,
+        "critical": 0.00927842332,
+        "over": 0.00311376607
+      },
+      "velocityMAE": {
+        "exp": 0.0436191331,
+        "weibull": 0.02629007312,
+        "critical": 0.05916836849,
+        "over": 0.02396942136
+      },
+      "accelerationMAE": {
+        "exp": 2.82495119,
+        "weibull": 1.45568622,
+        "critical": 2.30861189,
+        "over": 1.90541183
+      }
+    }
+  ],
+  "negative": {
+    "v8": "both rejected",
+    "v9": "1/6",
+    "v10": "0/6",
+    "v11": "5/6",
+    "v12": "7/9",
+    "v13": "55/65 height",
+    "v14": "critical933/935, competing clocks",
+    "inactiveFrames": [
+      98,
+      143
+    ],
+    "orb": 4,
+    "neutral": "HOLD"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "baseline": "195dc15fc208f375b806bda90975b932c5514bde",
+  "sourceModels": "immutable src/research/v14/progress.mjs",
+  "motion": {
+    "width": 920,
+    "height": 900,
+    "steps": [
+      1.4,
+      0.65,
+      0.3
+    ],
+    "actions": [
+      150,
+      500,
+      850
+    ],
+    "duration": 3100,
+    "clock": "second scroll action, no offset refit for primary score",
+    "early": [
+      0,
+      120
+    ],
+    "tail": [
+      500,
+      1000
+    ],
+    "windowShift": "80*abs(i-2)",
+    "threshold": 0.05,
+    "earlyMAERanking": [
+      "over",
+      "weibull",
+      "exp",
+      "critical"
+    ],
+    "earlyPrimaryMaxMAE": 0.01,
+    "staggerBrackets": [
+      [
+        0,
+        35
+      ],
+      [
+        60,
+        115
+      ],
+      [
+        130,
+        195
+      ]
+    ],
+    "settledBy": 1500,
+    "derivative": "finite differences on actual sampled times, compare same differences of frozen prediction; diagnostics only",
+    "offsetSweepMs": [
+      -16,
+      -8,
+      0,
+      8,
+      16
+    ],
+    "offsetRule": "diagnostic only, no optimizing holdout"
+  },
+  "lifecycle": {
+    "after": "settled trace",
+    "procedure": "focus center, wait 1300ms, blur and move pointer away, wait1300ms and repeat250ms; sample z, focus, hover, matrices",
+    "neutralCriterion": "both stable and center z3, no hover or focus; z6 remains HOLD"
+  },
+  "activation": "record geometric viewport intersection fractions, not causal threshold; no score if inactive",
+  "rule": "Freeze before new requests; do not repeat inactive trial without new grounds."
+}

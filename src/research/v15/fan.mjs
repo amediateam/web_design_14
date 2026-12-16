@@ -1,0 +1,6 @@
+// Independent local integration; frozen V14 models remain unchanged.
+import {residual} from '../v14/progress.mjs';
+import {refinedProfile} from '../v13/height.mjs';
+export function pose(width,index,ms,kind='over',engaged=false){const p=refinedProfile(width),r=residual(kind,ms,index),h=Math.round(p.cardHeight),x0=(2-index)*p.pitch,y0=h*.12,y=[-.06,.15,-.11,.13,-.07][index]*h,a=[6,-8,-3.5,6.5,3][index],start=index%2===0?2:-2;return{...p,r,x:(index-2)*p.pitch+x0*r+(engaged?[-.17,-.24,0,.24,.17][index]*p.cardWidth:0),y:engaged?[-.03,.18,-.04,.16,-.04][index]*h:y+(y0-y)*r,angle:engaged?[9,-11,0,9.5,6][index]:a+(start-a)*r,z:engaged&&index===2?6:index+1};}
+export function differentiate(times,values){if(!Array.isArray(times)||!Array.isArray(values)||times.length!==values.length||times.length<3||!times.every(Number.isFinite)||!values.every(Number.isFinite)||times.some((t,i)=>i&&t<=times[i-1]))throw new RangeError('trace');const velocity=times.slice(1).map((t,i)=>(values[i+1]-values[i])/((t-times[i])/1000));const acceleration=velocity.slice(1).map((v,i)=>(v-velocity[i])/((times[i+2]-times[i])/2000));return{velocity,acceleration};}
+export function windowFor(ms,index){if(!Number.isFinite(ms)||!Number.isInteger(index)||index<0||index>4)throw new RangeError('window');const t=ms-80*Math.abs(index-2);return t>=0&&t<=120?'early':t>=500&&t<=1000?'tail':'other';}

@@ -1,0 +1,1 @@
+export function filterItems<T extends {title:string;category:string}>(items:T[],query:string,category:string):T[]{const term=query.trim().toLowerCase();return items.filter(item=>(category==='All'||category===item.category)&&item.title.toLowerCase().includes(term));}

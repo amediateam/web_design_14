@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.local
+.env
+.env.*
+!.env.example
+audit-output/
+playwright-report/
+test-results/

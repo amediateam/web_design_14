@@ -1,0 +1,72 @@
+[
+  {
+    "path": "/",
+    "label": "Home",
+    "kind": "home"
+  },
+  {
+    "path": "/creators",
+    "label": "Creators",
+    "kind": "creators"
+  },
+  {
+    "path": "/resources",
+    "label": "Resources",
+    "kind": "resources"
+  },
+  {
+    "path": "/case-studies",
+    "label": "Case studies",
+    "kind": "cases"
+  },
+  {
+    "path": "/company",
+    "label": "Company",
+    "kind": "company"
+  },
+  {
+    "path": "/join",
+    "label": "Join",
+    "kind": "join"
+  },
+  {
+    "path": "/join/brands",
+    "label": "Brand demo",
+    "kind": "demo"
+  },
+  {
+    "path": "/partners/tiktok",
+    "label": "TikTok",
+    "kind": "partner"
+  },
+  {
+    "path": "/partners/youtube",
+    "label": "YouTube",
+    "kind": "partner"
+  },
+  {
+    "path": "/partners/pinterest",
+    "label": "Pinterest",
+    "kind": "partner"
+  },
+  {
+    "path": "/partners/snapchat",
+    "label": "Snapchat",
+    "kind": "partner"
+  },
+  {
+    "path": "/privacy",
+    "label": "Privacy policy",
+    "kind": "legal"
+  },
+  {
+    "path": "/terms",
+    "label": "Terms of service",
+    "kind": "legal"
+  },
+  {
+    "path": "/cookie-policy",
+    "label": "Cookie policy",
+    "kind": "legal"
+  }
+]

@@ -1,0 +1,4 @@
+// Synthetic local fixtures, not real campaigns or testimonials.
+export const features=[{title:'Discover talent',description:'Organize a roster around audience and project requirements.'},{title:'Coordinate work',description:'Keep briefs, review milestones and approvals in a common workspace.'},{title:'Review outcomes',description:'Compare campaign observations to inform your next plan.'}];
+export const resources=[{id:'planning',title:'Planning a creator program',category:'Reports'},{id:'brief',title:'Writing useful creative briefs',category:'Guides'},{id:'review',title:'Reviewing campaign outcomes',category:'Guides'}];
+export const cases=[{id:'outdoor',title:'Outdoor product launch — sample',category:'Retail'},{id:'food',title:'Food discovery — sample',category:'Consumer goods'},{id:'travel',title:'Weekend travel — sample',category:'Travel'}];

@@ -1,0 +1,4 @@
+import { Hero } from '../components/Hero';
+import { FeatureGrid } from '../components/FeatureGrid';
+const steps=[{title:'Prepare your profile',description:'Define your focus and the work you would like to do.'},{title:'Explore collaborations',description:'Evaluate sample opportunities in your area of interest.'},{title:'Deliver creative work',description:'Review the stages of a hypothetical project.'}];
+export default function Creators(){return <><Hero title="A workspace for creative talent." description="Explore the stages of an example creator collaboration." cta="Explore options" href="/join"/><FeatureGrid title="How it could work" items={steps}/><section className="container section"><h2>Common questions</h2><details><summary>Can I create a real account here?</summary><p>No. This is a local research prototype.</p></details><details><summary>Are campaigns available?</summary><p>No live campaign data is connected.</p></details></section></>}

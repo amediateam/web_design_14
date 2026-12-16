@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "overall": "PARTIAL",
+  "routeEvidence": {
+    "status": "OBSERVED",
+    "count": 14
+  },
+  "framerCdn": "OBSERVED",
+  "originalStack": "HOLD",
+  "sourceMaps": {
+    "status": "HOLD",
+    "verified": 0
+  },
+  "bundles": {
+    "status": "HOLD",
+    "verified": 0
+  },
+  "moduleGraph": "HOLD",
+  "visualParity": "HOLD",
+  "apiContracts": "HOLD",
+  "build": "PENDING_CI",
+  "browser": "PENDING_CI",
+  "deployment": "NOT_REQUESTED"
+}

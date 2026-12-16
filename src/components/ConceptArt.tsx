@@ -1,0 +1,2 @@
+// Original abstract artwork; not a recovered asset.
+export function ConceptArt(){return <div className="art container" aria-hidden="true"><div className="art-card"><span>01 / Discover</span><div className="orb"/><div className="bars"><i/><i/><i/></div></div><div className="art-card"><span>02 / Collaborate</span><div className="rings"/><div className="bars"><i/><i/><i/></div></div><div className="art-card"><span>03 / Learn</span><div className="chart"><i/><i/><i/><i/><i/></div></div></div>}

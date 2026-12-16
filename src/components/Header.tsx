@@ -1,0 +1,4 @@
+import { Link, NavLink } from 'react-router-dom';
+import { useNavigationState } from '../hooks/useNavigationState';
+import routes from '../config/routes.json';
+export function Header(){const nav=useNavigationState();return <header className="header"><div className="container nav"><Link className="wordmark" to="/">creator<span>lab.</span></Link><button className="menu" aria-controls="primary-nav" aria-expanded={nav.opened} onClick={nav.toggle}>Menu</button><nav id="primary-nav" aria-label="Main navigation" className={nav.opened?'links open':'links'}>{routes.filter(r=>['creators','resources','cases','company'].includes(r.kind)).map(r=><NavLink key={r.path} onClick={nav.close} to={r.path}>{r.label}</NavLink>)}<Link className="button" onClick={nav.close} to="/join">Explore options</Link></nav></div></header>}

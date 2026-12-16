@@ -93,5 +93,20 @@
     "homeFocusZ": 6,
     "casesFocusZ": 6,
     "classification": "historical observed states, not causal proof"
+  },
+  "aabb": {
+    "source": 16969094238,
+    "matrices": 110,
+    "formula": "width=abs(a)*w+abs(c)*h; height=abs(b)*w+abs(d)*h",
+    "roundedOffsetSize": {
+      "maxResidual": 0.5100198066406847,
+      "passWithin1px": 110
+    },
+    "conditionalOriginDerivedSize": {
+      "assumption": "centered transform-origin; w=2*originX,h=2*originY",
+      "maxResidual": 0.00254094579241837,
+      "passWithinPoint05px": 110
+    },
+    "scope": "AABB geometry, not visible pixel coverage or independent proof of center origin"
   }
 }

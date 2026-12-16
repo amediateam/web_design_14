@@ -3,3 +3,6 @@ Baseline e725a82a2ea0c0771132e42b62e960c7de9d5908. Verified requested archives 1
 
 ## Historical origin/stacking quantification and runs
 All 40 V8 geometry matrices report 600ms and cubic-bezier(.2,.7,.2,1). Maximum residual of computed transform origin from half rounded offset dimensions .242px. Maximum home stacked center range .0250244140625px. Center z remains 3 during home hover samples but becomes 6 for case-listing hover and both programmatic focus samples; separate contexts. Frozen predictions committed at 4faa5804ba974ddae8ef620b5da7a4f9b56c8610 before observation. CI 49744005295, 49744066601 and bounded observation 49744066779 registered. All current gates pending actual report and archive; no ORB retest, no public deployment.
+
+## Conditional AABB oracle validation
+110 historical matrices (40 geometry + 70 interaction). Matrix-based bounding dimensions using integer offset size match all 110 within 1 CSS px, maximum residual .5100198066406847. Assuming centered transform origin and using twice origin coordinates as subpixel dimensions, all 110 match within .05 CSS px, maximum .00254094579241837. This is conditional verification, not independent proof of origin or painted pixel overlap.

@@ -1,0 +1,96 @@
+{
+  "artifact": 16981248818,
+  "run": 49762019626,
+  "bytes": 44973,
+  "sha256": "9ceedf54ef6329ca9cc4ecdbc1f948aa57668ed3ea5c7f9d57351eba0baf1791",
+  "jsonSha256": "7ddbca64ebd4109059b14fbadce672f68d5a13e7d515fc4608e7601b956536ef",
+  "frozenSha256": "6b10fd0904f133fec875e266a8f321e9bd80d4be29d0cac6caf261eba6076822",
+  "frozenCommit": "ed8734909249b867455d3c2d96eea91f8263a8e9",
+  "crc": "PASS",
+  "requests": {
+    "totalAllowed": 484,
+    "totalBlocked": 9,
+    "mediaExcluded": 0,
+    "stopped": null,
+    "contexts": [
+      {
+        "width": 500,
+        "allowed": 172,
+        "http": 200
+      },
+      {
+        "width": 850,
+        "allowed": 160,
+        "http": 200
+      },
+      {
+        "width": 1400,
+        "allowed": 152,
+        "http": 200
+      }
+    ]
+  },
+  "rows": [
+    {
+      "width": 500,
+      "steps": [
+        0.1,
+        0.25
+      ],
+      "frameRows": 50,
+      "lastInactiveCard": 0.09989054856744757,
+      "firstChangedCard": 0.2591309053414,
+      "lastInactiveParent": 0.2593193346702843,
+      "firstChangedParent": 0.3838917069718061,
+      "firstChangeAfterActionMs": 18.4,
+      "firstChangedIndex": 0
+    },
+    {
+      "width": 850,
+      "steps": [
+        0.1,
+        0.25,
+        0.4
+      ],
+      "frameRows": 75,
+      "lastInactiveCard": 0.24934692946187784,
+      "firstChangedCard": 0.4087265902747252,
+      "lastInactiveParent": 0.3774407837348185,
+      "firstChangedParent": 0.48694893645574716,
+      "firstChangeAfterActionMs": 21.9,
+      "firstChangedIndex": 1,
+      "firstNewStepPrechangeCard": 0.40031042417832535
+    },
+    {
+      "width": 1400,
+      "steps": [
+        0.1,
+        0.25
+      ],
+      "frameRows": 50,
+      "lastInactiveCard": 0.0996604344488907,
+      "firstChangedCard": 0.25824328522521794,
+      "lastInactiveParent": 0.25533570187495136,
+      "firstChangedParent": 0.37483467752392313,
+      "firstChangeAfterActionMs": 32.1,
+      "firstChangedIndex": 1,
+      "firstNewStepPrechangeCard": 0.2502158818047438
+    }
+  ],
+  "activationPass": 3,
+  "activationTotal": 3,
+  "stepFrames": 175,
+  "allFrameRows": 592,
+  "allSnapshotRows": 31,
+  "totalMatrices": 3115,
+  "commonCardBracket": [
+    0.24934692946187784,
+    0.25824328522521794
+  ],
+  "commonParentBracket": null,
+  "parentNonOverlap": {
+    "maxLower": 0.3774407837348185,
+    "minUpper": 0.37483467752392313
+  },
+  "classification": "OBSERVED_AABB_BRACKETS_ONLY; common interval conditional on same monotone threshold, no proof of observer target/threshold; first changed geometry may already have moved"
+}

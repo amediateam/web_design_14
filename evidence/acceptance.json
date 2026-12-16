@@ -56,7 +56,7 @@
   "currentStage": {
     "version": "16.0",
     "register": "evidence/v16/acceptance.json",
-    "status": "PARTIAL_PENDING_CI_HOLDOUT",
+    "status": "PARTIAL_CORRECTED_CI_PENDING",
     "v15HistoricalAccepted": true
   }
 }

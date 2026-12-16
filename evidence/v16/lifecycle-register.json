@@ -1,0 +1,171 @@
+{
+  "artifact": 16981248818,
+  "contexts": [
+    {
+      "width": 500,
+      "touch": true,
+      "labels": [
+        "settled",
+        "focus",
+        "blur",
+        "blur-confirm",
+        "touch-held",
+        "touch-cancel"
+      ],
+      "centerZ": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "centerFocus": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "centerHover": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "settledScales": [
+        0.9701424,
+        0.9701422,
+        1.04976,
+        0.9701422,
+        0.9701424
+      ],
+      "focusScales": [
+        0.9700002,
+        0.9699997,
+        1.05,
+        0.9699999,
+        0.9699998
+      ],
+      "blurVsSettledMaxDelta": 0.35590000000000543,
+      "blurConfirmVsSettledMaxDelta": 0.35590000000000543,
+      "touchHeldVsBlurConfirmMaxDelta": 0,
+      "touchCancelVsBlurConfirmMaxDelta": 0,
+      "neutral": "HOLD_ENGAGED_LIKE_Z6",
+      "focus": "NOT_DISTINGUISHABLE_FROM_PERSISTENT_ENGAGED_STATE",
+      "touchResult": "NO_ADDITIONAL_MATRIX_CHANGE_IN_HELD_CANCEL_SEQUENCE; NO_TAP_NAVIGATION_TEST"
+    },
+    {
+      "width": 850,
+      "touch": false,
+      "labels": [
+        "settled",
+        "focus",
+        "blur",
+        "blur-confirm",
+        "hover",
+        "leave"
+      ],
+      "centerZ": [
+        3,
+        6,
+        3,
+        3,
+        6,
+        3
+      ],
+      "centerFocus": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "centerHover": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "focusScales": [
+        0.9700002,
+        0.9699997,
+        1.05,
+        0.9699999,
+        0.9699998
+      ],
+      "blurVsSettledMaxDelta": 0,
+      "blurConfirmVsSettledMaxDelta": 0,
+      "leaveVsSettledMaxDelta": 0,
+      "focusVsSettledMaxDelta": 57.1636,
+      "neutral": "PASS",
+      "focus": "PASS",
+      "hover": "PASS"
+    },
+    {
+      "width": 1400,
+      "touch": false,
+      "labels": [
+        "settled",
+        "focus",
+        "blur",
+        "blur-confirm",
+        "hover",
+        "leave"
+      ],
+      "centerZ": [
+        3,
+        6,
+        3,
+        3,
+        6,
+        3
+      ],
+      "centerFocus": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "centerHover": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "focusScales": [
+        0.9700002,
+        0.9699997,
+        1.05,
+        0.9699999,
+        0.9699998
+      ],
+      "blurVsSettledMaxDelta": 0,
+      "blurConfirmVsSettledMaxDelta": 0,
+      "leaveVsSettledMaxDelta": 0,
+      "focusVsSettledMaxDelta": 82.5081,
+      "neutral": "PASS",
+      "focus": "PASS",
+      "hover": "PASS"
+    }
+  ],
+  "snapshotRows": 18,
+  "matrices": 90,
+  "neutralPass": 2,
+  "neutralTotal": 3,
+  "focusBlurPass": 2,
+  "focusBlurTotal": 3,
+  "hoverLeavePass": 2,
+  "hoverLeaveTotal": 2,
+  "limitations": "500 touch held/cancel only, no touch release or click on original links; cannot infer mobile input controller or neutral reset; prior neutral HOLD preserved"
+}

@@ -1,0 +1,43 @@
+{
+  "artifact": 16981248818,
+  "settledReentry": [
+    {
+      "width": 500,
+      "frames": 97,
+      "maxMatrixDelta": 0,
+      "threeSnapshotsMaxDelta": 0,
+      "status": "PASS_NO_RESTART_IN_WINDOW"
+    },
+    {
+      "width": 850,
+      "frames": 97,
+      "maxMatrixDelta": 0,
+      "threeSnapshotsMaxDelta": 0,
+      "status": "PASS_NO_RESTART_IN_WINDOW"
+    },
+    {
+      "width": 1400,
+      "frames": 97,
+      "maxMatrixDelta": 0,
+      "threeSnapshotsMaxDelta": 0,
+      "status": "PASS_NO_RESTART_IN_WINDOW"
+    }
+  ],
+  "settledFrames": 291,
+  "settledMatrices": 1455,
+  "midRevealExit": {
+    "width": 850,
+    "offscreenFrames": 29,
+    "offscreenMatrices": 145,
+    "distinctMatrixSets": 29,
+    "scrollY": 0,
+    "maxCardIntersection": 0,
+    "firstVsBeforeDelta": 19.024699999999996,
+    "lastVsBeforeDelta": 88.60746999999999,
+    "reenterFrames": 97,
+    "reenterMatrices": 485,
+    "lastVsSettledDelta": 0,
+    "classification": "MOTION_CONTINUED_WHILE_OFFSCREEN_IN_ONE_CONTEXT; exact cancellation policy HOLD"
+  },
+  "limitations": "No inference for route navigation, hidden tabs, reduced motion or arbitrary durations; original scheduler and cancellation mechanism remain HOLD."
+}

@@ -40,5 +40,16 @@
     ],
     "orb": 4
   },
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "runs": {
+    "initial": 49756135024,
+    "local": 49756175081,
+    "observation": 49756175199
+  },
+  "initialDefect": {
+    "run": 49756135024,
+    "reason": "negative zero in local X endpoint",
+    "correction": "normalize exact initial X to positive zero; no model or frozen prediction changed",
+    "status": "RETEST_REQUIRED"
+  }
 }

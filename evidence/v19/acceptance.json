@@ -1,0 +1,29 @@
+{
+  "version": "19.0",
+  "baseline": {
+    "commit": "2439194ef7f85ef39f00181b21aeadecc17363ac",
+    "browser": 166,
+    "unit": 97,
+    "png": 95,
+    "geometry": 95
+  },
+  "overall": "PARTIAL_PENDING_CI_HOLDOUT",
+  "local": {
+    "route": "/research/home-v19",
+    "newBrowser": 5,
+    "newUnit": 5,
+    "status": "PENDING"
+  },
+  "original": {
+    "capture": "HOLD",
+    "trigger": "HOLD",
+    "target": "HOLD",
+    "continuousResize": "HOLD",
+    "controller": "HOLD",
+    "clock": "HOLD",
+    "media": "HOLD_ORB_NO_RETEST",
+    "source": "HOLD",
+    "visualParity": "HOLD"
+  },
+  "deployment": "NOT_RUN"
+}

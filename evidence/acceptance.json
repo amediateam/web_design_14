@@ -54,39 +54,9 @@
     "originalReaudit": false
   },
   "currentStage": {
-    "version": "18.0",
-    "register": "evidence/v18/acceptance.json",
-    "status": "V18_LOCAL_ACCEPTED_FRESH_STATE_AND_RESIZE_RETENTION_OBSERVED_TRIGGER_MODELS_REJECTED",
-    "v17HistoricalAccepted": true,
-    "finalEvidence": {
-      "run": 49770188644,
-      "job": 153326680720,
-      "testedCommit": "1279627c4aed1b1cb6b63712e7f5a6b1ffb7d682",
-      "conclusion": "success",
-      "artifact": 16985133198,
-      "bytes": 12202144,
-      "sha256": "617c4d6c464714baf69fb819b39049e73ca823ec5cb2dd8ab786a09127139a79",
-      "reportSha256": "2850b7932ba5668d101a8569a8c77d5c5d0fce3c425827adb04b5c0898b2460c",
-      "crc": "PASS",
-      "browserPassed": 166,
-      "unitPassed": 97,
-      "failed": 0,
-      "skipped": 0,
-      "flaky": 0,
-      "modules": 104,
-      "geometry": {
-        "historical": 92,
-        "new": 3,
-        "total": 95,
-        "historicalRecordsExactlyEqual": 92
-      },
-      "png": {
-        "decoded": 95,
-        "protectedV17": 92,
-        "byteIdentical": 92,
-        "new": 3
-      },
-      "review": "Three final full-page screenshots decoded and contact sheet visually reviewed. Synthetic homepage and controls/caveats visible; clipping confined to fan stage. No obvious blocking overview defect. Not original visual parity."
-    }
+    "version": "19.0",
+    "register": "evidence/v19/acceptance.json",
+    "status": "PARTIAL_PENDING_CI_HOLDOUT",
+    "v18HistoricalAccepted": true
   }
 }

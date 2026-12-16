@@ -1,0 +1,116 @@
+{
+  "baseline": "2439194ef7f85ef39f00181b21aeadecc17363ac",
+  "archiveControls": [
+    {
+      "width": 560,
+      "height": 750,
+      "bracket": [
+        60.44482421875,
+        80.44482421875
+      ]
+    },
+    {
+      "width": 780,
+      "height": 1050,
+      "bracket": [
+        130.10107421875,
+        145.10107421875
+      ]
+    }
+  ],
+  "contexts": [
+    {
+      "id": "matched-mobile",
+      "width": 560,
+      "height": 1050,
+      "mode": "matched",
+      "after": 780
+    },
+    {
+      "id": "matched-tablet",
+      "width": 780,
+      "height": 750,
+      "mode": "matched",
+      "after": 560
+    },
+    {
+      "id": "before",
+      "width": 560,
+      "height": 900,
+      "mode": "before",
+      "to": 780
+    },
+    {
+      "id": "during",
+      "width": 780,
+      "height": 900,
+      "mode": "during",
+      "to": 560
+    }
+  ],
+  "steps": [
+    30,
+    45,
+    60,
+    70,
+    80,
+    90,
+    100,
+    110,
+    120,
+    130,
+    140,
+    150,
+    160,
+    180,
+    200,
+    240,
+    300,
+    380,
+    500
+  ],
+  "dwellMs": 350,
+  "epsilon": 0.05,
+  "models": {
+    "fixed104": 104,
+    "viewportLinear": 0.11555555555555555,
+    "heightOnly": "same height archive interval overlap",
+    "widthOnly": "same width archive interval overlap"
+  },
+  "capturePredictions": {
+    "initialization": [
+      6,
+      3
+    ],
+    "revealStart": [
+      3,
+      3
+    ],
+    "settlement": [
+      3,
+      6
+    ],
+    "order": [
+      "before",
+      "during"
+    ],
+    "criterion": "settled and confirm equal within .05, five cards, active trace and verified pre/during ordering; no focus or hover; scores only observable endpoints, not internal state"
+  },
+  "resize": {
+    "durationMs": 2200,
+    "confirmMs": 250,
+    "midActionMs": 100,
+    "criterion": "actual viewport change with rAF samples on both sides; distinguish geometry jump from subsequent changing matrices; no claim of frame-complete observation across process stalls"
+  },
+  "limits": {
+    "perContext": 190,
+    "total": 760,
+    "stop": [
+      401,
+      403,
+      429
+    ]
+  },
+  "local": "selectable independent capture policy; default revealStart until holdout, stage threshold .25 remains own design; no original scheduler claim",
+  "rule": "Frozen before new original requests; retain rejected V17/V18 models; no media test."
+}

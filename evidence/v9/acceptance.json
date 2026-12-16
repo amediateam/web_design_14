@@ -15,12 +15,13 @@
     "status": "PENDING"
   },
   "original": {
-    "geometry": "HOLD",
-    "transition": "HOLD",
+    "geometry": "FROZEN_SIZE_1_OF_6_NEUTRAL_STATE_UNAVAILABLE",
+    "transition": "OBSERVED_TWO_SETTLED_CYCLES_AND_SEPARATE_REVEAL",
     "media": "HOLD_ORB_NO_RETEST",
     "attribution": "HOLD",
     "source": "HOLD",
-    "visualParity": "HOLD"
+    "visualParity": "HOLD",
+    "endpointFormula": "CONDITIONAL_FIT_HOLD_INDEPENDENT_VALIDATION"
   },
   "deployment": "NOT_RUN",
   "runs": {

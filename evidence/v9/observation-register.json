@@ -1,0 +1,267 @@
+{
+  "run": 49744066779,
+  "artifact": 16973468090,
+  "sha256": "0f4565fb10e8d03f746af677f6db03df074f45e0354f329f77ad73737c84e128",
+  "jsonSha256": "1ba7d17c155972678b8d4f443896a7fdad01f485e8f8caf664d8e597db721b7e",
+  "frozenSha256": "5850b54f6a874bf59955ee9997c08561a3ab5d06688cc7670fb3b370a86441b8",
+  "frozenCommit": "4faa5804ba974ddae8ef620b5da7a4f9b56c8610",
+  "crc": "PASS",
+  "http": [
+    200,
+    200
+  ],
+  "requests": {
+    "allowed": 220,
+    "blocked": 37,
+    "mediaExcluded": 0,
+    "stopped": null
+  },
+  "profiles": [
+    {
+      "width": 430,
+      "offsetSize": [
+        265,
+        371
+      ],
+      "origin": [
+        132.594,
+        185.68
+      ],
+      "sizeErrors": [
+        28.7989417989,
+        35.1746031746
+      ],
+      "sizePass": false,
+      "centerZ": 6,
+      "hoverFlags": false,
+      "focusFlags": false,
+      "classification": "ENGAGED_LIKE_STATE_NOT_NEUTRAL_BASELINE"
+    },
+    {
+      "width": 700,
+      "offsetSize": [
+        200,
+        284
+      ],
+      "origin": [
+        100,
+        142.039
+      ],
+      "sizeErrors": [
+        24.0582010582,
+        30.3968253968
+      ],
+      "sizePass": false,
+      "centerZ": 6,
+      "hoverFlags": false,
+      "focusFlags": false,
+      "classification": "ENGAGED_LIKE_STATE_NOT_NEUTRAL_BASELINE"
+    },
+    {
+      "width": 900,
+      "offsetSize": [
+        253,
+        348
+      ],
+      "origin": [
+        126.664,
+        173.922
+      ],
+      "sizeErrors": [
+        4.09375,
+        4.3125
+      ],
+      "sizePass": false,
+      "centerZ": 6,
+      "hoverFlags": false,
+      "focusFlags": false,
+      "classification": "ENGAGED_LIKE_STATE_NOT_NEUTRAL_BASELINE"
+    },
+    {
+      "width": 1100,
+      "offsetSize": [
+        280,
+        390
+      ],
+      "origin": [
+        140,
+        195.203
+      ],
+      "sizeErrors": [
+        20.6826923077,
+        16.5192307692
+      ],
+      "sizePass": false,
+      "centerZ": 6,
+      "hoverFlags": false,
+      "focusFlags": false,
+      "classification": "ENGAGED_LIKE_STATE_NOT_NEUTRAL_BASELINE"
+    },
+    {
+      "width": 1280,
+      "offsetSize": [
+        311,
+        428
+      ],
+      "origin": [
+        155.672,
+        213.938
+      ],
+      "sizeErrors": [
+        12.6153846154,
+        10.5384615385
+      ],
+      "sizePass": false,
+      "centerZ": 6,
+      "hoverFlags": false,
+      "focusFlags": false,
+      "classification": "ENGAGED_LIKE_STATE_NOT_NEUTRAL_BASELINE"
+    },
+    {
+      "width": 1600,
+      "offsetSize": [
+        344,
+        467
+      ],
+      "origin": [
+        171.891,
+        233.258
+      ],
+      "sizeErrors": [
+        0,
+        0
+      ],
+      "sizePass": true,
+      "centerZ": 6,
+      "hoverFlags": false,
+      "focusFlags": false,
+      "classification": "ENGAGED_LIKE_STATE_NOT_NEUTRAL_BASELINE"
+    }
+  ],
+  "score": {
+    "sizePass": 1,
+    "sizeTotal": 6,
+    "neutralProfiles": 0,
+    "neutralPrediction": "NOT_EVALUABLE_ON_INITIAL_ENGAGED_LIKE_SAMPLES",
+    "geometryMatrices": 30,
+    "interactionMatrices": 140,
+    "revealMatrices": 30,
+    "totalMatrices": 200
+  },
+  "trials": [
+    {
+      "width": 900,
+      "samples": 14,
+      "hover1200EqualsConfirm": true,
+      "leave1200EqualsConfirm": true,
+      "focus1200EqualsConfirm": true,
+      "hoverEqualsFocus": true,
+      "leaveEqualsBlur": true,
+      "engagedZ": 6,
+      "neutralZ": 3,
+      "baselineContaminated": true,
+      "classification": "SETTLED_ENDPOINTS_OBSERVED"
+    },
+    {
+      "width": 1280,
+      "samples": 14,
+      "hover1200EqualsConfirm": true,
+      "leave1200EqualsConfirm": true,
+      "focus1200EqualsConfirm": true,
+      "hoverEqualsFocus": true,
+      "leaveEqualsBlur": true,
+      "engagedZ": 6,
+      "neutralZ": 3,
+      "baselineContaminated": false,
+      "classification": "SETTLED_ENDPOINTS_OBSERVED"
+    }
+  ],
+  "endpointCandidate": {
+    "condition": "observed card subpixel width from 2*originX, rounded offsetHeight; fit after holdout, not independent",
+    "engagedXWidthRatios": [
+      -0.17,
+      -0.24,
+      0,
+      0.24,
+      0.17
+    ],
+    "engagedYHeightRatios": [
+      -0.03,
+      0.18,
+      -0.04,
+      0.16,
+      -0.04
+    ],
+    "engagedAngles": [
+      9,
+      -11,
+      0,
+      9.5,
+      6
+    ],
+    "neutralX": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "neutralYHeightRatios": [
+      -0.06,
+      0.15,
+      -0.11,
+      0.13,
+      -0.07
+    ],
+    "neutralAngles": [
+      6,
+      -8,
+      -3.5,
+      6.5,
+      3
+    ],
+    "maxEngagedXResidual": 0.00174,
+    "maxYResidual": 0,
+    "independentHoldout": "HOLD"
+  },
+  "reveal": {
+    "width": 900,
+    "samples": 6,
+    "scrollY": [
+      0,
+      8234,
+      8234,
+      8234,
+      8234,
+      8234
+    ],
+    "actualRelativeMs": [
+      0,
+      112.9,
+      378.4,
+      882.1,
+      1635.3,
+      1888.4
+    ],
+    "outerCardX": [
+      334.4,
+      334.4,
+      233.486,
+      18.8056,
+      0,
+      0
+    ],
+    "innerCardX": [
+      167.2,
+      167.2,
+      77.9327,
+      6.00211,
+      0,
+      0
+    ],
+    "hoverFlagsAllFalse": true,
+    "settledTwoSamples": true,
+    "classification": "SCROLL_REVEAL_OBSERVED_WITHOUT_HOVER; timeline implementation HOLD"
+  },
+  "limitations": "220 request cap reached. 430px snapshot slightly unsettled; all initial samples center z6 without card hover/focus flags, so neutral state not established. No media lifecycle retest."
+}

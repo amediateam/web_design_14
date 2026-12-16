@@ -56,7 +56,7 @@
   "currentStage": {
     "version": "3.0",
     "register": "evidence/v3/acceptance.json",
-    "status": "PARTIAL_PENDING_CI",
+    "status": "V3_LOCAL_ACCEPTED_ORIGINAL_PARITY_HOLD",
     "v2HistoricalAccepted": true
   }
 }

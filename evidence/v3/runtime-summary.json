@@ -1,0 +1,247 @@
+{
+  "source": {
+    "run": 49726984164,
+    "artifact": 16966720968,
+    "sha256": "84c8a7991f01c4361497fe021ca73451ce6d21bd7680363a640a37f4cce89f87",
+    "archiveVerified": true
+  },
+  "scope": {
+    "documents": 2,
+    "statuses": [
+      200,
+      200
+    ],
+    "viewports": [
+      1440,
+      1024,
+      390
+    ],
+    "snapshots": 12,
+    "allowedRequests": 250,
+    "blockedRequests": 18,
+    "stopped": null,
+    "resourceCompleteness": "HOLD_REQUEST_CAP_REACHED"
+  },
+  "typography": {
+    "declaredFamily": "\"ABC Diatype Bold\", \"ABC Diatype Bold Placeholder\", sans-serif",
+    "fontAssetIdentity": "HOLD",
+    "home": [
+      {
+        "width": 1440,
+        "size": 97,
+        "lineHeight": 88.27,
+        "weight": 700,
+        "spacing": -2.91,
+        "rect": [
+          84,
+          228,
+          1272,
+          176.53
+        ]
+      },
+      {
+        "width": 1024,
+        "size": 72,
+        "lineHeight": 65.52,
+        "weight": 700,
+        "spacing": -2.16,
+        "rect": [
+          32,
+          180,
+          960,
+          131.03
+        ]
+      },
+      {
+        "width": 390,
+        "size": 44,
+        "lineHeight": 40.04,
+        "weight": 700,
+        "spacing": -1.32,
+        "rect": [
+          20,
+          164,
+          350,
+          120.14
+        ]
+      }
+    ],
+    "cases": [
+      {
+        "width": 1440,
+        "size": 72,
+        "lineHeight": 72.72,
+        "spacing": -0.72,
+        "rect": [
+          301,
+          188,
+          838,
+          145.44
+        ]
+      },
+      {
+        "width": 1024,
+        "size": 52,
+        "lineHeight": 52.52,
+        "spacing": -0.52,
+        "rect": [
+          93,
+          140,
+          838,
+          105.03
+        ]
+      },
+      {
+        "width": 390,
+        "size": 36,
+        "lineHeight": 36.36,
+        "spacing": -0.36,
+        "rect": [
+          20,
+          124,
+          350,
+          72.72
+        ]
+      }
+    ]
+  },
+  "nav": [
+    {
+      "width": 1440,
+      "rect": [
+        214,
+        30,
+        1012,
+        68
+      ]
+    },
+    {
+      "width": 1024,
+      "rect": [
+        20,
+        30,
+        984,
+        60
+      ]
+    },
+    {
+      "width": 390,
+      "rect": [
+        16,
+        16,
+        358,
+        60
+      ]
+    }
+  ],
+  "photoWall": [
+    {
+      "width": 1440,
+      "top": [
+        0,
+        4192.95,
+        1440,
+        759.91
+      ],
+      "scroll700": [
+        0,
+        3492.95,
+        1440,
+        759.91
+      ]
+    },
+    {
+      "width": 1024,
+      "top": [
+        0,
+        3144.42,
+        1024,
+        538.05
+      ],
+      "scroll700": [
+        0,
+        2444.42,
+        1024,
+        538.05
+      ]
+    },
+    {
+      "width": 390,
+      "top": [
+        0,
+        2520.11,
+        390,
+        383.41
+      ],
+      "scroll700": [
+        0,
+        1820.11,
+        390,
+        383.41
+      ]
+    }
+  ],
+  "otherNamedMatches": {
+    "CaseCardFan": 0,
+    "LogoSwap": 0,
+    "RollButton": 0
+  },
+  "motion": {
+    "records": 55,
+    "durationCounts": [
+      {
+        "ms": 569.3988261835672,
+        "count": 1
+      },
+      {
+        "ms": 600,
+        "count": 23
+      },
+      {
+        "ms": 711.0508405462876,
+        "count": 1
+      },
+      {
+        "ms": 800,
+        "count": 1
+      },
+      {
+        "ms": 900,
+        "count": 21
+      },
+      {
+        "ms": 1800,
+        "count": 8
+      }
+    ],
+    "classification": "sampled active animations, not unique tracks",
+    "attribution": "HOLD"
+  },
+  "ctaHover": [
+    {
+      "path": "/",
+      "before": {
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "background": "rgb(247, 75, 147)"
+      },
+      "after250ms": {
+        "transform": "matrix(1.04791, 0, 0, 1.04791, 0, 0)",
+        "background": "rgb(238, 61, 136)"
+      },
+      "transition": "0.5s, 0.3s"
+    },
+    {
+      "path": "/case-studies",
+      "before": {
+        "transform": "none",
+        "background": "rgb(247, 75, 147)"
+      },
+      "after250ms": {
+        "transform": "none",
+        "background": "rgba(214, 48, 116, 0.996)"
+      },
+      "transition": "0s"
+    }
+  ],
+  "originalComponentAttribution": "HOLD"
+}

@@ -1,0 +1,91 @@
+{
+  "testedCommit": "db6c61aec282d6ad5f056ed0e74e8652aabe19bd",
+  "runs": [
+    {
+      "id": 49726920924,
+      "conclusion": "success",
+      "artifact": 16966960528
+    },
+    {
+      "id": 49726984038,
+      "conclusion": "success",
+      "job": 153183775058,
+      "artifact": 16966745920,
+      "sha256": "4dc2d5753d9d4ba8900b1d933f416adf430ec7f94904efcd627da4ee42f804a4",
+      "archiveVerified": true,
+      "unitPassed": 4,
+      "browserPassed": 79,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "modules": 57,
+      "browserDurationMs": 30247.533,
+      "suites": {
+        "componentLab": 12,
+        "layoutBoundaries": 6,
+        "responsive": 43,
+        "smoke": 18
+      }
+    }
+  ],
+  "baseline": {
+    "artifact": 16962357876,
+    "pngCompared": 42,
+    "byteIdentical": 42,
+    "pixelIdentical": 42
+  },
+  "geometry": {
+    "baselineAttachments": 42,
+    "labAttachments": 5,
+    "lab": [
+      {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "wallColumns": 2,
+        "png": [
+          390,
+          2745
+        ]
+      },
+      {
+        "viewport": 810,
+        "scrollWidth": 810,
+        "wallColumns": 2,
+        "png": [
+          810,
+          2303
+        ]
+      },
+      {
+        "viewport": 1199,
+        "scrollWidth": 1199,
+        "wallColumns": 2,
+        "png": [
+          1199,
+          2557
+        ]
+      },
+      {
+        "viewport": 1200,
+        "scrollWidth": 1200,
+        "wallColumns": 3,
+        "png": [
+          1200,
+          2396
+        ]
+      },
+      {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "wallColumns": 3,
+        "png": [
+          1440,
+          2405
+        ]
+      }
+    ],
+    "allLabSections": 4,
+    "labErrors": 0
+  },
+  "review": "Five new PNG decoded and contact sheet reviewed; no obvious overview blockers. No original pixel comparisons."
+}

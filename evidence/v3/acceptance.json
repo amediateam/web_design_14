@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "overall": "PARTIAL_PENDING_CI",
+  "overall": "V3_LOCAL_ACCEPTED_ORIGINAL_PARITY_HOLD",
   "baseline": {
     "commit": "4f15380ad851fb4170bf55da230ccc9f81c37b43",
     "browser": 67,
@@ -12,15 +12,15 @@
     "route": "/research/components",
     "components": 4,
     "authoredBrowserTests": 12,
-    "status": "PENDING_CI",
+    "status": "PASS_12_OF_12",
     "totalPlannedBrowserTests": 79,
     "totalPlannedUnitTests": 4
   },
   "original": {
     "source": "HOLD",
-    "motion": "HOLD",
-    "typography": "HOLD",
-    "geometry": "HOLD",
+    "motion": "PARTIAL_UNATTRIBUTED_SAMPLES",
+    "typography": "PARTIAL_COMPUTED_STYLES",
+    "geometry": "PARTIAL_PHOTOWALL_BOUNDS",
     "componentBehavior": "HOLD"
   },
   "deployment": "NOT_RUN",
@@ -28,5 +28,18 @@
     "localInitial": 49726920924,
     "localFinal": 49726984038,
     "publicObservation": 49726984164
+  },
+  "testedCommit": "db6c61aec282d6ad5f056ed0e74e8652aabe19bd",
+  "final": {
+    "browserPassed": 79,
+    "unitPassed": 4,
+    "geometry": 47,
+    "png": 47,
+    "protectedPngByteIdentical": 42,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "localArtifact": 16966745920,
+    "publicArtifact": 16966720968
   }
 }

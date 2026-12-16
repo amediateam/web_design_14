@@ -13,31 +13,31 @@
   "components": [
     {
       "name": "PhotoWall",
-      "original": "HTTP_200_FILENAME_ONLY",
+      "original": "HTTP_200_AND_NAMED_DOM_BOUNDS",
       "local": "selection grid",
       "originalBehavior": "HOLD",
-      "localAcceptance": "PENDING_CI"
+      "localAcceptance": "PASS_LOCAL_CI"
     },
     {
       "name": "CaseCardFan",
       "original": "HTTP_200_FILENAME_ONLY",
       "local": "manual keyboard-accessible case selector",
       "originalBehavior": "HOLD",
-      "localAcceptance": "PENDING_CI"
+      "localAcceptance": "PASS_LOCAL_CI"
     },
     {
       "name": "LogoSwap",
       "original": "REFERENCED_ONLY",
       "local": "manual synthetic wordmark cycling",
       "originalBehavior": "HOLD",
-      "localAcceptance": "PENDING_CI"
+      "localAcceptance": "PASS_LOCAL_CI"
     },
     {
       "name": "RollButton",
       "original": "REFERENCED_ONLY",
       "local": "CSS hover/focus link transition",
       "originalBehavior": "HOLD",
-      "localAcceptance": "PENDING_CI"
+      "localAcceptance": "PASS_LOCAL_CI"
     }
   ],
   "publicSurfaceObservations": [
@@ -58,8 +58,8 @@
       1200
     ],
     "lab": "independent scoped CSS",
-    "originalTypography": "HOLD",
-    "originalMotion": "HOLD"
+    "originalTypography": "PARTIAL_COMPUTED_STYLES",
+    "originalMotion": "PARTIAL_UNATTRIBUTED_SAMPLES"
   },
   "additionalRoutes": {
     "linkedOnly": 26,

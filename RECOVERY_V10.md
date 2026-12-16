@@ -9,3 +9,6 @@ V9 1280 card 0 hover x reaches 63.2548456% at 153.9ms and 99.2185862% at 608.3ms
 
 ## Refined CI numerical assertion correction
 49746050614 failed one new unit assertion: -15.079999999999998 versus -15.08 (IEEE754 representation). 53 unit passed, build/browser skipped. Change exact decimal equality to absolute error <1e-9; no model or evidence altered. New full CI required.
+
+## Cross-width normalized trajectory comparison
+Offline 33 outer-card normalized progress records using simultaneous box-shadow currentTime as a proxy, not transform time. 14 matched cross-width pairs within .2ms: seven focus (max progress delta .00392137) and seven blur (max .00972142). CSS 600ms bezier evaluated at proxy clock differs by max .07562463, MAE .03208120. Supports trajectory similarity in the two contexts, not exact easing or frame quantization. Refined full retest 49746206338 on 9360dd0f71e95b833cbdf11821c3f372b2c13f73 pending final evidence.

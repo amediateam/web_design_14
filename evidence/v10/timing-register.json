@@ -88,5 +88,25 @@
     "classification": "OBSERVED_CENTER_OUT_ORDER; exact delays and trigger clock HOLD"
   },
   "frozenClock": "REJECTED_AS_COMPLETE_REVEAL_MODEL",
-  "limitation": "Actual sampled first-change brackets, not exact animation start. Box-shadow timing must not be attributed to transform. No proof of frame quantization or scheduler."
+  "limitation": "Actual sampled first-change brackets, not exact animation start. Box-shadow timing must not be attributed to transform. No proof of frame quantization or scheduler.",
+  "crossWidth": {
+    "method": "Normalize outer card X by settled engaged X. Match snapshots by box-shadow currentTime within .2ms, not transform clock.",
+    "matchedPairs": 14,
+    "focus": {
+      "pairs": 7,
+      "maxProgressDelta": 0.003921366729610354,
+      "mean": 0.0012145053787811974
+    },
+    "blur": {
+      "pairs": 7,
+      "maxProgressDelta": 0.009721411600046803,
+      "mean": 0.003179565251169834
+    },
+    "cssClockCandidate": {
+      "records": 33,
+      "maximumAbsoluteProgressError": 0.07562462300058026,
+      "meanAbsoluteProgressError": 0.032081204755530966
+    },
+    "classification": "CROSS_WIDTH_NORMALIZED_SIMILARITY; exact transform clock/easing HOLD"
+  }
 }

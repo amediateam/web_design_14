@@ -29,7 +29,9 @@
   "runs": {
     "initial": 49745422886,
     "local": 49745483054,
-    "observation": 49745483348
+    "observation": 49745483348,
+    "refinedFailed": 49746050614,
+    "finalRetest": 49746206338
   },
   "initialCI": {
     "run": 49745483054,
@@ -50,5 +52,10 @@
     "unitFailed": 1,
     "browser": "NOT_RUN",
     "reason": "IEEE754 strict equality -15.079999999999998 vs -15.08"
+  },
+  "finalPending": {
+    "run": 49746206338,
+    "commit": "9360dd0f71e95b833cbdf11821c3f372b2c13f73",
+    "status": "PENDING_AT_CHECK"
   }
 }

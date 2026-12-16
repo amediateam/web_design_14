@@ -12,3 +12,6 @@ All 40 V8 geometry matrices report 600ms and cubic-bezier(.2,.7,.2,1). Maximum r
 
 ## Local CI defect
 Both initial runs failed exactly one new browser test waiting for exact accessible label State on wrapping select. 118/119 browser, 47/47 unit, build 77 modules PASS. Explicit aria-label on select and range added; existing test assertions retained. Full retest required. No original request.
+
+## Refined conditional endpoint integration
+Add endpointFit for measured 900/1280 only and calibratedSample for spread/engage/leave. The original frozen sample() is retained; unknown widths and reveal use labelled local hypothesis. Timeline duration remains a simulation, not observed exact clock. Additional unit and browser tests, total planned 120 browser/48 unit. Full CI required.

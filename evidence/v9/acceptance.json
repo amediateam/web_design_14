@@ -10,9 +10,9 @@
   "overall": "PARTIAL_PENDING_CI",
   "local": {
     "route": "/research/fan-v9",
-    "newBrowser": 4,
-    "newUnit": 5,
-    "status": "HOLD_ACCESSIBLE_NAME_RETEST"
+    "newBrowser": 5,
+    "newUnit": 6,
+    "status": "PENDING_REFINED_ENDPOINT_AND_ACCESSIBLE_NAME_CI"
   },
   "original": {
     "geometry": "FROZEN_SIZE_1_OF_6_NEUTRAL_STATE_UNAVAILABLE",

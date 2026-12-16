@@ -1,0 +1,51 @@
+{
+  "source": "16960604695",
+  "originalStaticShell": {
+    "standard": [
+      "/",
+      "/creators",
+      "/resources",
+      "/case-studies",
+      "/company",
+      "/partners/tiktok",
+      "/partners/youtube",
+      "/partners/pinterest",
+      "/partners/snapchat",
+      "/privacy",
+      "/terms",
+      "/cookie-policy"
+    ],
+    "focused": [
+      "/join",
+      "/join/brands"
+    ]
+  },
+  "localImplementation": {
+    "standard": "src/components/Layout.tsx",
+    "focused": "src/components/Layout.tsx",
+    "breakpoints": "src/styles/global.css"
+  },
+  "rules": [
+    {
+      "name": "Shell distinction",
+      "status": "STATIC_EVIDENCE",
+      "local": "Independent focused shell, research notice and home link retained"
+    },
+    {
+      "name": "810/1200 CSS thresholds",
+      "status": "STATIC_EVIDENCE",
+      "local": "Independent two-column tablet grid, not measured original geometry"
+    },
+    {
+      "name": "PhotoWall",
+      "status": "FILENAME_ONLY",
+      "local": "No mapping; HOLD"
+    },
+    {
+      "name": "CaseCardFan",
+      "status": "FILENAME_ONLY",
+      "local": "No mapping; HOLD"
+    }
+  ],
+  "runtimeParity": "HOLD"
+}

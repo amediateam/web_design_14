@@ -1,0 +1,830 @@
+{
+  "artifact": {
+    "id": 16960604695,
+    "sha256": "e020e3e1f3281701d409e9ea363825bb9db1659e1c65f43b0dccdeee26b00330",
+    "verified": true,
+    "run": 49716814803
+  },
+  "date": "2026-12-16T04:16:04.995Z",
+  "requests": 32,
+  "stopped": null,
+  "classification": "transcribed subset of verified artifact; not raw archive",
+  "documents": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 440459,
+      "sha256": "935019e409bc95d870e508f89f42482f9706697703baf8ae338475050b5469ca",
+      "framerMarkers": {
+        "generator": true,
+        "dataFramerName": true,
+        "dataFramerHydrate": true
+      },
+      "tagCounts": {
+        "h1": 2,
+        "h2": 14,
+        "nav": 2,
+        "main": 0,
+        "footer": 2,
+        "form": 0,
+        "button": 9,
+        "details": 0
+      },
+      "internalPathCount": 22,
+      "scriptRefCount": 23
+    },
+    {
+      "path": "/creators",
+      "status": 200,
+      "bytes": 295436,
+      "sha256": "1de280105aadff13cfc2ed00051929dd5d029d20d7fbde50e1a0a07636ecac8e",
+      "framerMarkers": {
+        "generator": true,
+        "dataFramerName": true,
+        "dataFramerHydrate": true
+      },
+      "tagCounts": {
+        "h1": 1,
+        "h2": 7,
+        "nav": 2,
+        "main": 0,
+        "footer": 2,
+        "form": 0,
+        "button": 2,
+        "details": 0
+      },
+      "internalPathCount": 14,
+      "scriptRefCount": 14
+    },
+    {
+      "path": "/resources",
+      "status": 200,
+      "bytes": 315592,
+      "sha256": "b897a04f032857910d0329cb1eb5666bf81ba23e33bac7caa4d5811d6ace75d0",
+      "framerMarkers": {
+        "generator": true,
+        "dataFramerName": true,
+        "dataFramerHydrate": true
+      },
+      "tagCounts": {
+        "h1": 0,
+        "h2": 1,
+        "nav": 2,
+        "main": 0,
+        "footer": 2,
+        "form": 0,
+        "button": 5,
+        "details": 0
+      },
+      "internalPathCount": 22,
+      "scriptRefCount": 12
+    },
+    {
+      "path": "/case-studies",
+      "status": 200,
+      "bytes": 283187,
+      "sha256": "919a0153cbcaa5be3f8a8d67fa8194f80f05aa4500f9ceab26791b2bb159d5a3",
+      "framerMarkers": {
+        "generator": true,
+        "dataFramerName": true,
+        "dataFramerHydrate": true
+      },
+      "tagCounts": {
+        "h1": 1,
+        "h2": 2,
+        "nav": 2,
+        "main": 0,
+        "footer": 2,
+        "form": 0,
+        "button": 14,
+        "details": 0
+      },
+      "internalPathCount": 23,
+      "scriptRefCount": 15
+    },
+    {
+      "path": "/company",
+      "status": 200,
+      "bytes": 427578,
+      "sha256": "733b9d244cb9c781b47137a4ed03d471f5721c9d7000dc89c33bee272f14829e",
+      "framerMarkers": {
+        "generator": true,
+        "dataFramerName": true,
+        "dataFramerHydrate": true
+      },
+      "tagCounts": {
+        "h1": 1,
+        "h2": 7,
+        "nav": 2,
+        "main": 0,
+        "footer": 2,
+        "form": 0,
+        "button": 0,
+        "details": 0
+      },
+      "internalPathCount": 13,
+      "scriptRefCount": 13
+    },
+    {
+      "path": "/join",
+      "status": 200,
+      "bytes": 147594,
+      "sha256": "6e3b44764ff8addd6fb317a21a4362ef9c756e273e8b908dec1e2a8193303b6c",
+      "framerMarkers": {
+        "generator": true,
+        "dataFramerName": true,
+        "dataFramerHydrate": true
+      },
+      "tagCounts": {
+        "h1": 1,
+        "h2": 3,
+        "nav": 0,
+        "main": 0,
+        "footer": 0,
+        "form": 0,
+        "button": 0,
+        "details": 0
+      },
+      "internalPathCount": 4,
+      "scriptRefCount": 11
+    },
+    {
+      "path": "/join/brands",
+      "status": 200,
+      "bytes": 135977,
+      "sha256": "1f4247193c5882c9a3112d038b5f587a1689ca7a498e91af8fbebdcbb5817264",
+      "framerMarkers": {
+        "generator": true,
+        "dataFramerName": true,
+        "dataFramerHydrate": true
+      },
+      "tagCounts": {
+        "h1": 1,
+        "h2": 0,
+        "nav": 0,
+        "main": 0,
+        "footer": 0,
+        "form": 0,
+        "button": 9,
+        "details": 0
+      },
+      "internalPathCount": 2,
+      "scriptRefCount": 13
+    },
+    {
+      "path": "/partners/tiktok",
+      "status": 200,
+      "bytes": 290841,
+      "sha256": "91bbbaac0464ab946cab743f203757ae61509662b7911847bdc606f116d14a64",
+      "framerMarkers": {
+        "generator": true,
+        "dataFramerName": true,
+        "dataFramerHydrate": true
+      },
+      "tagCounts": {
+        "h1": 1,
+        "h2": 3,
+        "nav": 2,
+        "main": 0,
+        "footer": 2,
+        "form": 0,
+        "button": 2,
+        "details": 0
+      },
+      "internalPathCount": 14,
+      "scriptRefCount": 16
+    },
+    {
+      "path": "/partners/youtube",
+      "status": 200,
+      "bytes": 303947,
+      "sha256": "54e34e0acb798dfe9c8063680a051780211ace7092b6e50d792f5be57ea34f95",
+      "framerMarkers": {
+        "generator": true,
+        "dataFramerName": true,
+        "dataFramerHydrate": true
+      },
+      "tagCounts": {
+        "h1": 1,
+        "h2": 21,
+        "nav": 2,
+        "main": 0,
+        "footer": 2,
+        "form": 0,
+        "button": 0,
+        "details": 0
+      },
+      "internalPathCount": 14,
+      "scriptRefCount": 18
+    },
+    {
+      "path": "/partners/pinterest",
+      "status": 200,
+      "bytes": 259780,
+      "sha256": "bffbc1b3303b112c805dcdf9a13aa41008d328d94723be38419ba34e6aee8a05",
+      "framerMarkers": {
+        "generator": true,
+        "dataFramerName": true,
+        "dataFramerHydrate": true
+      },
+      "tagCounts": {
+        "h1": 1,
+        "h2": 14,
+        "nav": 2,
+        "main": 0,
+        "footer": 2,
+        "form": 0,
+        "button": 0,
+        "details": 0
+      },
+      "internalPathCount": 14,
+      "scriptRefCount": 16
+    },
+    {
+      "path": "/partners/snapchat",
+      "status": 200,
+      "bytes": 240688,
+      "sha256": "801161f5aa6512787cceb7a826ae7cd7dd036868056f161b81a1091c2a2a0c0c",
+      "framerMarkers": {
+        "generator": true,
+        "dataFramerName": true,
+        "dataFramerHydrate": true
+      },
+      "tagCounts": {
+        "h1": 1,
+        "h2": 11,
+        "nav": 2,
+        "main": 0,
+        "footer": 2,
+        "form": 0,
+        "button": 0,
+        "details": 0
+      },
+      "internalPathCount": 14,
+      "scriptRefCount": 15
+    },
+    {
+      "path": "/privacy",
+      "status": 200,
+      "bytes": 284655,
+      "sha256": "abaacc9dda0a78d8575db2bf913e323cb70902f8253db39a20111e25bb42296e",
+      "framerMarkers": {
+        "generator": true,
+        "dataFramerName": true,
+        "dataFramerHydrate": true
+      },
+      "tagCounts": {
+        "h1": 1,
+        "h2": 28,
+        "nav": 4,
+        "main": 0,
+        "footer": 2,
+        "form": 0,
+        "button": 0,
+        "details": 0
+      },
+      "internalPathCount": 15,
+      "scriptRefCount": 14
+    },
+    {
+      "path": "/terms",
+      "status": 200,
+      "bytes": 435591,
+      "sha256": "9c21aa13bdc783a1bd8bc5ceda7374dd95e889bc835984662fbf55c53d903",
+      "framerMarkers": {
+        "generator": true,
+        "dataFramerName": true,
+        "dataFramerHydrate": true
+      },
+      "tagCounts": {
+        "h1": 1,
+        "h2": 24,
+        "nav": 4,
+        "main": 0,
+        "footer": 2,
+        "form": 0,
+        "button": 0,
+        "details": 0
+      },
+      "internalPathCount": 18,
+      "scriptRefCount": 14
+    },
+    {
+      "path": "/cookie-policy",
+      "status": 200,
+      "bytes": 214282,
+      "sha256": "f4a0cf996431d74a3ea9014f5d82d9e0c882d349dc311591d9431782cccc32d1",
+      "framerMarkers": {
+        "generator": true,
+        "dataFramerName": true,
+        "dataFramerHydrate": true
+      },
+      "tagCounts": {
+        "h1": 1,
+        "h2": 2,
+        "nav": 3,
+        "main": 0,
+        "footer": 2,
+        "form": 0,
+        "button": 0,
+        "details": 0
+      },
+      "internalPathCount": 14,
+      "scriptRefCount": 11
+    }
+  ],
+  "commonCssWidthConditions": [
+    "(max-width:1199.98px)",
+    "(max-width:1199px)",
+    "(max-width:809.98px)",
+    "(max-width:809px)",
+    "(min-width:1200px)",
+    "(min-width:810px)"
+  ],
+  "scripts": [
+    {
+      "name": "rolldown-runtime.Bi-D_2cA.mjs",
+      "status": 200,
+      "bytes": 244,
+      "sha256": "7d48d4b615c3c358e8f680a9f3c18dbde02e565848e8986462f8259b8f7c7daa",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "react.B_KxKi1n.mjs",
+      "status": 200,
+      "bytes": 145072,
+      "sha256": "b2dd7284b1bc5e17e9ba41377c6b9d97da222039792cc501e9a33db98d08e7e5",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "framer.C3QjYCMl.mjs",
+      "status": 200,
+      "bytes": 395492,
+      "sha256": "1749de3270e73e3d48b9345c07facbf77ecbac8dcfaba07e062dfe9a90395f9c",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "motion.C1cPawF-.mjs",
+      "status": 200,
+      "bytes": 155360,
+      "sha256": "c8141e2dcd920631f03b04997652266e1ddb89fafbcafbb28d287e7bcf1e7695",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "toplevel-deps.CXBSYnrO.mjs",
+      "status": 200,
+      "bytes": 301448,
+      "sha256": "f506340a2cda1b38a9dce53a098dee8a0871071c50cde09639b408aba43b6529",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "status": 200,
+      "bytes": 218195,
+      "sha256": "436646dc736adf26bd9f3418fe6802b658ddbb0cc58d5da8fa0762193a967ef4",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "HTgIxceDR.BWUMSU3J.mjs",
+      "status": 200,
+      "bytes": 8794,
+      "sha256": "0a60cdbf2dfad8f4e433b37c29f2de316a8ff3b51a6cf6e3156ae203c16a4431",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "Dh3TeeLsJ.BDNiaDgB.mjs",
+      "status": 200,
+      "bytes": 7375,
+      "sha256": "f562b760f7dc01dac7a3fc1279bdc917e09e9c12559293f6b17c67743f02c054",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "KuHFqJFo1.Bf-rRWxk.mjs",
+      "status": 200,
+      "bytes": 7375,
+      "sha256": "599d1b75fad5fa0994f7b067d08488fb8e17f66a44778000c37fbf41d278c883",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "kxYcLJ8Y_.DezvsONy.mjs",
+      "status": 200,
+      "bytes": 9818,
+      "sha256": "66294e8eaf3e8993e08c1b508bf6b043d8d075d3ff32473df04aac2a926c5ea2",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "lQ_dKgHn3.BwU3vRpA.mjs",
+      "status": 200,
+      "bytes": 9842,
+      "sha256": "ca3b73ea59e235db7cde05a167ff045c13d940d5b0180a4b5ba9f99ccae8e4c3",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "Nm_TxnB9I.CKi-WcSL.mjs",
+      "status": 200,
+      "bytes": 9851,
+      "sha256": "bdbe7f43b674f046d30dbd0082c95e7620da43d550feef13f8742e4eccfb7cb9",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "PhotoWall.Ct_xHOOy.mjs",
+      "status": 200,
+      "bytes": 13351,
+      "sha256": "911effe433117137f60a34694b7ef4344c76321c41806dc7f13d6e0f197cda67",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "cwZ9duXC_.Dklw8Q4h.mjs",
+      "status": 200,
+      "bytes": 7380,
+      "sha256": "da3616e170300811699731b12bca08dc93f97eea9b47efd08b43e571ca721e94",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "uNRVNQ5v7.DlFQUdJF.mjs",
+      "status": 200,
+      "bytes": 9843,
+      "sha256": "e3140c05793cb57c758bcded4511721d2e76286166aa082f87b0cc6811fcbfdf",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "fTuVnAa_l.w7XOBeYy.mjs",
+      "status": 200,
+      "bytes": 9836,
+      "sha256": "1ec9bd0e1f2b3911b22bfddedab2b1e90f3871554d54acc0f185b4a3fc8e80a0",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "nQRNHZkwD.BA3im812.mjs",
+      "status": 200,
+      "bytes": 9836,
+      "sha256": "f548485088e4dacdd04a25ec39ce017c5249fad139a26ef6db01fee912a07015",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "CaseCardFan.BUFV1qGl.mjs",
+      "status": 200,
+      "bytes": 8278,
+      "sha256": "fb452d3e4f9760a5a92c4ecda1a445f9affdf0ff8bbba30925689787f6ef9a31",
+      "classification": "HTTP_METADATA"
+    },
+    {
+      "name": "LogoSwap.1dp1-JfE.mjs",
+      "status": null,
+      "bytes": null,
+      "sha256": null,
+      "classification": "REFERENCED_ONLY"
+    },
+    {
+      "name": "RollButton.Bl-b8Abt.mjs",
+      "status": null,
+      "bytes": null,
+      "sha256": null,
+      "classification": "REFERENCED_ONLY"
+    },
+    {
+      "name": "Kfji_7csV.Dp4uIX1T.mjs",
+      "status": null,
+      "bytes": null,
+      "sha256": null,
+      "classification": "REFERENCED_ONLY"
+    },
+    {
+      "name": "augiA20Il.iBuyFrWd.mjs",
+      "status": null,
+      "bytes": null,
+      "sha256": null,
+      "classification": "REFERENCED_ONLY"
+    }
+  ],
+  "edges": [
+    {
+      "from": "react.B_KxKi1n.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "framer.C3QjYCMl.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "framer.C3QjYCMl.mjs",
+      "to": "react.B_KxKi1n.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "framer.C3QjYCMl.mjs",
+      "to": "motion.C1cPawF-.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "motion.C1cPawF-.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "motion.C1cPawF-.mjs",
+      "to": "react.B_KxKi1n.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "toplevel-deps.CXBSYnrO.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "toplevel-deps.CXBSYnrO.mjs",
+      "to": "react.B_KxKi1n.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "toplevel-deps.CXBSYnrO.mjs",
+      "to": "motion.C1cPawF-.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "toplevel-deps.CXBSYnrO.mjs",
+      "to": "framer.C3QjYCMl.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "react.B_KxKi1n.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "motion.C1cPawF-.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "framer.C3QjYCMl.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "HTgIxceDR.BWUMSU3J.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "Dh3TeeLsJ.BDNiaDgB.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "KuHFqJFo1.Bf-rRWxk.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "kxYcLJ8Y_.DezvsONy.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "lQ_dKgHn3.BwU3vRpA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "Nm_TxnB9I.CKi-WcSL.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "PhotoWall.Ct_xHOOy.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "cwZ9duXC_.Dklw8Q4h.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "uNRVNQ5v7.DlFQUdJF.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "fTuVnAa_l.w7XOBeYy.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "nQRNHZkwD.BA3im812.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "CaseCardFan.BUFV1qGl.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "LogoSwap.1dp1-JfE.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "RollButton.Bl-b8Abt.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "Kfji_7csV.Dp4uIX1T.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "zSy8-PjKaVFKJbIs2RA_YqucavsqTfENC8QrHwQ1fBo.CbB1aPPI.mjs",
+      "to": "augiA20Il.iBuyFrWd.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "HTgIxceDR.BWUMSU3J.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "HTgIxceDR.BWUMSU3J.mjs",
+      "to": "react.B_KxKi1n.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "HTgIxceDR.BWUMSU3J.mjs",
+      "to": "motion.C1cPawF-.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "HTgIxceDR.BWUMSU3J.mjs",
+      "to": "framer.C3QjYCMl.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "Dh3TeeLsJ.BDNiaDgB.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "Dh3TeeLsJ.BDNiaDgB.mjs",
+      "to": "framer.C3QjYCMl.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "KuHFqJFo1.Bf-rRWxk.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "KuHFqJFo1.Bf-rRWxk.mjs",
+      "to": "framer.C3QjYCMl.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "kxYcLJ8Y_.DezvsONy.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "kxYcLJ8Y_.DezvsONy.mjs",
+      "to": "framer.C3QjYCMl.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "lQ_dKgHn3.BwU3vRpA.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "lQ_dKgHn3.BwU3vRpA.mjs",
+      "to": "framer.C3QjYCMl.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "Nm_TxnB9I.CKi-WcSL.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "Nm_TxnB9I.CKi-WcSL.mjs",
+      "to": "framer.C3QjYCMl.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "PhotoWall.Ct_xHOOy.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "PhotoWall.Ct_xHOOy.mjs",
+      "to": "react.B_KxKi1n.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "PhotoWall.Ct_xHOOy.mjs",
+      "to": "motion.C1cPawF-.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "PhotoWall.Ct_xHOOy.mjs",
+      "to": "framer.C3QjYCMl.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "cwZ9duXC_.Dklw8Q4h.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "cwZ9duXC_.Dklw8Q4h.mjs",
+      "to": "framer.C3QjYCMl.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "uNRVNQ5v7.DlFQUdJF.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "uNRVNQ5v7.DlFQUdJF.mjs",
+      "to": "framer.C3QjYCMl.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "fTuVnAa_l.w7XOBeYy.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "fTuVnAa_l.w7XOBeYy.mjs",
+      "to": "framer.C3QjYCMl.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "nQRNHZkwD.BA3im812.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "nQRNHZkwD.BA3im812.mjs",
+      "to": "framer.C3QjYCMl.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "CaseCardFan.BUFV1qGl.mjs",
+      "to": "rolldown-runtime.Bi-D_2cA.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "CaseCardFan.BUFV1qGl.mjs",
+      "to": "react.B_KxKi1n.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "CaseCardFan.BUFV1qGl.mjs",
+      "to": "motion.C1cPawF-.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    },
+    {
+      "from": "CaseCardFan.BUFV1qGl.mjs",
+      "to": "framer.C3QjYCMl.mjs",
+      "confidence": "LEXICAL_CANDIDATE"
+    }
+  ],
+  "linkedNotFetched": [
+    "/case-studies/cheerios-takes-the-lead-as-1-healthy-cereal-option-with-the-help-of-creators",
+    "/case-studies/how-dr-oetker-drove-5x-the-industry-benchmark-for-story-views",
+    "/case-studies/how-ikea-drove-in-store-traffic-and-decreased-the-cost-per-visit-by-40",
+    "/case-studies/how-philips-hue-lit-up-social-media-feeds-and-inspired-consumers-to-personalize-their-space",
+    "/case-studies/how-royale-drove-coupon-downloads-for-a-product-launch-using-creator-marketing",
+    "/case-studies/how-sephora-launched-a-diwali-campaign-achieving-96-positive-sentiment",
+    "/case-studies/infiniti-increases-brand-affinity-by-19-points-by-partnering-with-local-creators",
+    "/case-studies/mcdonalds-drives-awareness-for-summer-drink-days",
+    "/case-studies/the-holiday-creator-campaign-that-made-flex-seal-the-most-loved-brand-among-its-competitors",
+    "/creator-marketing-summit",
+    "/creator-signals",
+    "/culture-calendar",
+    "/events/webinar/whats-your-brands-cultural-archetype",
+    "/fr/privacy-policy",
+    "/fr/terms",
+    "/join/talent-agencies",
+    "/pricing",
+    "/resources/adweek-2025-tech-stack-2x-award-winner",
+    "/resources/paid-ceo-bryan-gold-named-judge-2026-canadian-marketing-association-awards",
+    "/resources/paid-ceo-bryan-gold-named-judge-2026-digiday-media-awards",
+    "/resources/paid-earns-premier-creative-badge-tiktok-marketing-partners-program",
+    "/resources/paid-named-overall-influencer-marketing-company-of-the-year-2026-martech-breakthrough-awards",
+    "/resources/paid-partners-with-pinterest-to-connect-brands-with-consumers-through-creator-le",
+    "/resources/paid-recognized-for-best-use-of-ai-in-influencer-marketing-2026-global-influencer-marketing-awards",
+    "/terms-creator",
+    "/terms_creator"
+  ]
+}

@@ -2,18 +2,15 @@
   "version": "2.0",
   "overall": "PARTIAL",
   "routeEvidence": {
-    "status": "OBSERVED_V1",
-    "count": 14
+    "status": "HTTP_METADATA_PASS",
+    "count": 14,
+    "additionalLinkedOnly": 26
   },
   "framerCdn": "OBSERVED",
   "originalStack": {
-    "status": "PARTIAL",
-    "observed": [
-      "React",
-      "Framer",
-      "Motion",
-      "Rolldown filenames"
-    ],
+    "status": "FRAMER_MARKERS_PASS",
+    "react": "FILENAME_INDICATOR",
+    "rolldown": "FILENAME_INDICATOR",
     "vite": "HOLD"
   },
   "sourceMaps": {
@@ -24,9 +21,23 @@
   },
   "bundles": {
     "status": "METADATA_PASS_SAMPLED",
-    "verified": 7
+    "verified": 18,
+    "referencedOnly": 4
   },
-  "moduleGraph": "HOLD",
+  "moduleGraph": {
+    "status": "LEXICAL_CANDIDATES",
+    "edges": 60,
+    "originalSourceGraph": "HOLD"
+  },
+  "responsive": {
+    "status": "STATIC_THRESHOLDS_OBSERVED",
+    "thresholds": [
+      810,
+      1200
+    ],
+    "local": "PENDING_CI",
+    "originalGeometry": "HOLD"
+  },
   "visualParity": "HOLD",
   "apiContracts": "HOLD",
   "build": "PASS_V1",

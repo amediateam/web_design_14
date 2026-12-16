@@ -1,0 +1,52 @@
+{
+  "sources": [
+    16976371829,
+    16977805972
+  ],
+  "frames": 374,
+  "matrices": 1870,
+  "method": "Normalize each card Y residual by measured initial/final Y. Pooled least-squares fit on all frames, shared model and per-group delay d+s*abs(i-2). Action-relative times. Rates in inverse seconds.",
+  "models": {
+    "exp": [
+      16.732610406666076,
+      80.25277791368242,
+      4.910605767577382
+    ],
+    "weibull": [
+      8.484099134091267,
+      80.09852684443334,
+      4.636307226330099,
+      1.0840850840414873
+    ],
+    "critical": [
+      -41.94297422518836,
+      80.12057695273872,
+      7.895558405350219
+    ],
+    "over": [
+      -11.204978307304993,
+      80.02790504671954,
+      5.133205838075964,
+      23.417417616997383
+    ]
+  },
+  "errors": {
+    "exp": {
+      "mae": 0.0023440868526345385,
+      "max": 0.040991193128401826
+    },
+    "weibull": {
+      "mae": 0.001575280456764384,
+      "max": 0.0159681697612718
+    },
+    "critical": {
+      "mae": 0.004136962601959728,
+      "max": 0.05022560536765497
+    },
+    "over": {
+      "mae": 0.0013723364144288164,
+      "max": 0.013106073128257067
+    }
+  },
+  "classification": "CALIBRATION_ONLY; exact physical parameters and original clock HOLD"
+}

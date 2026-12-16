@@ -1,0 +1,227 @@
+{
+  "baseline": "ff89ba462e750fba0c9bcff108d38279e86f78d9",
+  "widths": [
+    375,
+    400,
+    485,
+    515,
+    650,
+    735,
+    1010,
+    1150,
+    1290,
+    1580
+  ],
+  "predictions": [
+    {
+      "width": 375,
+      "tier": 0,
+      "padding": 20,
+      "C": 335,
+      "cardWidth": 227.8,
+      "pitch": 125.29000000000002,
+      "p": 32,
+      "logo": 30.753000000000004,
+      "media": 172.9,
+      "label": 19.2,
+      "gaps": 40,
+      "cardHeight": 326.853,
+      "stageHeight": 430.853
+    },
+    {
+      "width": 400,
+      "tier": 0,
+      "padding": 20,
+      "C": 360,
+      "cardWidth": 244.8,
+      "pitch": 134.64000000000001,
+      "p": 32,
+      "logo": 33.048,
+      "media": 190.84444444444446,
+      "label": 19.2,
+      "gaps": 40,
+      "cardHeight": 347.0924444444444,
+      "stageHeight": 451.0924444444444
+    },
+    {
+      "width": 485,
+      "tier": 0,
+      "padding": 20,
+      "C": 445,
+      "cardWidth": 302.6,
+      "pitch": 166.43000000000004,
+      "p": 32,
+      "logo": 40,
+      "media": 251.85555555555558,
+      "label": 19.2,
+      "gaps": 40,
+      "cardHeight": 415.0555555555556,
+      "stageHeight": 519.0555555555557
+    },
+    {
+      "width": 515,
+      "tier": 0,
+      "padding": 20,
+      "C": 475,
+      "cardWidth": 320,
+      "pitch": 176,
+      "p": 32,
+      "logo": 40,
+      "media": 270.22222222222223,
+      "label": 19.2,
+      "gaps": 40,
+      "cardHeight": 433.4222222222222,
+      "stageHeight": 537.4222222222222
+    },
+    {
+      "width": 650,
+      "tier": 0,
+      "padding": 20,
+      "C": 610,
+      "cardWidth": 320,
+      "pitch": 176,
+      "p": 32,
+      "logo": 40,
+      "media": 270.22222222222223,
+      "label": 19.2,
+      "gaps": 40,
+      "cardHeight": 433.4222222222222,
+      "stageHeight": 537.4222222222222
+    },
+    {
+      "width": 735,
+      "tier": 1,
+      "padding": 20,
+      "C": 695,
+      "cardWidth": 210.60606060606062,
+      "pitch": 139,
+      "p": 20,
+      "logo": 29.48484848484849,
+      "media": 180.08417508417511,
+      "label": 19.2,
+      "gaps": 28,
+      "cardHeight": 296.7690235690236,
+      "stageHeight": 432.7690235690236
+    },
+    {
+      "width": 1010,
+      "tier": 1,
+      "padding": 32,
+      "C": 946,
+      "cardWidth": 286.6666666666667,
+      "pitch": 189.2,
+      "p": 20,
+      "logo": 40.13333333333334,
+      "media": 260.3703703703704,
+      "label": 19.2,
+      "gaps": 28,
+      "cardHeight": 387.7037037037037,
+      "stageHeight": 523.7037037037037
+    },
+    {
+      "width": 1150,
+      "tier": 2,
+      "padding": 32,
+      "C": 1086,
+      "cardWidth": 293.5135135135135,
+      "pitch": 217.2,
+      "p": 32,
+      "logo": 41.09189189189189,
+      "media": 242.26426426426426,
+      "label": 19.2,
+      "gaps": 40,
+      "cardHeight": 406.55615615615613,
+      "stageHeight": 542.5561561561561
+    },
+    {
+      "width": 1290,
+      "tier": 2,
+      "padding": 64,
+      "C": 1162,
+      "cardWidth": 314.05405405405406,
+      "pitch": 232.4,
+      "p": 32,
+      "logo": 43.96756756756757,
+      "media": 263.945945945946,
+      "label": 19.2,
+      "gaps": 40,
+      "cardHeight": 431.11351351351357,
+      "stageHeight": 567.1135135135136
+    },
+    {
+      "width": 1580,
+      "tier": 2,
+      "padding": 64,
+      "C": 1272,
+      "cardWidth": 343.78378378378375,
+      "pitch": 254.4,
+      "p": 32,
+      "logo": 48,
+      "media": 295.32732732732734,
+      "label": 19.2,
+      "gaps": 40,
+      "cardHeight": 466.5273273273273,
+      "stageHeight": 602.5273273273274
+    }
+  ],
+  "criteria": {
+    "geometry": 0.05,
+    "height": 0.05,
+    "children": 0.05,
+    "normalizedResidualMax": 0.05
+  },
+  "motion": {
+    "width": 1280,
+    "scrollSteps": [
+      1.4,
+      0.65,
+      0.3
+    ],
+    "nominalActionsMs": [
+      150,
+      500,
+      850
+    ],
+    "clock": "second scroll action relative, no post-holdout clock fit",
+    "models": {
+      "exp": [
+        16.732610406666076,
+        80.25277791368242,
+        4.910605767577382
+      ],
+      "weibull": [
+        8.484099134091267,
+        80.09852684443334,
+        4.636307226330099,
+        1.0840850840414873
+      ],
+      "critical": [
+        -41.94297422518836,
+        80.12057695273872,
+        7.895558405350219
+      ],
+      "over": [
+        -11.204978307304993,
+        80.02790504671954,
+        5.133205838075964,
+        23.417417616997383
+      ]
+    },
+    "groupIndex": [
+      2,
+      1,
+      0,
+      1,
+      2
+    ],
+    "primary": "over",
+    "quantizationCandidates": [
+      0,
+      1,
+      16.666666666666668
+    ],
+    "activationRequired": true,
+    "score": "normalized Y residual from observed initial/final matrices, all five cards and all frames; no score on inactive trace; endpoint final stability required"
+  },
+  "rule": "No refit before scoring. Original clock, mass and scheduler not identifiable from model fit."
+}

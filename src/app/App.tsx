@@ -18,6 +18,7 @@ const FanGeometry = lazy(() => import('../pages/FanGeometry'));
 const ConstraintLab = lazy(() => import('../pages/ConstraintLab'));
 const LayoutV12 = lazy(() => import('../pages/LayoutV12'));
 const HeightLab = lazy(() => import('../pages/HeightLab'));
+const ProgressLab = lazy(() => import('../pages/ProgressLab'));
 const NotFound = lazy(() => import('../pages/NotFound'));
 export default function App() {
  return <Layout><Suspense fallback={<p role="status" className="container">Loading page…</p>}><Routes>
@@ -33,5 +34,6 @@ export default function App() {
  <Route path="/research/fan-v11" element={<ConstraintLab/>}/>
  <Route path="/research/fan-v12" element={<LayoutV12/>}/>
  <Route path="/research/fan-v13" element={<HeightLab/>}/>
+ <Route path="/research/fan-v14" element={<ProgressLab/>}/>
  <Route path="*" element={<NotFound/>}/></Routes></Suspense></Layout>;
 }

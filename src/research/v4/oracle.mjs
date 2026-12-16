@@ -2,7 +2,7 @@ import profiles from './profiles.json' with {type:'json'};
 export const calibration=Object.freeze(profiles.map(p=>Object.freeze({...p})));
 export function resolveProfile(width){
  if(!Number.isFinite(width)||width<=0)throw new RangeError('positive finite width required');
- const exact=calibration.find(p=>p.width===width);if(exact)return {...exact,classification:'V3_CALIBRATION'};
+ const exact=calibration.find(p=>p.width===width);if(exact)return {...exact,classification:[810,1200].includes(width)?'V4_OBSERVED':'V3_CALIBRATION'};
  const lo=calibration.findLast(p=>p.width<width),hi=calibration.find(p=>p.width>width);
  if(!lo||!hi){const p=lo??hi;return {...p,width,classification:'CLAMPED_HYPOTHESIS'};}
  const f=(width-lo.width)/(hi.width-lo.width);const out={width,classification:'INTERPOLATED_HYPOTHESIS'};

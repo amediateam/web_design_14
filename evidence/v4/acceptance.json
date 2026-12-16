@@ -11,17 +11,18 @@
   },
   "newLab": {
     "route": "/research/integration",
-    "newBrowser": 9,
-    "newUnit": 4,
-    "status": "PENDING_CI"
+    "newBrowser": 10,
+    "newUnit": 6,
+    "status": "PENDING_REFINED_CI"
   },
   "original": {
-    "typography": "CALIBRATION_ONLY",
-    "nav": "SIX_HISTORICAL_GEOMETRY_PAIRS",
-    "photoWallInner": "HOLD",
-    "motionTargets": "TAG_GROUPS_ONLY",
+    "typography": "FIVE_MEASURED_WIDTHS_NO_UNUSED_HOLDOUT",
+    "nav": "FIXED_ANCESTOR_20_SAMPLES",
+    "photoWallInner": "PARTIAL_40_CAPPED_MEDIA_PER_SAMPLE",
+    "motionTargets": "28_ROUTE_DOM_PATH_CANDIDATES",
     "source": "HOLD",
-    "visualParity": "HOLD"
+    "visualParity": "HOLD",
+    "namedComponentBehavior": "HOLD"
   },
   "deployment": "NOT_RUN"
 }

@@ -1,0 +1,122 @@
+{
+  "artifact": 16966328656,
+  "run": 49727762968,
+  "sha256": "d1c67b6369923eadc53df0b74fd21ab58ee5c6166f54d6709dc3f535763d5b7a",
+  "archiveVerified": true,
+  "http": [
+    200,
+    200
+  ],
+  "samples": 20,
+  "requests": {
+    "allowed": 250,
+    "blocked": 51,
+    "restriction": null
+  },
+  "nav": {
+    "fixedAncestorSamples": 20,
+    "navPosition": "relative",
+    "ancestorPosition": "fixed",
+    "top": "0px"
+  },
+  "wall": {
+    "samples": 12,
+    "visibleDescendants": 251,
+    "mediaSampleCap": 40,
+    "mediaPerSample": 40,
+    "mediaRecords": 480,
+    "tagCountsPerSample": {
+      "video": 26,
+      "img": 14
+    },
+    "topTo600ExactRelativeRects": 160,
+    "phase150To600ExactRelativeRects": 160,
+    "innerOverflow": "hidden",
+    "outerOverflow": "visible",
+    "intersectingRectangles": 24,
+    "limitations": "40 cap reached; visible means nonzero rect and CSS visibility, not viewport intersection; no full media completeness or motion proof"
+  },
+  "motion": {
+    "records": 213,
+    "routeDomPathCandidates": 28,
+    "routeDomPathDurationCandidates": 62,
+    "insideWall": 0,
+    "identity": "DOM path is contextual, not unique animation track"
+  },
+  "cta": {
+    "home": {
+      "nominalMs": [
+        0,
+        100,
+        250,
+        500,
+        750
+      ],
+      "scale": [
+        1,
+        1.03628,
+        1.0474,
+        1.04004,
+        1.04
+      ],
+      "durationMs": [
+        500,
+        300
+      ],
+      "hoverEasing": [
+        "cubic-bezier(0.18, 1.9, 0.4, 1)",
+        "cubic-bezier(0.2, 0.7, 0.2, 1)"
+      ]
+    },
+    "cases": {
+      "transform": "none",
+      "transition": "0s",
+      "attribution": "HOLD"
+    }
+  },
+  "named": {
+    "PhotoWall": 1,
+    "CaseCardFan": 0,
+    "LogoSwap": 0,
+    "RollButton": 0
+  },
+  "holdout": [
+    {
+      "width": 810,
+      "predicted": [
+        62.548895899053626,
+        46.5993690851735,
+        485.85290220820184
+      ],
+      "observed": [
+        72,
+        52,
+        547.7
+      ],
+      "absoluteErrors": [
+        9.4511,
+        5.4006,
+        61.8471
+      ]
+    },
+    {
+      "width": 1200,
+      "predicted": [
+        82.57692307692308,
+        60.46153846153846,
+        631.9138461538461
+      ],
+      "observed": [
+        97,
+        72,
+        631.91
+      ],
+      "absoluteErrors": [
+        14.4231,
+        11.5385,
+        0.0038
+      ]
+    }
+  ],
+  "holdoutDecision": "V3 linear candidate rejected; these two widths now calibration; no independent validation of intermediate model"
+}

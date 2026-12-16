@@ -11,6 +11,17 @@
     "navY": 16
   },
   {
+    "width": 810,
+    "homeSize": 72,
+    "casesSize": 52,
+    "homeWidth": 746,
+    "casesWidth": 746,
+    "wallHeight": 547.7,
+    "navWidth": 770,
+    "navHeight": 60,
+    "navY": 30
+  },
+  {
     "width": 1024,
     "homeSize": 72,
     "casesSize": 52,
@@ -19,6 +30,17 @@
     "wallHeight": 538.05,
     "navWidth": 984,
     "navHeight": 60,
+    "navY": 30
+  },
+  {
+    "width": 1200,
+    "homeSize": 97,
+    "casesSize": 72,
+    "homeWidth": 1072,
+    "casesWidth": 838,
+    "wallHeight": 631.91,
+    "navWidth": 1012,
+    "navHeight": 68,
     "navY": 30
   },
   {

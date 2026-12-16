@@ -1,0 +1,90 @@
+{
+  "run": 49734190967,
+  "artifact": 16969745654,
+  "sha256": "e4524c5c02389d032a7fc47d833784991d53c70a81e69a8436c4a290c9513737",
+  "jsonSha256": "82e012d12f93e44483710a690b8d35c7814781a040fda1f650b8b6177eb28fb2",
+  "crc": "PASS",
+  "http": 200,
+  "requests": {
+    "allowed": 168,
+    "blocked": 3,
+    "mediaAllowed": 4,
+    "mediaResponses": 0,
+    "mediaFailures": {
+      "r2.vidzflow.com:net::ERR_BLOCKED_BY_ORB": 4
+    },
+    "restriction": null
+  },
+  "events": {
+    "loadstart": 60,
+    "waiting": 4,
+    "error": 4,
+    "pause": 4,
+    "total": 72
+  },
+  "samples": [
+    {
+      "ms": 1146.5,
+      "scrollY": 3031,
+      "relativeFirstX": -2634.080078125,
+      "videos": 4,
+      "readyState": 0,
+      "networkState": 1,
+      "error": null,
+      "currentTime": 0,
+      "paused": true
+    },
+    {
+      "ms": 1652.199999999997,
+      "scrollY": 3031,
+      "relativeFirstX": -2634.080078125,
+      "videos": 4,
+      "readyState": 0,
+      "networkState": 3,
+      "error": 4,
+      "currentTime": 0,
+      "paused": true
+    },
+    {
+      "ms": 2655.7999999999884,
+      "scrollY": 3031,
+      "relativeFirstX": -2634.080078125,
+      "videos": 4,
+      "readyState": 0,
+      "networkState": 3,
+      "error": 4,
+      "currentTime": 0,
+      "paused": true
+    },
+    {
+      "ms": 4160.099999999991,
+      "scrollY": 3031,
+      "relativeFirstX": -2634.080078125,
+      "videos": 4,
+      "readyState": 0,
+      "networkState": 3,
+      "error": 4,
+      "currentTime": 0,
+      "paused": true
+    },
+    {
+      "ms": 6163.899999999994,
+      "scrollY": 3031,
+      "relativeFirstX": -2634.080078125,
+      "videos": 4,
+      "readyState": 0,
+      "networkState": 3,
+      "error": 4,
+      "currentTime": 0,
+      "paused": true
+    }
+  ],
+  "actualSpanMs": 5017.4,
+  "videoObservations": 20,
+  "relativeFirstXRange": 0,
+  "classification": "BROWSER_ORB_FAILURE_OBSERVED_NO_ORIGIN_HTTP_STATUS",
+  "playback": "HOLD",
+  "synchronization": "HOLD",
+  "motion": "NOT_REJECTED_STATIC_NULL_IN_UNLOADED_ENVIRONMENT",
+  "note": "Ordinary media requests were permitted, but Chromium rejected four via ORB. No bypass, direct media fetch, forced playback or retry. Events include all observed document video events, not unique elements."
+}

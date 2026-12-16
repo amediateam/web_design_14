@@ -1,0 +1,29 @@
+{
+  "run": 49734190887,
+  "job": 153207195983,
+  "testedCommit": "2eebf29060bde81a0e32944334b39dd191d80312",
+  "artifact": 16969547361,
+  "bytes": 7727862,
+  "sha256": "021e90a46bd2e45385959359c150258fa13882ed21b5f6eb8706a04d9a946404",
+  "reportSha256": "86d05f92de305cc17f948a938b7371577f9277ec371c731999aae8ad63038d1c",
+  "crc": "PASS",
+  "conclusion": "success",
+  "browserPassed": 115,
+  "unitPassed": 42,
+  "failed": 0,
+  "skipped": 0,
+  "flaky": 0,
+  "modules": 74,
+  "geometry": {
+    "historical": 62,
+    "new": 3,
+    "total": 65
+  },
+  "png": {
+    "decoded": 65,
+    "protectedV7": 62,
+    "byteIdentical": 62,
+    "new": 3
+  },
+  "review": "All three new synthetic fan previews inspected on contact sheet; mobile cards intentionally clipped, selection controls visible. Overview only, no original pixel comparison."
+}

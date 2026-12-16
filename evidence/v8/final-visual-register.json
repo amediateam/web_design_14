@@ -1,0 +1,51 @@
+{
+  "artifact": 16969547361,
+  "rows": [
+    {
+      "viewport": 390,
+      "png": [
+        390,
+        1734
+      ],
+      "path": "test-results/fan-v8-V8-fan-lab-390/v8.png",
+      "sha256": "de03f93b969471a8f5ace209fc24ad2b53a6001dfd22c8b57f393352b760eb6a",
+      "fanWidth": 332,
+      "fanHeight": 270,
+      "cards": 5,
+      "overflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 1024,
+      "png": [
+        1024,
+        1787
+      ],
+      "path": "test-results/fan-v8-V8-fan-lab-1024/v8.png",
+      "sha256": "99c642dfc099d24c93121b2fb7a04109f3f08d8add1a52ec81c92cec150ee0a1",
+      "fanWidth": 933.0625,
+      "fanHeight": 430,
+      "cards": 5,
+      "overflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 1440,
+      "png": [
+        1440,
+        1805
+      ],
+      "path": "test-results/fan-v8-V8-fan-lab-1440/v8.png",
+      "sha256": "c4b07278076ae45d7887df0c860471c8281396c2ec1a626fc2cc81e06371d0f1",
+      "fanWidth": 1130,
+      "fanHeight": 430,
+      "cards": 5,
+      "overflow": 0,
+      "errors": [],
+      "status": "PASS"
+    }
+  ],
+  "review": "All three new synthetic fan previews inspected on contact sheet; mobile cards intentionally clipped, selection controls visible. Overview only, no original pixel comparison."
+}

@@ -34,6 +34,15 @@
   "runs": {
     "failedInitial": 49731322555,
     "local": 49731379859,
-    "holdout": 49731379688
+    "holdout": 49731379688,
+    "period": 49731578530,
+    "refined": 49731686759
+  },
+  "initial": {
+    "run": 49731379859,
+    "artifact": 16968880409,
+    "sha256": "e28d0d4120bf25472554ee0f4a9652b07fa3510f09532bcbd232862973470ab4",
+    "browserPassed": 101,
+    "protectedByteIdentical": 56
   }
 }

@@ -14,5 +14,121 @@
   },
   "classification": "arithmetic candidate, not causal scheduler",
   "unmatchedDelay": 60,
-  "attribution": "HOLD"
+  "attribution": "HOLD",
+  "targetMapping": {
+    "method": "offline group by path, DOM address and duration",
+    "groups": 62,
+    "constantDelayGroups": 62,
+    "variableDelayGroups": 0,
+    "pairs": [
+      {
+        "index": 0,
+        "targetA": {
+          "suffix": "div:0/div:0",
+          "duration": 600,
+          "delay": 0,
+          "records": 6
+        },
+        "targetB": {
+          "suffix": "div:0/div:1",
+          "duration": 900,
+          "delay": 250,
+          "records": 9
+        }
+      },
+      {
+        "index": 1,
+        "targetA": {
+          "suffix": "div:1/div:0",
+          "duration": 600,
+          "delay": 70,
+          "records": 6
+        },
+        "targetB": {
+          "suffix": "div:1/div:1",
+          "duration": 900,
+          "delay": 320,
+          "records": 9
+        }
+      },
+      {
+        "index": 2,
+        "targetA": {
+          "suffix": "div:2/div:0",
+          "duration": 600,
+          "delay": 140,
+          "records": 6
+        },
+        "targetB": {
+          "suffix": "div:2/div:1",
+          "duration": 900,
+          "delay": 390,
+          "records": 9
+        }
+      },
+      {
+        "index": 3,
+        "targetA": {
+          "suffix": "div:3/div:0",
+          "duration": 600,
+          "delay": 210,
+          "records": 6
+        },
+        "targetB": {
+          "suffix": "div:3/div:1",
+          "duration": 900,
+          "delay": 460,
+          "records": 12
+        }
+      },
+      {
+        "index": 4,
+        "targetA": {
+          "suffix": "div:4/div:0",
+          "duration": 600,
+          "delay": 280,
+          "records": 6
+        },
+        "targetB": {
+          "suffix": "div:4/div:1",
+          "duration": 900,
+          "delay": 530,
+          "records": 12
+        }
+      },
+      {
+        "index": 5,
+        "targetA": {
+          "suffix": "div:5/div:0",
+          "duration": 600,
+          "delay": 350,
+          "records": 9
+        },
+        "targetB": {
+          "suffix": "div:5/div:1",
+          "duration": 900,
+          "delay": 600,
+          "records": 12
+        }
+      },
+      {
+        "index": 6,
+        "targetA": {
+          "suffix": "div:6/div:0",
+          "duration": 600,
+          "delay": 420,
+          "records": 9
+        },
+        "targetB": {
+          "suffix": "div:6/div:1",
+          "duration": 900,
+          "delay": 670,
+          "records": 15
+        }
+      }
+    ],
+    "prefix": "body:1/div:1/div:1/div:2/div:0/div:0/div:1/div:1/div:0/",
+    "pairRecords": 126,
+    "classification": "observed contextual delay assignments; trigger identity and scheduler implementation HOLD"
+  }
 }

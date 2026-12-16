@@ -7,25 +7,28 @@
     "geometry": 77,
     "png": 77
   },
-  "overall": "PARTIAL_PENDING_CI_HOLDOUT",
+  "overall": "V13_LOCAL_ACCEPTED_BASE_LAYOUT_HOLDOUT_PASS_REFINED_HEIGHT_TIMING_HOLD",
   "local": {
     "route": "/research/fan-v13",
     "newBrowser": 5,
     "newUnit": 6,
-    "status": "PENDING_REFINED_CI"
+    "status": "PASS_5_NEW_BROWSER_6_NEW_UNIT_3_VISUAL_CAPTURES"
   },
   "original": {
-    "layout": "INDEPENDENT_13_OF_13_BASE_GEOMETRY",
-    "height": "FROZEN_55_OF_65_REFINED_65_CALIBRATION_HOLD",
-    "reveal": "INDEPENDENT_CROSS_WIDTH_3_OF_3_BRACKETS_5_OF_5_SETTLED",
-    "timing": "HOLD_EXACT_SCHEDULER",
+    "layout": "INDEPENDENT_13_OF_13_BASE_GEOMETRY_65_OF_65",
+    "height": "FROZEN_55_OF_65_REFINED_65_OF_65_POST_HOLDOUT_CALIBRATION",
+    "reveal": "INDEPENDENT_3_OF_3_GROUP_BRACKETS_5_OF_5_SETTLED",
+    "timing": "HOLD_INTERNAL_CLOCK_SCHEDULER",
     "spring": "HOLD",
-    "neutral": "HOLD_ALL_Z6",
+    "neutral": "HOLD_ALL_NEW_Z6",
     "media": "HOLD_ORB_NO_RETEST",
     "source": "HOLD",
     "visualParity": "HOLD",
     "attribution": "HOLD",
-    "quantization": "HOLD_RAF_ONLY"
+    "quantization": "HOLD_RAF_ONLY",
+    "mobileLogoIndependentValidation": "HOLD",
+    "gapSplit": "OBSERVED_130_OF_130_NEW_SAMPLES_NOT_ORIGINALLY_PREREGISTERED",
+    "fractionalBreakpoints": "HOLD"
   },
   "deployment": "NOT_RUN",
   "runs": {
@@ -54,5 +57,35 @@
     "unit": 71,
     "conclusion": "success",
     "archiveReview": "not repeated; final artifact required"
+  },
+  "final": {
+    "run": 49753220120,
+    "job": 153269503625,
+    "testedCommit": "8df14a4c714b6ed22e405c0d6f71a9a8f5b8abb4",
+    "conclusion": "success",
+    "artifact": 16977472135,
+    "bytes": 9385276,
+    "sha256": "7922f32082b3ddbcd4bc932a3a5a07bc10b274d8aaf440140c3a16f288f644db",
+    "reportSha256": "d8bfc6770a77afac55eb289d42767ce8d7f14b323ba2d353eab2b2f42a2a9e0f",
+    "crc": "PASS",
+    "browserPassed": 139,
+    "unitPassed": 72,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "modules": 89,
+    "geometry": {
+      "historical": 77,
+      "new": 3,
+      "total": 80,
+      "historicalRecordsExactlyEqual": 77
+    },
+    "png": {
+      "decoded": 80,
+      "protectedV12": 77,
+      "byteIdentical": 77,
+      "new": 3
+    },
+    "review": "All three final PNG decoded and contact sheet visually inspected. Synthetic clipping confined to stage; controls and model caveat visible, no obvious blocking overview defect. Not original visual parity."
   }
 }

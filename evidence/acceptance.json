@@ -56,7 +56,37 @@
   "currentStage": {
     "version": "13.0",
     "register": "evidence/v13/acceptance.json",
-    "status": "PARTIAL_FINAL_REFINED_CI_PENDING",
-    "v12HistoricalAccepted": true
+    "status": "V13_LOCAL_ACCEPTED_BASE_LAYOUT_HOLDOUT_PASS_REFINED_HEIGHT_TIMING_HOLD",
+    "v12HistoricalAccepted": true,
+    "finalEvidence": {
+      "run": 49753220120,
+      "job": 153269503625,
+      "testedCommit": "8df14a4c714b6ed22e405c0d6f71a9a8f5b8abb4",
+      "conclusion": "success",
+      "artifact": 16977472135,
+      "bytes": 9385276,
+      "sha256": "7922f32082b3ddbcd4bc932a3a5a07bc10b274d8aaf440140c3a16f288f644db",
+      "reportSha256": "d8bfc6770a77afac55eb289d42767ce8d7f14b323ba2d353eab2b2f42a2a9e0f",
+      "crc": "PASS",
+      "browserPassed": 139,
+      "unitPassed": 72,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "modules": 89,
+      "geometry": {
+        "historical": 77,
+        "new": 3,
+        "total": 80,
+        "historicalRecordsExactlyEqual": 77
+      },
+      "png": {
+        "decoded": 80,
+        "protectedV12": 77,
+        "byteIdentical": 77,
+        "new": 3
+      },
+      "review": "All three final PNG decoded and contact sheet visually inspected. Synthetic clipping confined to stage; controls and model caveat visible, no obvious blocking overview defect. Not original visual parity."
+    }
   }
 }

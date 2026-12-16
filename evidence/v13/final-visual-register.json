@@ -1,0 +1,51 @@
+{
+  "artifact": 16977472135,
+  "rows": [
+    {
+      "viewport": 460,
+      "png": [
+        460,
+        1548
+      ],
+      "path": "test-results/fan-v13-V13-height-lab-460/v13.png",
+      "sha256": "3541c5a3ab6925f5cf97b5f206997b240d2f2602c9d5df2230245845c9bbed58",
+      "stageWidth": 428,
+      "stageHeight": 499.65625,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 955,
+      "png": [
+        955,
+        1396
+      ],
+      "path": "test-results/fan-v13-V13-height-lab-955/v13.png",
+      "sha256": "4d52118ee714a6c76f397b1de009e9c022401171f43b2cac31d211c729c8e905",
+      "stageWidth": 907,
+      "stageHeight": 503.765625,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 1380,
+      "png": [
+        1380,
+        1518
+      ],
+      "path": "test-results/fan-v13-V13-height-lab-1380/v13.png",
+      "sha256": "a7345e87e33045062d987e773b4c181d1dcaeab4e2025d89d3a430156eeec0c1",
+      "stageWidth": 1180,
+      "stageHeight": 596.1875,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    }
+  ],
+  "review": "All three final PNG decoded and contact sheet visually inspected. Synthetic clipping confined to stage; controls and model caveat visible, no obvious blocking overview defect. Not original visual parity."
+}

@@ -7,12 +7,12 @@
     "geometry": 80,
     "png": 80
   },
-  "overall": "PARTIAL_PENDING_CI_HOLDOUT",
+  "overall": "V14_LOCAL_ACCEPTED_INDEPENDENT_HEIGHT_AND_CONDITIONAL_PROGRESS_PASS_EXACT_CLOCK_HOLD",
   "local": {
     "route": "/research/fan-v14",
     "newBrowser": 4,
     "newUnit": 5,
-    "status": "PENDING_FINAL_RETEST"
+    "status": "PASS_4_NEW_BROWSER_5_NEW_UNIT_3_VISUAL_CAPTURES"
   },
   "original": {
     "height": "INDEPENDENT_50_OF_50_FULL_HEIGHT_25_OF_25_MOBILE",
@@ -52,6 +52,36 @@
     "run": 49756135024,
     "reason": "negative zero in local X endpoint",
     "correction": "normalize exact initial X to positive zero; no model or frozen prediction changed",
-    "status": "RETEST_REQUIRED"
+    "status": "RESOLVED_FINAL_RETEST_PASS"
+  },
+  "final": {
+    "run": 49756344383,
+    "job": 153280005440,
+    "testedCommit": "ca332edca4793044d77e7e462d5368d9dbb8d023",
+    "conclusion": "success",
+    "artifact": 16979243142,
+    "bytes": 9751282,
+    "sha256": "a2c1c6f0f52858226ef82e97ea6a5463485250059f9221a59950126a2ffb9d20",
+    "reportSha256": "0394ec128b92bd333cb2f2338951d4d2f36b037b53decb0b6e3dab0480edf149",
+    "crc": "PASS",
+    "browserPassed": 143,
+    "unitPassed": 77,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "modules": 92,
+    "geometry": {
+      "historical": 80,
+      "new": 3,
+      "total": 83,
+      "historicalRecordsExactlyEqual": 80
+    },
+    "png": {
+      "decoded": 83,
+      "protectedV13": 80,
+      "byteIdentical": 80,
+      "new": 3
+    },
+    "review": "Three final full-page screenshots visually reviewed; local controls and caveats visible, synthetic clipping confined to stage, no obvious blocking overview defect. Not original visual parity."
   }
 }

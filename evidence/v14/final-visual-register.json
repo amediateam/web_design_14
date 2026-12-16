@@ -1,0 +1,51 @@
+{
+  "artifact": 16979243142,
+  "rows": [
+    {
+      "viewport": 485,
+      "png": [
+        485,
+        1643
+      ],
+      "path": "test-results/fan-v14-V14-protected-progress-485/v14.png",
+      "sha256": "9d994175e8bbfd18e2f995fc4ee46b62633e6f8c521c8df35b1366daf34157ee",
+      "stageWidth": 453,
+      "stageHeight": 599.046875,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 1010,
+      "png": [
+        1010,
+        1550
+      ],
+      "path": "test-results/fan-v14-V14-protected-progress-1010/v14.png",
+      "sha256": "07d2c7b68841fb0f972ea336cdff5736b8ecd4c606adc4694e8ac413fe33f2c6",
+      "stageWidth": 962,
+      "stageHeight": 603.703125,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 1290,
+      "png": [
+        1290,
+        1616
+      ],
+      "path": "test-results/fan-v14-V14-protected-progress-1290/v14.png",
+      "sha256": "35a7db4f08fff1a2df796a6d49868ebdb51311ad870704112ba60dc0db4a8a90",
+      "stageWidth": 1180,
+      "stageHeight": 647.109375,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    }
+  ],
+  "review": "Three final full-page screenshots visually reviewed; local controls and caveats visible, synthetic clipping confined to stage, no obvious blocking overview defect. Not original visual parity."
+}

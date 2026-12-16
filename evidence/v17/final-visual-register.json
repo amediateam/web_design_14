@@ -1,0 +1,51 @@
+{
+  "artifact": 16982274131,
+  "rows": [
+    {
+      "viewport": 500,
+      "png": [
+        500,
+        3713
+      ],
+      "path": "test-results/fan-v17-V17-protected-homepage-500/v17.png",
+      "sha256": "fad5abab08fea123245d97a79e64c1fef8c42dcd631c0db0b19470950289b74c",
+      "stageWidth": 460,
+      "stageHeight": 529.8125,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 700,
+      "png": [
+        700,
+        3566
+      ],
+      "path": "test-results/fan-v17-V17-protected-homepage-700/v17.png",
+      "sha256": "38716bb8be8a08d62f7c3d78cc82b21d66d9f5a6ccd386090bf8b479dcc97828",
+      "stageWidth": 660,
+      "stageHeight": 420.078125,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 1400,
+      "png": [
+        1400,
+        3204
+      ],
+      "path": "test-results/fan-v17-V17-protected-homepage-1400/v17.png",
+      "sha256": "5449550de4305c3cdfec728ba1568a25bdcc2666594f3dd9629b7e2c47d422ad",
+      "stageWidth": 1272,
+      "stageHeight": 602.515625,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    }
+  ],
+  "review": "Three initial V17 screenshots reviewed; final and duplicate archives match all 92 PNG byte-for-byte. No obvious blocking overview defect. Independent synthetic homepage; local 25% stage trigger intentionally not original parity, universal original candidate rejected."
+}

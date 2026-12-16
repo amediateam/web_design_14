@@ -1,0 +1,73 @@
+{
+  "run": 49767469592,
+  "job": 153317434026,
+  "artifact": 16984760281,
+  "bytes": 2245,
+  "sha256": "e2deaaf891a8f96180cadc719d75317241da3b6fdc8e038e105aae5fefc6e83e",
+  "jsonSha256": "f299f2013a7168424b205ec2469543b7ebb886a76e7628df18aed8fd76e5dd9d",
+  "frozenSha256": "cfd11d1e58a951ecc66f8a9f1b0b5435195f5877c45c75ddfaf3b8dfc1ac45c3",
+  "frozenCommit": "e162c26e52841c098f67bfa9fcb7d6282ee6ec30",
+  "crc": "PASS",
+  "requests": {
+    "allowed": 345,
+    "blocked": 6,
+    "mediaExcluded": 0,
+    "stopped": null
+  },
+  "snapshots": 10,
+  "matrices": 50,
+  "rows": [
+    {
+      "width": 679,
+      "http": 200,
+      "allowed": 172,
+      "touch": false,
+      "centerZ": [
+        3,
+        3,
+        3,
+        6,
+        6
+      ],
+      "finalScale": [
+        0.9700002,
+        0.9699997,
+        1.05,
+        0.9699999,
+        0.9699998
+      ],
+      "initialToFinalDelta": 406.4,
+      "finalConfirmDelta": 0,
+      "focus": false,
+      "hover": false,
+      "status": "PASS_PERSISTENT_Z6"
+    },
+    {
+      "width": 680,
+      "http": 200,
+      "allowed": 173,
+      "touch": false,
+      "centerZ": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "finalScale": [
+        1.0000001,
+        0.9999999,
+        1.0000002,
+        1.0000001,
+        1.0000005
+      ],
+      "initialToFinalDelta": 256,
+      "finalConfirmDelta": 0,
+      "focus": false,
+      "hover": false,
+      "status": "PASS_NEUTRAL_Z3"
+    }
+  ],
+  "score": "2/2",
+  "classification": "OBSERVED_ADJACENT_INTEGER_STATE_TRANSITION_679_680_IN_FRESH_MOUSE_CONTEXTS; coincides with previously validated layout tier boundary; fractional widths, resize lifecycle, causal original controller HOLD"
+}

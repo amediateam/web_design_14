@@ -56,7 +56,47 @@
   "currentStage": {
     "version": "17.0",
     "register": "evidence/v17/acceptance.json",
-    "status": "PARTIAL_PENDING_CI_HOLDOUT",
-    "v16HistoricalAccepted": true
+    "status": "V17_LOCAL_ACCEPTED_ADJACENT_MOBILE_STATE_BOUNDARY_PASS_COMMON_25_REJECTED_TARGET_HOLD",
+    "v16HistoricalAccepted": true,
+    "finalEvidence": {
+      "run": 49767469444,
+      "job": 153317432887,
+      "testedCommit": "11faf534dbf5971dcf7b73f12f637b04eb589b66",
+      "conclusion": "success",
+      "artifact": 16982274131,
+      "bytes": 11502821,
+      "sha256": "7c0fbfa2b3b9af1ecf8bd176dc0f7a4cf9f684a618f72e12ef9e9a0252437431",
+      "reportSha256": "e1d361dcdfb4f0f28da1f2babf0360d5e3b1c52a31ffd7f57973880d1d86c58b",
+      "crc": "PASS",
+      "browserPassed": 160,
+      "unitPassed": 91,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "modules": 101,
+      "geometry": {
+        "historical": 89,
+        "new": 3,
+        "total": 92,
+        "historicalRecordsExactlyEqual": 89,
+        "initialV17RecordsExactlyEqual": 92
+      },
+      "png": {
+        "decoded": 92,
+        "protectedV16": 89,
+        "byteIdentical": 89,
+        "new": 3,
+        "initialV17ByteIdentical": 92
+      },
+      "duplicateCI": {
+        "run": 49766639058,
+        "artifact": 16982563112,
+        "sha256": "76db43e402e0e50057caec665b6ba76ada6c1077c6ec157b4f896d7eb5bacddd",
+        "reportSha256": "0a9aa27480608a8f5158469fd7ba894bf7fe242746da645641b2da79cbfaac75",
+        "pngIdenticalToInitial": 92,
+        "geometryIdenticalToInitial": 92
+      },
+      "review": "Three initial V17 screenshots reviewed; final and duplicate archives match all 92 PNG byte-for-byte. No obvious blocking overview defect. Independent synthetic homepage; local 25% stage trigger intentionally not original parity, universal original candidate rejected."
+    }
   }
 }

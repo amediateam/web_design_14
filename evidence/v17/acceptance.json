@@ -7,28 +7,42 @@
     "png": 89,
     "geometry": 89
   },
-  "overall": "PARTIAL_PENDING_CI_HOLDOUT",
+  "overall": "V17_LOCAL_ACCEPTED_ADJACENT_MOBILE_STATE_BOUNDARY_PASS_COMMON_25_REJECTED_TARGET_HOLD",
   "local": {
     "route": "/research/home-v17",
     "newBrowser": 5,
     "newUnit": 4,
-    "status": "PASS_INITIAL_ARTIFACT_REFINED_BOUNDARY_PENDING"
+    "status": "PASS_5_NEW_BROWSER_4_NEW_UNIT_3_VISUAL_CAPTURES",
+    "policy": {
+      "threshold": 0.25,
+      "target": "local untransformed stage",
+      "oneShot": true,
+      "resetDisablesAuto": true,
+      "sourceArbitration": "independent hover/focus/touch",
+      "classification": "local design; original common 25% rejected; mobile persistent default not integrated into local neutral preview"
+    }
   },
   "original": {
-    "threshold": "FROZEN_25_REJECTED_0_OF_4",
-    "target": "HOLD_NO_COMMON_PROJECTED_THRESHOLD",
-    "mobile": "WIDTH_HYPOTHESIS_4_OF_4_TOUCH_ONLY_2_OF_4;BOUNDARY_PENDING",
-    "controller": "HOLD",
+    "threshold": "REJECTED_COMMON_25_0_OF_4; EXACT_RESPONSIVE_TRIGGER_HOLD",
+    "target": "HOLD_NO_COMMON_THRESHOLD_FOUR_PROJECTED_TARGETS",
+    "mobile": "WIDTH_ONLY_4_OF_4_TOUCH_ONLY_2_OF_4; ADJACENT_679_Z6_680_Z3_PASS_2_OF_2",
+    "controller": "HOLD_ORIGINAL_EVENT_CONTROLLER",
     "clock": "HOLD",
     "media": "HOLD_ORB_NO_RETEST",
     "source": "HOLD",
-    "visualParity": "HOLD"
+    "visualParity": "HOLD",
+    "neutral": "PASS_680_700_MOUSE_TOUCH_AND_PREVIOUS_850_920_1400; MOBILE_PERSISTENT_Z6_NOT_NEUTRAL",
+    "fractionalBoundary": "HOLD",
+    "resizeLifecycle": "HOLD",
+    "touch": "HOLD_ORIGINAL_TOUCH_RELEASE_CONTROLLER"
   },
   "deployment": "NOT_RUN",
   "runs": {
     "initial": 49766551445,
     "local": 49766639058,
-    "observation": 49766639318
+    "observation": 49766639318,
+    "boundary": 49767469592,
+    "final": 49767469444
   },
   "initialCI": {
     "run": 49766551445,
@@ -43,5 +57,45 @@
     "byteIdentical": 89,
     "geometryIdentical": 89,
     "crc": "PASS"
+  },
+  "final": {
+    "run": 49767469444,
+    "job": 153317432887,
+    "testedCommit": "11faf534dbf5971dcf7b73f12f637b04eb589b66",
+    "conclusion": "success",
+    "artifact": 16982274131,
+    "bytes": 11502821,
+    "sha256": "7c0fbfa2b3b9af1ecf8bd176dc0f7a4cf9f684a618f72e12ef9e9a0252437431",
+    "reportSha256": "e1d361dcdfb4f0f28da1f2babf0360d5e3b1c52a31ffd7f57973880d1d86c58b",
+    "crc": "PASS",
+    "browserPassed": 160,
+    "unitPassed": 91,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "modules": 101,
+    "geometry": {
+      "historical": 89,
+      "new": 3,
+      "total": 92,
+      "historicalRecordsExactlyEqual": 89,
+      "initialV17RecordsExactlyEqual": 92
+    },
+    "png": {
+      "decoded": 92,
+      "protectedV16": 89,
+      "byteIdentical": 89,
+      "new": 3,
+      "initialV17ByteIdentical": 92
+    },
+    "duplicateCI": {
+      "run": 49766639058,
+      "artifact": 16982563112,
+      "sha256": "76db43e402e0e50057caec665b6ba76ada6c1077c6ec157b4f896d7eb5bacddd",
+      "reportSha256": "0a9aa27480608a8f5158469fd7ba894bf7fe242746da645641b2da79cbfaac75",
+      "pngIdenticalToInitial": 92,
+      "geometryIdenticalToInitial": 92
+    },
+    "review": "Three initial V17 screenshots reviewed; final and duplicate archives match all 92 PNG byte-for-byte. No obvious blocking overview defect. Independent synthetic homepage; local 25% stage trigger intentionally not original parity, universal original candidate rejected."
   }
 }

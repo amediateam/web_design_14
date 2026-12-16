@@ -7,7 +7,7 @@
     "png": 56,
     "geometry": 56
   },
-  "overall": "PARTIAL_PENDING_CI",
+  "overall": "V6_LOCAL_ACCEPTED_ORIGINAL_PHASE_MOTION_HOLD",
   "negativeEvidence": {
     "width": 809,
     "v5": "REJECTED",
@@ -17,7 +17,7 @@
     "route": "/research/phase",
     "newBrowser": 5,
     "newUnit": 7,
-    "status": "PENDING_REFINED_CI"
+    "status": "PASS_5_NEW_BROWSER_7_NEW_UNIT_3_VISUAL_CAPTURES"
   },
   "original": {
     "breakpoints": "OBSERVED_ADJACENT_INTEGER_768_992",
@@ -28,7 +28,10 @@
     "source": "HOLD",
     "visualParity": "HOLD",
     "frozen": "9_OF_11",
-    "revisedIndependentHoldout": "HOLD"
+    "revisedIndependentHoldout": "HOLD",
+    "period": "PASS_SAMPLED_594_OF_594",
+    "fractionalBreakpoints": "HOLD",
+    "scheduler": "HOLD"
   },
   "deployment": "NOT_RUN",
   "runs": {
@@ -44,5 +47,35 @@
     "sha256": "e28d0d4120bf25472554ee0f4a9652b07fa3510f09532bcbd232862973470ab4",
     "browserPassed": 101,
     "protectedByteIdentical": 56
+  },
+  "final": {
+    "run": 49731686759,
+    "job": 153199049314,
+    "testedCommit": "ae1bef0698fb5443622394e6ccdd04232f1abcc2",
+    "conclusion": "success",
+    "artifact": 16967828047,
+    "bytes": 6665453,
+    "sha256": "4a101be7bb067c2698d469f0c782f9e2d77ce782adf1c278e363792ab3ff67e3",
+    "reportSha256": "cef10a62e89d76696b60d1a2ff33678d392869d2fd3445dd3ab9f86ec26bd38e",
+    "crc": "PASS",
+    "browserPassed": 102,
+    "unitPassed": 27,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "modules": 68,
+    "geometry": {
+      "historical": 56,
+      "new": 3,
+      "total": 59
+    },
+    "png": {
+      "decoded": 59,
+      "protectedV5": 56,
+      "byteIdentical": 56,
+      "new": 3
+    },
+    "review": "All three new PNG decoded and contact sheet inspected: no obvious blocking local layout defect. Not original visual parity.",
+    "originalRequestsAfterHoldout": 0
   }
 }

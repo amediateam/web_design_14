@@ -1,0 +1,45 @@
+{
+  "artifact": 16967828047,
+  "rows": [
+    {
+      "width": 640,
+      "png": [
+        640,
+        1816
+      ],
+      "path": "test-results/phase-v6-V6-phase-lab-640/v6.png",
+      "sha256": "9b33a006344964d477d4050e7eb8559488ff1b191ef5ee7f8478ef87a7b1a0e8",
+      "wallHeight": 628.0625,
+      "overflow": 0,
+      "children": 21,
+      "status": "PASS"
+    },
+    {
+      "width": 800,
+      "png": [
+        800,
+        1743
+      ],
+      "path": "test-results/phase-v6-V6-phase-lab-800/v6.png",
+      "sha256": "75f327933ad07e32bd50b0a3f39e9bdbd4c0d6dc0ed10ff625d0aa0136bbab2c",
+      "wallHeight": 540.890625,
+      "overflow": 0,
+      "children": 21,
+      "status": "PASS"
+    },
+    {
+      "width": 1100,
+      "png": [
+        1100,
+        1745
+      ],
+      "path": "test-results/phase-v6-V6-phase-lab-1100/v6.png",
+      "sha256": "f7b59deffeb5945006c53f3d2a4dfc44da0e26e73ae11e27419f5b4343cbb3c5",
+      "wallHeight": 578.578125,
+      "overflow": 0,
+      "children": 21,
+      "status": "PASS"
+    }
+  ],
+  "review": "All three new PNG decoded and contact sheet inspected: no obvious blocking local layout defect. Not original visual parity."
+}

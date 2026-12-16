@@ -1,0 +1,85 @@
+{
+  "baseline": "3a8d7a869f8dd263c55a51e6d6d63a5188e625bd",
+  "contexts": [
+    {
+      "width": 560,
+      "height": 750,
+      "resize": [
+        700,
+        560
+      ]
+    },
+    {
+      "width": 780,
+      "height": 1050,
+      "resize": [
+        640,
+        780
+      ]
+    },
+    {
+      "width": 1250,
+      "height": 900,
+      "resize": []
+    }
+  ],
+  "penetrationSteps": [
+    60,
+    80,
+    90,
+    96,
+    100,
+    102,
+    103,
+    104,
+    105,
+    106,
+    108,
+    112,
+    120,
+    130,
+    145,
+    170,
+    200,
+    260,
+    340
+  ],
+  "dwellMs": 350,
+  "epsilon": 0.05,
+  "modelCandidates": {
+    "fixedPx": 104,
+    "viewportFraction": 0.11555555555555555,
+    "tierFraction": {
+      "mobile": 0.235,
+      "other": 0.45
+    },
+    "rejectedUniversalFraction": 0.25
+  },
+  "score": "project initial transformed center AABB using actual scroll delta; interval open lower closed upper. If initial layout drifts or no active, mark unscorable. Compare live prechange and ancestor projections separately. No fitting holdout before scoring.",
+  "resize": {
+    "settleMs": 2000,
+    "confirmMs": 250,
+    "expectedZ": "width<680?6:3",
+    "expectedScale": "mobile center1.05 others.97; otherwise1",
+    "tolerance": 0.001,
+    "stableTolerance": 0.05,
+    "procedure": "after settled reveal, resize without reload, sample immediately and after 2000ms, then confirm250ms; maintain pointer away; record viewport and intersection, no reposition unless necessary; return to original width; no restart inference merely from changed geometry"
+  },
+  "limits": {
+    "perContext": 190,
+    "total": 570,
+    "stop": [
+      401,
+      403,
+      429
+    ]
+  },
+  "local": {
+    "stageThreshold": 0.25,
+    "mobileDefault": true,
+    "phaseAcrossResize": "preserve",
+    "transientHoverTouch": "clear on tier crossing; focus preserved",
+    "classification": "own design; original threshold unresolved"
+  },
+  "rule": "Freeze before new public observation; no original media test."
+}

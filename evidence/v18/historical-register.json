@@ -1,0 +1,82 @@
+{
+  "archives": [
+    16982274131,
+    16984061092,
+    16984760281,
+    16981248818,
+    16981253758
+  ],
+  "sha256": [
+    "7c0fbfa2b3b9af1ecf8bd176dc0f7a4cf9f684a618f72e12ef9e9a0252437431",
+    "bdead672f0ea44f2bf385aa8a7c8ee61691915b7e3b6e7c6b6619a20934c2cc6",
+    "e2deaaf891a8f96180cadc719d75317241da3b6fdc8e038e105aae5fefc6e83e",
+    "9ceedf54ef6329ca9cc4ecdbc1f948aa57668ed3ea5c7f9d57351eba0baf1791",
+    "9ef936f1ae5f2d6097fe63dd0637319ef826a36e16360a80f589ca5e48d72921"
+  ],
+  "crc": "PASS",
+  "decoded": 92,
+  "protected": 89,
+  "byteIdentical": 89,
+  "browserReport": {
+    "expected": 160,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "projection": {
+    "method": "900 minus initial center top plus actual scrollY delta (CSS px), use last inactive and first active step",
+    "rows": [
+      {
+        "width": 500,
+        "source": 17,
+        "lo": 100.59912109375,
+        "hi": 104.59912109375
+      },
+      {
+        "width": 620,
+        "source": 17,
+        "lo": 102.66357421875,
+        "hi": 106.66357421875
+      },
+      {
+        "width": 700,
+        "source": 17,
+        "lo": 101.9951171875,
+        "hi": 159.9951171875
+      },
+      {
+        "width": 500,
+        "source": 16,
+        "lo": 43.59912109375,
+        "hi": 109.59912109375
+      },
+      {
+        "width": 850,
+        "source": 16,
+        "lo": 84.2373046875,
+        "hi": 135.2373046875
+      },
+      {
+        "width": 1400,
+        "source": 16,
+        "lo": 47.66015625,
+        "hi": 119.66015625
+      }
+    ],
+    "common": [
+      102.66357421875,
+      104.59912109375
+    ],
+    "classification": "calibration only; candidate 104px"
+  },
+  "negative": {
+    "v17Universal25": "0/4",
+    "touchOnly": "2/4",
+    "earlier": "preserved all V1–V17",
+    "inactiveFrames": [
+      98,
+      143
+    ],
+    "orb": 4
+  }
+}

@@ -22,6 +22,7 @@ const ProgressLab = lazy(() => import('../pages/ProgressLab'));
 const ProtectedFan = lazy(() => import('../pages/ProtectedFan'));
 const ProtectedHomeV16 = lazy(() => import('../pages/ProtectedHomeV16'));
 const EventHomeV17 = lazy(() => import('../pages/EventHomeV17'));
+const ResponsiveHomeV18 = lazy(() => import('../pages/ResponsiveHomeV18'));
 const NotFound = lazy(() => import('../pages/NotFound'));
 export default function App() {
  return <Layout><Suspense fallback={<p role="status" className="container">Loading page…</p>}><Routes>
@@ -41,5 +42,6 @@ export default function App() {
  <Route path="/research/fan-v15" element={<ProtectedFan/>}/>
  <Route path="/research/home-v16" element={<ProtectedHomeV16/>}/>
  <Route path="/research/home-v17" element={<EventHomeV17/>}/>
+ <Route path="/research/home-v18" element={<ResponsiveHomeV18/>}/>
  <Route path="*" element={<NotFound/>}/></Routes></Suspense></Layout>;
 }

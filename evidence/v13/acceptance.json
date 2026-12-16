@@ -11,25 +11,27 @@
   "local": {
     "route": "/research/fan-v13",
     "newBrowser": 5,
-    "newUnit": 5,
-    "status": "PENDING_GAP_REFINEMENT_CI"
+    "newUnit": 6,
+    "status": "PENDING_REFINED_CI"
   },
   "original": {
-    "layout": "HOLD",
-    "height": "HOLD",
-    "reveal": "HOLD",
-    "timing": "HOLD",
+    "layout": "INDEPENDENT_13_OF_13_BASE_GEOMETRY",
+    "height": "FROZEN_55_OF_65_REFINED_65_CALIBRATION_HOLD",
+    "reveal": "INDEPENDENT_CROSS_WIDTH_3_OF_3_BRACKETS_5_OF_5_SETTLED",
+    "timing": "HOLD_EXACT_SCHEDULER",
     "spring": "HOLD",
-    "neutral": "HOLD",
+    "neutral": "HOLD_ALL_Z6",
     "media": "HOLD_ORB_NO_RETEST",
     "source": "HOLD",
     "visualParity": "HOLD",
-    "attribution": "HOLD"
+    "attribution": "HOLD",
+    "quantization": "HOLD_RAF_ONLY"
   },
   "deployment": "NOT_RUN",
   "runs": {
     "initial": 49752488960,
     "local": 49752583551,
-    "observation": 49752583737
+    "observation": 49752583737,
+    "gapRefinement": 49752838610
   }
 }

@@ -1,0 +1,136 @@
+{
+  "artifact": 16977805972,
+  "sourceArchive": 16976371829,
+  "requests": {
+    "allowed": 187,
+    "blocked": 3,
+    "mediaExcluded": 0,
+    "stopped": null,
+    "http": 200
+  },
+  "width": 1120,
+  "frames": 187,
+  "matrices": 935,
+  "distinctMatrixStates": 77,
+  "hoverFrames": 0,
+  "finalIdenticalFrames": 81,
+  "frameIntervalMs": {
+    "min": 16.6,
+    "median": 16.7,
+    "max": 16.8
+  },
+  "actions": [
+    {
+      "elapsed": 156.2,
+      "y": 7267.1875
+    },
+    {
+      "elapsed": 505.9,
+      "y": 7942.1875
+    },
+    {
+      "elapsed": 856.1,
+      "y": 8257.1875
+    }
+  ],
+  "clock": "frozen second scroll action relative time",
+  "firstChange": [
+    {
+      "indices": [
+        2
+      ],
+      "ms": [
+        0,
+        18.2
+      ],
+      "frozen": [
+        0,
+        35
+      ],
+      "pass": true
+    },
+    {
+      "indices": [
+        1,
+        3
+      ],
+      "ms": [
+        83.3,
+        100.1
+      ],
+      "frozen": [
+        60,
+        115
+      ],
+      "pass": true
+    },
+    {
+      "indices": [
+        0,
+        4
+      ],
+      "ms": [
+        150.1,
+        166.8
+      ],
+      "frozen": [
+        130,
+        195
+      ],
+      "pass": true
+    }
+  ],
+  "settled": [
+    {
+      "indices": [
+        2
+      ],
+      "ms": 1050.2
+    },
+    {
+      "indices": [
+        1,
+        3
+      ],
+      "ms": 1150.1
+    },
+    {
+      "indices": [
+        0,
+        4
+      ],
+      "ms": 1250
+    }
+  ],
+  "settledBy1500": 5,
+  "initialX": [
+    422.4,
+    211.2,
+    0,
+    -211.2,
+    -422.4
+  ],
+  "finalX": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "crossWidth": {
+    "method": "second action relative time, nearest V12 sample within 8.5ms; normalize horizontal residual by initial X; 4 noncentral tracks; no fit",
+    "matchedPairs": 624,
+    "outer": {
+      "pairsPerTrack": 156,
+      "maxError": 0.0127353881335186,
+      "mae": 0.0006977563379162412
+    },
+    "inner": {
+      "pairsPerTrack": 156,
+      "maxError": 0.0159606986899562,
+      "mae": 0.0006242020627207562
+    }
+  },
+  "classification": "INDEPENDENT_CROSS_WIDTH_REVEAL_BRACKETS_PASS; exact trigger, scheduler, spring, internal quantization HOLD",
+  "shadowClockUsed": false
+}

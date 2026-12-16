@@ -1,1 +1,2 @@
 export const widths:readonly number[];export function composition(w:number,t:number):{p:number;logo:number;media:number;label:number;gaps:number;cardHeight:number;stageHeight:number};export function profile(w:number):ReturnType<typeof composition>&{width:number;C:number;cardWidth:number;pitch:number;tier:number;padding:number;classification:string};export function bracket(t:number[],v:number[],e?:number):number[]|null;
+export function refinedComposition(w:number,t:number):ReturnType<typeof composition>;export function refinedProfile(w:number):ReturnType<typeof profile>;

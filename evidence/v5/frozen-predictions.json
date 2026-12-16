@@ -1,0 +1,147 @@
+{
+  "version": "5.0-candidate-1",
+  "historicalCalibration": [
+    390,
+    810,
+    1024,
+    1200,
+    1440
+  ],
+  "holdoutWidths": [
+    375,
+    600,
+    809,
+    900,
+    1000,
+    1199,
+    1280,
+    1600
+  ],
+  "predictions": [
+    {
+      "width": 375,
+      "home": 44,
+      "cases": 36,
+      "columns": 2,
+      "gap": 16,
+      "card": 179.5,
+      "video": 159.8671875,
+      "image": 335.734375,
+      "wall": 368.734375,
+      "navWidth": 343,
+      "navHeight": 60,
+      "navY": 16
+    },
+    {
+      "width": 600,
+      "home": 44,
+      "cases": 36,
+      "columns": 2,
+      "gap": 16,
+      "card": 292,
+      "video": 260.0625,
+      "image": 536.125,
+      "wall": 588.925,
+      "navWidth": 568,
+      "navHeight": 60,
+      "navY": 16
+    },
+    {
+      "width": 809,
+      "home": 44,
+      "cases": 36,
+      "columns": 2,
+      "gap": 16,
+      "card": 396.5,
+      "video": 353.1328125,
+      "image": 722.265625,
+      "wall": 793.457625,
+      "navWidth": 777,
+      "navHeight": 60,
+      "navY": 16
+    },
+    {
+      "width": 900,
+      "home": 72,
+      "cases": 52,
+      "columns": 3,
+      "gap": 24,
+      "card": 284,
+      "video": 252.9375,
+      "image": 529.875,
+      "wall": 609.075,
+      "navWidth": 860,
+      "navHeight": 60,
+      "navY": 30
+    },
+    {
+      "width": 1000,
+      "home": 72,
+      "cases": 52,
+      "columns": 4,
+      "gap": 24,
+      "card": 232,
+      "video": 206.625,
+      "image": 437.25,
+      "wall": 525.25,
+      "navWidth": 960,
+      "navHeight": 60,
+      "navY": 30
+    },
+    {
+      "width": 1199,
+      "home": 72,
+      "cases": 52,
+      "columns": 4,
+      "gap": 24,
+      "card": 281.75,
+      "video": 250.93359375,
+      "image": 525.8671875,
+      "wall": 631.3791875,
+      "navWidth": 1159,
+      "navHeight": 60,
+      "navY": 30
+    },
+    {
+      "width": 1280,
+      "home": 97,
+      "cases": 72,
+      "columns": 4,
+      "gap": 24,
+      "card": 302,
+      "video": 268.96875,
+      "image": 561.9375,
+      "wall": 674.5775,
+      "navWidth": 1012,
+      "navHeight": 68,
+      "navY": 30
+    },
+    {
+      "width": 1600,
+      "home": 97,
+      "cases": 72,
+      "columns": 4,
+      "gap": 24,
+      "card": 382,
+      "video": 340.21875,
+      "image": 704.4375,
+      "wall": 845.2375,
+      "navWidth": 1012,
+      "navHeight": 68,
+      "navY": 30
+    }
+  ],
+  "criteria": {
+    "fontSizeTolerance": 0.01,
+    "geometryTolerance": 0.05,
+    "navTolerance": 0.05
+  },
+  "assumptions": {
+    "columnThreshold1000": "unverified",
+    "typography": "step candidate at observed CSS breakpoints",
+    "wall": "height image + 8.8vw",
+    "videoRatio": "57/64",
+    "mediaPhase": "not modeled"
+  },
+  "rule": "Never rewrite this file after observing holdout. Record failures separately."
+}

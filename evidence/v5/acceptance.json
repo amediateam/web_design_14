@@ -1,0 +1,27 @@
+{
+  "version": "5.0",
+  "overall": "PARTIAL_PENDING_CI_AND_HOLDOUT",
+  "baseline": {
+    "commit": "df4d52e75c3d67893abb61af8a555715be637715",
+    "browser": 89,
+    "unit": 10,
+    "geometry": 52,
+    "png": 52,
+    "pixelChecks": 1920
+  },
+  "local": {
+    "route": "/research/responsive",
+    "newBrowser": 6,
+    "newUnit": 8,
+    "status": "PENDING_CI"
+  },
+  "original": {
+    "holdout": "NOT_RUN",
+    "photoWallMotion": "HOLD",
+    "namedComponentAttribution": "HOLD",
+    "fontIdentity": "HOLD",
+    "source": "HOLD",
+    "visualParity": "HOLD"
+  },
+  "deployment": "NOT_RUN"
+}

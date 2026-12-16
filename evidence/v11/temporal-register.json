@@ -1,0 +1,52 @@
+{
+  "artifact": 16975032285,
+  "width": 875,
+  "frames": 98,
+  "frameMatrices": 490,
+  "additionalSnapshots": 3,
+  "additionalMatrices": 15,
+  "scrollY": 8423,
+  "relativeMs": [
+    17.8,
+    1631.5
+  ],
+  "rafIntervalMs": {
+    "min": 16.6,
+    "median": 16.7,
+    "max": 16.8
+  },
+  "distinctFrameMatrixSets": 1,
+  "firstX": [
+    428.8,
+    214.4,
+    0,
+    -214.4,
+    -428.8
+  ],
+  "lastX": [
+    428.8,
+    214.4,
+    0,
+    -214.4,
+    -428.8
+  ],
+  "observedMotion": "NONE_IN_SAMPLED_WINDOW",
+  "springHoldout": "NOT_EVALUABLE_REVEAL_NOT_TRIGGERED",
+  "diagnosticOnly": {
+    "outer": {
+      "mae": 0.7553235906478984,
+      "max": 0.9993983213045143,
+      "withinTolerance": 13
+    },
+    "inner": {
+      "mae": 0.8039239529566221,
+      "max": 0.9996251865558254,
+      "withinTolerance": 7
+    },
+    "note": "Difference versus static trace is not a valid active-motion model score."
+  },
+  "quantization": "HOLD_RAF_CADENCE_NOT_TRANSFORM_QUANTIZATION",
+  "individualDelays": "HOLD",
+  "shadowClockUsed": false,
+  "media": "HOLD_ORB_NO_RETEST"
+}

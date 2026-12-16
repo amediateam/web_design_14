@@ -1,0 +1,200 @@
+{
+  "run": 49747988851,
+  "artifact": 16975032285,
+  "sha256": "4ae3daf38d595236524e9a106fd7db2e1371d5507f0b196ca8fb579dc05fc9d4",
+  "jsonSha256": "991a755a5ddc75ff8d642583af976a2749583c9d0c2d0a32a71db4905be90bf4",
+  "frozenSha256": "04202b7ec00a1ba2d7b4b257689b3da02df75ce1e5febde71071bd93caa31791",
+  "frozenCommit": "a9a58a7c27cfe6e51d97f236082ce25ccf7c6433",
+  "crc": "PASS",
+  "http": [
+    200,
+    200
+  ],
+  "requests": {
+    "allowed": 220,
+    "blocked": 18,
+    "mediaExcluded": 0,
+    "stopped": null
+  },
+  "rows": [
+    {
+      "width": 550,
+      "cardWidth": 320,
+      "cardHeight": 433.422,
+      "parentWidth": 510,
+      "padding": 20,
+      "pitch": 175.9999969482422,
+      "observedRatio": 0.55,
+      "centerZ": 6,
+      "stableRepeatedMatrices": true,
+      "parentMaxWidth": "1272px",
+      "cardAspectRatioComputed": "auto",
+      "frozenRatio": 0.55,
+      "frozenPitchError": 0.0000030517578011313162,
+      "frozenPass": true,
+      "postObservation": {
+        "parentPrediction": 510,
+        "conditionalPitchError": 0.0000030517578011313162,
+        "parentFifthError": null,
+        "cardWidthCandidate": 320,
+        "cardWidthError": 0
+      }
+    },
+    {
+      "width": 750,
+      "cardWidth": 215.141,
+      "cardHeight": 302.188,
+      "parentWidth": 710,
+      "padding": 20,
+      "pitch": 142.015625,
+      "observedRatio": 0.66,
+      "centerZ": 3,
+      "stableRepeatedMatrices": true,
+      "parentMaxWidth": "1272px",
+      "cardAspectRatioComputed": "auto",
+      "frozenRatio": 0.66,
+      "frozenPitchError": 0.022564999999985957,
+      "frozenPass": true,
+      "postObservation": {
+        "parentPrediction": 710,
+        "conditionalPitchError": 0.022564999999985957,
+        "parentFifthError": 0.015625,
+        "cardWidthCandidate": 215.15151515151513,
+        "cardWidthError": 0.010515151515136267
+      }
+    },
+    {
+      "width": 875,
+      "cardWidth": 245.75,
+      "cardHeight": 338.781,
+      "parentWidth": 811,
+      "padding": 32,
+      "pitch": 162.21875,
+      "observedRatio": 0.66,
+      "centerZ": 3,
+      "stableRepeatedMatrices": true,
+      "parentMaxWidth": "1272px",
+      "cardAspectRatioComputed": "auto",
+      "frozenRatio": 0.66,
+      "frozenPitchError": 0.0237499999999784,
+      "frozenPass": true,
+      "postObservation": {
+        "parentPrediction": 811,
+        "conditionalPitchError": 0.0237499999999784,
+        "parentFifthError": 0.01875000000001137,
+        "cardWidthCandidate": 245.75757575757572,
+        "cardWidthError": 0.007575757575722264
+      }
+    },
+    {
+      "width": 1050,
+      "cardWidth": 298.781,
+      "cardHeight": 402.188,
+      "parentWidth": 986,
+      "padding": 32,
+      "pitch": 197.21875381469727,
+      "observedRatio": 0.66,
+      "centerZ": 3,
+      "stableRepeatedMatrices": true,
+      "parentMaxWidth": "1272px",
+      "cardAspectRatioComputed": "auto",
+      "frozenRatio": 0.74,
+      "frozenPitchError": 23.87918618530273,
+      "frozenPass": false,
+      "postObservation": {
+        "parentPrediction": 986,
+        "conditionalPitchError": 0.023293814697240123,
+        "parentFifthError": 0.018753814697276994,
+        "cardWidthCandidate": 298.78787878787875,
+        "cardWidthError": 0.0068787878787475165
+      }
+    },
+    {
+      "width": 1320,
+      "cardWidth": 322.156,
+      "cardHeight": 440.797,
+      "parentWidth": 1192,
+      "padding": 64,
+      "pitch": 238.40624046325684,
+      "observedRatio": 0.74,
+      "centerZ": 3,
+      "stableRepeatedMatrices": true,
+      "parentMaxWidth": "1272px",
+      "cardAspectRatioComputed": "auto",
+      "frozenRatio": 0.74,
+      "frozenPitchError": 0.010800463256828152,
+      "frozenPass": true,
+      "postObservation": {
+        "parentPrediction": 1192,
+        "conditionalPitchError": 0.010800463256828152,
+        "parentFifthError": 0.006240463256830253,
+        "cardWidthCandidate": 322.1621621621622,
+        "cardWidthError": 0.006162162162183904
+      }
+    },
+    {
+      "width": 1550,
+      "cardWidth": 343.781,
+      "cardHeight": 466.516,
+      "parentWidth": 1272,
+      "padding": 64,
+      "pitch": 254.40624618530273,
+      "observedRatio": 0.74,
+      "centerZ": 3,
+      "stableRepeatedMatrices": true,
+      "parentMaxWidth": "1272px",
+      "cardAspectRatioComputed": "auto",
+      "frozenRatio": 0.74,
+      "frozenPitchError": 0.008306185302728863,
+      "frozenPass": true,
+      "postObservation": {
+        "parentPrediction": 1272,
+        "conditionalPitchError": 0.008306185302728863,
+        "parentFifthError": 0.006246185302728691,
+        "cardWidthCandidate": 343.7837837837838,
+        "cardWidthError": 0.002783783783797844
+      }
+    }
+  ],
+  "score": {
+    "frozenPitch": 5,
+    "total": 6,
+    "stablePairs": 6,
+    "profileMatrices": 60,
+    "neutralZ3Contexts": 5,
+    "engagedLikeZ6Contexts": 1
+  },
+  "postObservation": {
+    "classification": "NEW_CALIBRATION_NOT_INDEPENDENT_HOLDOUT",
+    "containerWidth": "min(viewport - 2*observedPadding,1272)",
+    "containerMatches": 6,
+    "pitchParentFifthMatches": 5,
+    "maxParentFifthError": 0.018753814697276973,
+    "maxCardWidthError": 0.010515151515136267,
+    "ratios": [
+      0.55,
+      0.66,
+      0.74
+    ],
+    "cardWidthCandidates": {
+      "mobile": "min(320,0.68*parentWidth)",
+      "tablet": "parentWidth/3.3",
+      "desktop": "parentWidth/3.7"
+    },
+    "upperRatioTransition": {
+      "lowerExclusive": 1050,
+      "upperInclusive": 1100,
+      "assumption": "single monotonic transition"
+    },
+    "lowerRatioTransition": {
+      "lowerExclusive": 550,
+      "upperInclusive": 700,
+      "assumption": "single monotonic transition"
+    },
+    "paddingBreakpoints": "HOLD",
+    "heightFormula": "HOLD",
+    "neutral550": "HOLD_Z6",
+    "independentValidation": "HOLD"
+  },
+  "limitations": "No full viewport-only prediction; padding and ratio tier observed. At 550 state z6 stable, not accepted neutral. 220 request cap reached."
+}

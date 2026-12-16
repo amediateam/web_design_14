@@ -1,0 +1,51 @@
+{
+  "artifact": 16974932543,
+  "rows": [
+    {
+      "viewport": 550,
+      "png": [
+        550,
+        1527
+      ],
+      "path": "test-results/fan-v11-V11-isolated-constraint-lab-550/v11.png",
+      "sha256": "f591d61161cf780da5f1ebff4a04fe172b3ac4d5328c36aca862d5730c6b7d97",
+      "stageWidth": 518,
+      "stageHeight": 500,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 875,
+      "png": [
+        875,
+        1527
+      ],
+      "path": "test-results/fan-v11-V11-isolated-constraint-lab-875/v11.png",
+      "sha256": "2f707f1d701f9a3acca8197e350c1476718d73c8771af8217f46d70a17ef513e",
+      "stageWidth": 827,
+      "stageHeight": 580,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "viewport": 1320,
+      "png": [
+        1320,
+        1548
+      ],
+      "path": "test-results/fan-v11-V11-isolated-constraint-lab-1320/v11.png",
+      "sha256": "4d344bb9a2b690ebedd0e8f57332bde4200071f0fdf0ec4d41c2e50614ba2d64",
+      "stageWidth": 1180,
+      "stageHeight": 580,
+      "cards": 5,
+      "horizontalOverflow": 0,
+      "errors": [],
+      "status": "PASS"
+    }
+  ],
+  "review": "All three new PNG decoded and contact sheet inspected: synthetic clipped edge cards at mobile, controls and hypothesis disclosure visible, no obvious blocking local defect. Not original visual parity."
+}

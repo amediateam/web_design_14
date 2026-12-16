@@ -56,7 +56,44 @@
   "currentStage": {
     "version": "11.0",
     "register": "evidence/v11/acceptance.json",
-    "status": "PARTIAL_PENDING_CI_HOLDOUT",
-    "v10HistoricalAccepted": true
+    "status": "V11_LOCAL_ACCEPTED_ORIGINAL_LAYOUT_SPRING_TIMING_HOLD",
+    "v10HistoricalAccepted": true,
+    "finalEvidence": {
+      "run": 49747988740,
+      "job": 153252171389,
+      "testedCommit": "e776eedf7bb585372ba873fc6bafacccbdcb2a8b",
+      "conclusion": "success",
+      "artifact": 16974932543,
+      "bytes": 8694601,
+      "sha256": "3451483d0a0a3644d63f69dc058c67738d8c4c0c5c633dca4b2eb04f8b5c8063",
+      "reportSha256": "6bb4335700b11c8d58abef131207a885ec081231fac7ab30016cba082348a0ab",
+      "crc": "PASS",
+      "browserPassed": 129,
+      "unitPassed": 59,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "modules": 83,
+      "geometry": {
+        "historical": 71,
+        "new": 3,
+        "total": 74,
+        "historicalRecordsExactlyEqual": 71
+      },
+      "png": {
+        "decoded": 74,
+        "protectedV10": 71,
+        "byteIdentical": 71,
+        "new": 3
+      },
+      "initial": {
+        "run": 49747926487,
+        "artifact": 16974814805,
+        "sha256": "5c7cc9fd9bc3d5170cc3c8214d1fea62f3301b173aec2f7d448d183ca01429aa",
+        "crc": "PASS",
+        "conclusion": "success"
+      },
+      "review": "All three new PNG decoded and contact sheet inspected: synthetic clipped edge cards at mobile, controls and hypothesis disclosure visible, no obvious blocking local defect. Not original visual parity."
+    }
   }
 }

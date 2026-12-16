@@ -42,5 +42,13 @@
     "byteIdentical": 68,
     "crc": "PASS",
     "newPng": 3
+  },
+  "failedRefinedCI": {
+    "run": 49746050614,
+    "artifact": 16973743442,
+    "unitPassed": 53,
+    "unitFailed": 1,
+    "browser": "NOT_RUN",
+    "reason": "IEEE754 strict equality -15.079999999999998 vs -15.08"
   }
 }
